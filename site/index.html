@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why do we win or lose quotes?</title>
+<meta name="claude:search" content="A report for sales managers that tests sixteen common beliefs about why sales quotes are won or lost. Each belief gets a verdict, a few plain sentences and a bar chart. It reads like a newspaper analysis page with a scoreboard of verdicts at the top.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>/* VOICE work: a weekly leader page for sales managers, finding first, plain words
+   IDEA the analysis page of a business weekly: red tab, headline verdict, ruled panels
+   PICTURE a 4x4 verdict grid of the 16 beliefs in order, then one column chart per belief
+   COLOUR white ground, ink #121212, slate #2e6f8e for data, red #e3120b for the tab, pale slate for reference series
+   TYPE Source Serif 4 600 for headlines, Inter for text and numbers
+   LAYOUT laptop: headline, three figures, four verdict columns; each belief text left, chart right. phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--soft:light-dark(#5a6670,#9fb0ba);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#c9d5db,#2c3e48);--slate:light-dark(#2e6f8e,#5ba3c6);--muted:light-dark(#a9c6d4,#3d6476);--red:#e3120b}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.band>*{max-width:1240px;margin-inline:auto}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,3.8vw,44px);max-width:28ch;text-wrap:balance;margin-block:14px 26px}
+.red{display:inline-block;margin:0;background:var(--red);color:#fff;font-size:14px;font-weight:600;padding:4px 10px}
+.top{padding-bottom:28px}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:60ch;margin:-12px 0 28px}
+.figs{display:flex;flex-wrap:wrap;gap:12px 48px;margin-bottom:28px}
+.figs b{display:block;font-size:clamp(28px,3.2vw,40px);font-weight:600;line-height:1.1}
+.figs span{color:var(--soft);font-size:14px}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.cell{display:grid;grid-template-columns:2.6em minmax(0,1fr);align-content:start;gap:6px 0;padding:12px 14px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.3}
+.cell:hover,.cell:focus-visible{text-decoration:underline}
+.cell span,h3 span{color:var(--soft);font-family:Inter,sans-serif;font-weight:600;font-size:14px;min-width:2.4em}
+.cell .tag{grid-column:2;justify-self:start;font-style:normal;font-size:13px;padding:1px 8px}
+.h{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;padding-block:32px;border-top:1px solid var(--rule)}
+.h:first-child{border-top:2px solid var(--ink)}
+.h h3{font-size:clamp(22px,2.4vw,28px);margin:10px 0 12px;display:flex;gap:10px;align-items:baseline}
+.h p{margin:0 0 8px;max-width:60ch}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:3px 10px;border:1px solid var(--slate)}
+.v-0 .tag,.tag.v-0{background:var(--slate);color:var(--bg)}
+.tag.v-1{border-color:var(--soft);color:var(--ink)}
+.tag.v-2{border-style:dashed;border-color:var(--soft);color:var(--soft)}
+figure{margin:0;align-self:center}
+.yt{color:var(--soft);font-size:13px;margin-bottom:8px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;margin-bottom:8px}
+.legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;background:var(--slate)}
+.legend i.ref{background:var(--muted)}
+.plot{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));padding-top:24px}
+.bars{height:190px;display:flex;align-items:flex-end;justify-content:center;gap:2px;padding-inline:5px;border-bottom:1px solid var(--ink)}
+.bar{position:relative;flex:1;max-width:64px;background:var(--slate);border-radius:4px 4px 0 0}
+.bar.ref,.dim .bar{background:var(--muted)}
+.bar span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);padding-bottom:3px;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.xl{font-size:13px;text-align:center;line-height:1.2;margin-top:6px}
+figcaption{color:var(--soft);font-size:13px;text-align:center;margin-top:10px}
+.check{color:var(--soft);font-size:15px}
+.method{background:var(--panel)}
+.method h2{font-size:28px;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}
+.cols h3{font-size:19px;margin-bottom:6px}
+.cols p{margin:0;font-size:15px}
+.small{color:var(--soft);font-size:13px;margin-top:24px}
+@media(max-width:900px){.board,.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.h{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.board,.cols{grid-template-columns:minmax(0,1fr)}.bars{padding-inline:2px}.bar span{font-size:11px}.dense .bar span{display:none}}
+</style></head><body>
+<header class="band top">
+ <p class="red">Quote analysis · Jan 2023 to Sep 2026</p>
+ <h1>Why do we win or lose quotes?</h1>
+ <p class="lead">Analysis supports faster quotes. Chasing more discounts could also increase revenue, though more data and tests are necessary.</p>
+ <div class="figs">
+  <div><b>14,466</b><span>quotes tested</span></div>
+  <div><b>34%</b><span>mean won share</span></div>
+  <div><b>7 of 16</b><span>beliefs true</span></div>
+ </div>
+ <div class="board"><a class="cell" href="#h1"><span>H1</span>Prices too high<em class="tag v-0">True</em></a><a class="cell" href="#h2"><span>H2</span>Not enough discount<em class="tag v-0">True</em></a><a class="cell" href="#h3"><span>H3</span>Quotes too late<em class="tag v-0">True</em></a><a class="cell" href="#h4"><span>H4</span>Customers favour others<em class="tag v-2">Possible</em></a><a class="cell" href="#h5"><span>H5</span>Some parts easier for others<em class="tag v-2">Possible</em></a><a class="cell" href="#h6"><span>H6</span>Many lines<em class="tag v-0">True</em></a><a class="cell" href="#h7"><span>H7</span>Whole ship not covered<em class="tag v-2">Possible</em></a><a class="cell" href="#h8"><span>H8</span>Big quotes<em class="tag v-1">False</em></a><a class="cell" href="#h9"><span>H9</span>Customers who know us<em class="tag v-0">True</em></a><a class="cell" href="#h10"><span>H10</span>Who handles it<em class="tag v-2">Possible</em></a><a class="cell" href="#h11"><span>H11</span>Product lines<em class="tag v-0">True</em></a><a class="cell" href="#h12"><span>H12</span>Several things at once<em class="tag v-0">True</em></a><a class="cell" href="#h13"><span>H13</span>Packaging<em class="tag v-1">False</em></a><a class="cell" href="#h14"><span>H14</span>Bought-in parts<em class="tag v-2">Possible</em></a><a class="cell" href="#h15"><span>H15</span>Long lead times<em class="tag v-2">Possible</em></a><a class="cell" href="#h16"><span>H16</span>Not real deals<em class="tag v-2">Possible</em></a></div>
+</header>
+<main class="band">
+<section class="h" id="h1">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H1</span> Our prices are too high</h3>
+  <p>Won share falls from 44% to 25% as our price goes from 10% below our median for the part to 10% above.</p><p class="check">Same in every office, part family and account class.</p>
+ </div>
+ <figure><div class="yt">Won share, model estimate</div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="≤ −10% : 44%"><span>44%</span></div></div><div class="xl">≤ −10%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:72.3%" title="−10 to −3% : 38%"><span>38%</span></div></div><div class="xl">−10 to −3%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:64.2%" title="±3% : 33%"><span>33%</span></div></div><div class="xl">±3%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:56.9%" title="+3 to +10% : 30%"><span>30%</span></div></div><div class="xl">+3 to +10%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:48.5%" title="&gt; +10% : 25%"><span>25%</span></div></div><div class="xl">&gt; +10%</div></div></div><figcaption>Our price vs our median price for the part</figcaption></figure>
+</section>
+<section class="h" id="h2">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H2</span> We don&#x27;t give enough discount</h3>
+  <p>List price is the standard price for a part. A discount means pricing below list.</p><p>We have no part costs, so we can&#x27;t say if discounts are profitable.</p><p class="check">Lines with a list price only: 25% of all lines. They are ordered as often as the rest (31% vs 30%) and come from the same offices and product lines. Holds in both product lines.</p>
+ </div>
+ <figure><div class="yt">Per part line quoted</div><div class="legend"><span><i class="ref"></i>Lines ordered</span><span><i class=""></i>Average revenue per part listed at €100</span></div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar ref" style="height:45.8%" title="Above list Lines ordered: 26%"><span>26%</span></div><div class="bar" style="height:50.1%" title="Above list Average revenue per part listed at €100: €28"><span>€28</span></div></div><div class="xl">Above list</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:60.0%" title="0–5% Lines ordered: 33%"><span>33%</span></div><div class="bar" style="height:58.6%" title="0–5% Average revenue per part listed at €100: €33"><span>€33</span></div></div><div class="xl">0–5%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:63.4%" title="5–10% Lines ordered: 35%"><span>35%</span></div><div class="bar" style="height:58.8%" title="5–10% Average revenue per part listed at €100: €33"><span>€33</span></div></div><div class="xl">5–10%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:70.8%" title="10–15% Lines ordered: 39%"><span>39%</span></div><div class="bar" style="height:62.0%" title="10–15% Average revenue per part listed at €100: €34"><span>€34</span></div></div><div class="xl">10–15%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:85.0%" title="&gt; 15% Lines ordered: 47%"><span>47%</span></div><div class="bar" style="height:68.6%" title="&gt; 15% Average revenue per part listed at €100: €38"><span>€38</span></div></div><div class="xl">&gt; 15%</div></div></div><figcaption>Discount from list price</figcaption></figure>
+</section>
+<section class="h" id="h3">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H3</span> Our quotes go out too late</h3>
+  <p>Won share falls from 36% at 0–1 days to 18% at 11+ days.</p><p class="check">Few quotes are slow: 13% take 6–10 days, 3% take 11+. Request date logged on 43% of quotes.</p>
+ </div>
+ <figure><div class="yt">Won share, model estimate</div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="0–1 : 36%"><span>36%</span></div></div><div class="xl">0–1</div></div><div class="grp "><div class="bars"><div class="bar" style="height:82.4%" title="2–3 : 35%"><span>35%</span></div></div><div class="xl">2–3</div></div><div class="grp "><div class="bars"><div class="bar" style="height:75.5%" title="4–5 : 32%"><span>32%</span></div></div><div class="xl">4–5</div></div><div class="grp "><div class="bars"><div class="bar" style="height:64.7%" title="6–10 : 28%"><span>28%</span></div></div><div class="xl">6–10</div></div><div class="grp "><div class="bars"><div class="bar" style="height:41.5%" title="11+ : 18%"><span>18%</span></div></div><div class="xl">11+</div></div></div><figcaption>Days from customer request to quote</figcaption></figure>
+</section>
+<section class="h" id="h4">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H4</span> Some customers simply favour other suppliers</h3>
+  <p>We have no data on other suppliers.</p><p>Some truth to it: with price, lines and response time equal, 26 of 220 customers are won under 20% (p &lt; 0.001).</p>
+ </div>
+ <figure><div class="yt">Customers with 20+ quotes</div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar" style="height:35.1%" title="&lt;20% : 26"><span>26</span></div></div><div class="xl">&lt;20%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="20–30% : 63"><span>63</span></div></div><div class="xl">20–30%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:83.7%" title="30–40% : 62"><span>62</span></div></div><div class="xl">30–40%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:67.5%" title="40–50% : 50"><span>50</span></div></div><div class="xl">40–50%</div></div><div class="grp "><div class="bars"><div class="bar" style="height:25.6%" title="50%+ : 19"><span>19</span></div></div><div class="xl">50%+</div></div></div><figcaption>Customer&#x27;s won share, model estimate</figcaption></figure>
+</section>
+<section class="h" id="h5">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H5</span> Some types of parts are easier for others to supply</h3>
+  <p>Compressor parts are ordered on 24% of lines, other part families on 32–33%.</p><p>We have no data on other suppliers, so we can&#x27;t say why.</p>
+ </div>
+ <figure><div class="yt">Share of part lines ordered</div><div class="plot" style="--n:6"><div class="grp "><div class="bars"><div class="bar" style="height:61.6%" title="Compressor parts : 24%"><span>24%</span></div></div><div class="xl">Compressor parts</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:81.4%" title="Electrical : 32%"><span>32%</span></div></div><div class="xl">Electrical</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:82.2%" title="Hydraulics : 32%"><span>32%</span></div></div><div class="xl">Hydraulics</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:84.2%" title="Seals &amp; gaskets : 33%"><span>33%</span></div></div><div class="xl">Seals &amp; gaskets</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:85.0%" title="Structural : 33%"><span>33%</span></div></div><div class="xl">Structural</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:81.9%" title="Wear parts : 32%"><span>32%</span></div></div><div class="xl">Wear parts</div></div></div><figcaption>Part family</figcaption></figure>
+</section>
+<section class="h" id="h6">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H6</span> Quotes with many lines are harder to win</h3>
+  <p>Won share falls from 39% with 1 line to 25% with 11+ lines.</p><p class="check">Holds in the model, with quote value included.</p>
+ </div>
+ <figure><div class="yt">Won share, model estimate</div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="1 : 39%"><span>39%</span></div></div><div class="xl">1</div></div><div class="grp "><div class="bars"><div class="bar" style="height:75.7%" title="2–3 : 35%"><span>35%</span></div></div><div class="xl">2–3</div></div><div class="grp "><div class="bars"><div class="bar" style="height:70.1%" title="4–6 : 32%"><span>32%</span></div></div><div class="xl">4–6</div></div><div class="grp "><div class="bars"><div class="bar" style="height:65.5%" title="7–10 : 30%"><span>30%</span></div></div><div class="xl">7–10</div></div><div class="grp "><div class="bars"><div class="bar" style="height:53.2%" title="11+ : 25%"><span>25%</span></div></div><div class="xl">11+</div></div></div><figcaption>Part lines in the quote</figcaption></figure>
+</section>
+<section class="h" id="h7">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H7</span> Customers want more of the ship covered than we offer</h3>
+  <p>Not testable.</p><p>The data records what we quoted, not what the customer asked for that we don&#x27;t supply.</p>
+ </div>
+ 
+</section>
+<section class="h" id="h8">
+ <div class="words">
+  <p class="tag v-1">False</p>
+  <h3><span>H8</span> Big quotes are won less often</h3>
+  <p>Actual: the top 20% by value wins 28%, the bottom 20% wins 39%.</p><p>Model estimate: every group wins 33–34%. Line count, not value, explains the drop.</p>
+ </div>
+ <figure><div class="yt">Won share</div><div class="legend"><span><i class="ref"></i>Actual</span><span><i class=""></i>Model estimate</span></div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar ref" style="height:85.0%" title="Lowest 20% Actual: 39%"><span>39%</span></div><div class="bar" style="height:73.2%" title="Lowest 20% Model estimate: 34%"><span>34%</span></div></div><div class="xl">Lowest 20%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:80.2%" title="20–40% Actual: 37%"><span>37%</span></div><div class="bar" style="height:74.7%" title="20–40% Model estimate: 34%"><span>34%</span></div></div><div class="xl">20–40%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:73.9%" title="40–60% Actual: 34%"><span>34%</span></div><div class="bar" style="height:73.4%" title="40–60% Model estimate: 34%"><span>34%</span></div></div><div class="xl">40–60%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:68.2%" title="60–80% Actual: 31%"><span>31%</span></div><div class="bar" style="height:72.1%" title="60–80% Model estimate: 33%"><span>33%</span></div></div><div class="xl">60–80%</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:61.4%" title="Top 20% Actual: 28%"><span>28%</span></div><div class="bar" style="height:74.9%" title="Top 20% Model estimate: 34%"><span>34%</span></div></div><div class="xl">Top 20%</div></div></div><figcaption>Quote value, 5 equal groups</figcaption></figure>
+</section>
+<section class="h" id="h9">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H9</span> Customers who know us well buy more often</h3>
+  <p>Won share rises from 30% with no earlier orders to 37–38% with 21+.</p><p class="check">By account class: key accounts 43%, unclassified 30%.</p>
+ </div>
+ <figure><div class="yt">Won share, model estimate</div><div class="plot" style="--n:5"><div class="grp "><div class="bars"><div class="bar" style="height:68.5%" title="0 : 30%"><span>30%</span></div></div><div class="xl">0</div></div><div class="grp "><div class="bars"><div class="bar" style="height:68.9%" title="1–5 : 30%"><span>30%</span></div></div><div class="xl">1–5</div></div><div class="grp "><div class="bars"><div class="bar" style="height:75.1%" title="6–20 : 33%"><span>33%</span></div></div><div class="xl">6–20</div></div><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="21–50 : 38%"><span>38%</span></div></div><div class="xl">21–50</div></div><div class="grp "><div class="bars"><div class="bar" style="height:84.1%" title="51+ : 37%"><span>37%</span></div></div><div class="xl">51+</div></div></div><figcaption>Customer&#x27;s orders before the quote</figcaption></figure>
+</section>
+<section class="h" id="h10">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H10</span> It depends on who handles the quote</h3>
+  <p>The two teams in each office win the same (p = 0.28).</p><p>Knowing how the teams split the work would help answer it.</p><p class="check">No salesperson field, so the sales team is the closest measure. Key account managers can&#x27;t be separated from their fixed set of customers.</p>
+ </div>
+ <figure><div class="yt">Won share, model estimate</div><div class="legend"><span><i class="ref"></i>Team A</span><span><i class=""></i>Team B</span></div><div class="plot dense" style="--n:8"><div class="grp "><div class="bars"><div class="bar ref" style="height:77.5%" title="M01 Team A: 34%"><span>34%</span></div><div class="bar" style="height:75.3%" title="M01 Team B: 33%"><span>33%</span></div></div><div class="xl">M01</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:79.1%" title="M02 Team A: 35%"><span>35%</span></div><div class="bar" style="height:71.9%" title="M02 Team B: 32%"><span>32%</span></div></div><div class="xl">M02</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:85.0%" title="M03 Team A: 38%"><span>38%</span></div><div class="bar" style="height:82.5%" title="M03 Team B: 36%"><span>36%</span></div></div><div class="xl">M03</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:75.3%" title="M04 Team A: 33%"><span>33%</span></div><div class="bar" style="height:66.0%" title="M04 Team B: 29%"><span>29%</span></div></div><div class="xl">M04</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:77.8%" title="M05 Team A: 34%"><span>34%</span></div><div class="bar" style="height:73.2%" title="M05 Team B: 32%"><span>32%</span></div></div><div class="xl">M05</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:74.4%" title="M06 Team A: 33%"><span>33%</span></div><div class="bar" style="height:82.5%" title="M06 Team B: 36%"><span>36%</span></div></div><div class="xl">M06</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:69.9%" title="M07 Team A: 31%"><span>31%</span></div><div class="bar" style="height:75.5%" title="M07 Team B: 33%"><span>33%</span></div></div><div class="xl">M07</div></div><div class="grp "><div class="bars"><div class="bar ref" style="height:70.8%" title="M08 Team A: 31%"><span>31%</span></div><div class="bar" style="height:76.9%" title="M08 Team B: 34%"><span>34%</span></div></div><div class="xl">M08</div></div></div><figcaption>Office</figcaption></figure>
+</section>
+<section class="h" id="h11">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H11</span> Some product lines are harder to win than others</h3>
+  <p>Compressors 26%, cargo handling 36%.</p><p class="check">Same gap in every office.</p>
+ </div>
+ <figure><div class="yt">Won share</div><div class="plot" style="--n:2"><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="Cargo handling : 36%"><span>36%</span></div></div><div class="xl">Cargo handling</div></div><div class="grp "><div class="bars"><div class="bar" style="height:62.9%" title="Compressors : 26%"><span>26%</span></div></div><div class="xl">Compressors</div></div></div><figcaption>Product line</figcaption></figure>
+</section>
+<section class="h" id="h12">
+ <div class="words">
+  <p class="tag v-0">True</p>
+  <h3><span>H12</span> Losses come from several things at once</h3>
+  <p>Top 20% by value alone: 38%, same as none (37%). Add 7+ lines: 27%. Add response over 5 days: 20%.</p><p>No extra penalty: the single effects add up to 19%.</p><p class="check">Order follows the belief&#x27;s example: a large, complex quote that is also late. Quotes with a logged request date only.</p>
+ </div>
+ <figure><div class="yt">Won share</div><div class="plot" style="--n:4"><div class="grp "><div class="bars"><div class="bar" style="height:83.2%" title="None : 37%"><span>37%</span></div></div><div class="xl">None</div></div><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="Top 20% value : 38%"><span>38%</span></div></div><div class="xl">Top 20% value</div></div><div class="grp "><div class="bars"><div class="bar" style="height:61.2%" title="+ 7+ lines : 27%"><span>27%</span></div></div><div class="xl">+ 7+ lines</div></div><div class="grp "><div class="bars"><div class="bar" style="height:45.5%" title="+ over 5 days : 20%"><span>20%</span></div></div><div class="xl">+ over 5 days</div></div></div><figcaption>Factors added one at a time</figcaption></figure>
+</section>
+<section class="h" id="h13">
+ <div class="words">
+  <p class="tag v-1">False</p>
+  <h3><span>H13</span> How the offer is packaged changes the result</h3>
+  <p>Express, standard and package offers each win 36%.</p><p class="check">Compressor quotes have their own label in SAP and are left out (H11).</p>
+ </div>
+ <figure><div class="yt">Won share</div><div class="plot" style="--n:3"><div class="grp "><div class="bars"><div class="bar" style="height:84.5%" title="Express : 36%"><span>36%</span></div></div><div class="xl">Express</div></div><div class="grp "><div class="bars"><div class="bar" style="height:85.0%" title="Package : 36%"><span>36%</span></div></div><div class="xl">Package</div></div><div class="grp "><div class="bars"><div class="bar" style="height:83.1%" title="Standard : 36%"><span>36%</span></div></div><div class="xl">Standard</div></div></div><figcaption>How the offer is packaged</figcaption></figure>
+</section>
+<section class="h" id="h14">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H14</span> Parts we must buy in lose more than parts on the shelf</h3>
+  <p>We only have stock on 15 Nov 2026, after all the quotes, so we can&#x27;t tell whether a part was in stock when it was quoted. The data also doesn&#x27;t say which parts are bought in.</p><p>Saving a stock snapshot every month would answer it.</p>
+ </div>
+ 
+</section>
+<section class="h" id="h15">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H15</span> Long lead times lose orders</h3>
+  <p>These are reasons reps pick by hand. No system records lead times, so we can&#x27;t check them.</p><p>Recording the promised delivery date on each quote would answer it.</p>
+ </div>
+ <figure><div class="yt">Share of rejected lines</div><div class="plot" style="--n:5"><div class="grp dim"><div class="bars"><div class="bar" style="height:85.0%" title="Price : 37%"><span>37%</span></div></div><div class="xl">Price</div></div><div class="grp "><div class="bars"><div class="bar" style="height:58.9%" title="Lead time : 26%"><span>26%</span></div></div><div class="xl">Lead time</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:51.1%" title="Offer expired : 22%"><span>22%</span></div></div><div class="xl">Offer expired</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:25.7%" title="Competitor : 11%"><span>11%</span></div></div><div class="xl">Competitor</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:6.6%" title="Not needed : 3%"><span>3%</span></div></div><div class="xl">Not needed</div></div></div><figcaption>Reason the rep entered in SAP</figcaption></figure>
+</section>
+<section class="h" id="h16">
+ <div class="words">
+  <p class="tag v-2">Possible</p>
+  <h3><span>H16</span> Many lost quotes were never real deals</h3>
+  <p>These are reasons reps pick by hand. No system records whether a request was a real deal, so we can&#x27;t check them.</p><p class="check">No reason: no opportunity, or the loss reason is blank or Not specified.</p>
+ </div>
+ <figure><div class="yt">Share of lost quotes</div><div class="plot" style="--n:8"><div class="grp "><div class="bars"><div class="bar" style="height:6.9%" title="Budget enquiry : 5%"><span>5%</span></div></div><div class="xl">Budget enquiry</div></div><div class="grp "><div class="bars"><div class="bar" style="height:11.5%" title="Withdrawn or dormant : 8%"><span>8%</span></div></div><div class="xl">Withdrawn or dormant</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:16.1%" title="Offer expired : 11%"><span>11%</span></div></div><div class="xl">Offer expired</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:10.6%" title="Price : 7%"><span>7%</span></div></div><div class="xl">Price</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:8.8%" title="Lead time : 6%"><span>6%</span></div></div><div class="xl">Lead time</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:4.3%" title="Response time : 3%"><span>3%</span></div></div><div class="xl">Response time</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:3.7%" title="Other : 2%"><span>2%</span></div></div><div class="xl">Other</div></div><div class="grp dim"><div class="bars"><div class="bar" style="height:85.0%" title="No reason : 58%"><span>58%</span></div></div><div class="xl">No reason</div></div></div><figcaption>Salesforce reason</figcaption></figure>
+</section></main>
+<footer class="band method">
+ <h2>How to read this</h2>
+ <div class="cols">
+  <div><h3>Measures</h3><p>Won share: ordered value ÷ quoted value, so a half-ordered quote counts as half won.</p></div>
+  <div><h3>Model estimate</h3><p>Linear regression on the cleaned data. Input fields: price vs median, value, line count, response time, earlier orders, account class, package, sales team. Output field is won share.</p></div>
+  <div><h3>Left out</h3><p>534 recent quotes: their orders may not have arrived yet. 649 quotes with an overwritten creation date are kept, but left out of response time and earlier orders.</p></div>
+  <div><h3>AI</h3><p>Claude Code wrote the analysis code. Graphs, conclusions and verdicts reviewed by me.</p></div>
+ </div>
+ <p class="small">Data: SAP quotes and orders, Salesforce opportunities, PLM parts and stock, Jan 2023 to Sep 2026. 14,466 quotes, 66,523 part lines. Dummy data made up for this assignment.</p>
+</footer>
+</body></html>

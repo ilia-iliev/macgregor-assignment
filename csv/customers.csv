@@ -1,0 +1,241 @@
+sap_customer_id,customer_name,country,account_group
+100000,Corvane Lines Pte. Ltd.,Denmark,Ship manager
+100009,Granholm Marine AS,Cyprus,Ship owner
+100017,Granholm Marine Holding Pte. Ltd.,Cyprus,Ship manager
+100022,Ostrander Bulk Pte. Ltd.,Denmark,Ship owner
+100033,Ostrander Bulk Management AB,Denmark,Ship owner
+100039,Ostrander Bulk Fleet Ltd,Denmark,Ship owner
+100046,Ostrander Bulk Europe Inc.,Denmark,Ship owner
+100049,Ostrander Bulk Fleet Pte. Ltd.,Denmark,Ship manager
+100057,Ostrander Bulk Technical S.A.,China,Ship manager
+100068,Northgale Tankers A/S,Denmark,Ship owner
+100073,Northgale Tankers Technical Pte. Ltd.,Denmark,Ship manager
+100078,Northgale Tankers Fleet AS,Denmark,Ship manager
+100085,Northgale Tankers Management AS,Denmark,Ship owner
+100095,Northgale Tankers Europe AS,Denmark,Distributor
+100098,"Halvard Bulk Co., Ltd.",United Kingdom,Ship manager
+100106,"Halvard Bulk Europe Co., Ltd.",Denmark,Distributor
+100115,Halvard Bulk Fleet GmbH,United Kingdom,Ship owner
+100119,Halvard Bulk Fleet S.A.,Netherlands,Ship owner
+100127,Corvane Bulk Ltd,United Arab Emirates,Ship manager
+100138,"Corvane Bulk Fleet Co., Ltd.",United Arab Emirates,Ship manager
+100142,Arcturus Shipping Inc.,Sweden,Ship manager
+100149,Kirkhaven Navigation AS,Singapore,Ship manager
+100156,Kirkhaven Navigation Technical AS,United Kingdom,Distributor
+100165,Kirkhaven Navigation Technical GmbH,Singapore,Ship owner
+100173,"Kirkhaven Navigation Holding Co., Ltd.",Singapore,Ship manager
+100180,Kirkhaven Navigation Technical A/S,Cyprus,Ship owner
+100185,Kirkhaven Navigation Fleet AB,United Arab Emirates,Ship owner
+100191,Isola Shipping S.A.,Norway,Ship owner
+100199,Isola Shipping Management AB,Cyprus,Shipyard
+100203,Isola Shipping Chartering Ltd,Norway,Ship owner
+100215,Isola Shipping Management Ltd,Norway,Ship owner
+100217,Quillon Marine Inc.,Sweden,Ship owner
+100228,Quillon Marine Fleet Inc.,Sweden,Ship owner
+100235,"Kirkhaven Marine Co., Ltd.",United Arab Emirates,Ship manager
+100238,Kirkhaven Marine Holding B.V.,Netherlands,Ship owner
+100245,Kirkhaven Marine Management Ltd,Singapore,Ship manager
+100257,Kirkhaven Marine Technical AS,Greece,Ship owner
+100259,Kirkhaven Marine Management Pte. Ltd.,United Arab Emirates,Ship manager
+100270,Kirkhaven Marine Chartering AS,Japan,Ship owner
+100277,Elmsund Navigation B.V.,United Arab Emirates,Ship owner
+100285,Corvane Marine Inc.,Norway,Ship manager
+100288,"Saltmarsh Tankers Co., Ltd.",USA,Ship owner
+100297,Umbra Bulk B.V.,Japan,Ship owner
+100304,Umbra Bulk Holding GmbH,United Kingdom,Ship owner
+100311,Umbra Bulk Europe S.A.,Japan,Shipyard
+100320,Umbra Bulk Europe AS,Japan,Ship owner
+100327,Driftwood Bulk Ltd,Denmark,Ship owner
+100330,Driftwood Bulk Holding AB,Germany,Ship owner
+100340,Driftwood Bulk Asia B.V.,Denmark,Ship owner
+100347,Driftwood Bulk Management B.V.,Denmark,Ship manager
+100351,Driftwood Bulk Holding GmbH,Denmark,Ship manager
+100361,Isola Carriers AS,Netherlands,Distributor
+100367,Isola Carriers Chartering Pte. Ltd.,Netherlands,Ship manager
+100373,Tidewell Navigation S.A.,South Korea,Ship manager
+100383,Caldera Shipmanagement GmbH,USA,Ship manager
+100386,Caldera Shipmanagement Technical B.V.,Japan,Distributor
+100394,Umbra Marine AB,Greece,Ship manager
+100399,Fjellby Shipmanagement GmbH,Greece,Ship owner
+100411,Fjellby Shipmanagement Technical Inc.,Greece,Ship owner
+100416,Fjellby Shipmanagement Chartering GmbH,Greece,Ship manager
+100425,"Tidewell Offshore Co., Ltd.",South Korea,Distributor
+100427,Halvard Navigation GmbH,Singapore,Ship manager
+100438,"Zephyrine Maritime Co., Ltd.",Greece,Ship owner
+100444,Altamar Lines B.V.,United Arab Emirates,Ship manager
+100448,"Altamar Lines Technical Co., Ltd.",United Arab Emirates,Ship owner
+100456,Altamar Lines Holding A/S,United Arab Emirates,Ship manager
+100465,Altamar Lines Asia Ltd,Sweden,Ship owner
+100471,Altamar Lines Management Inc.,United Arab Emirates,Ship owner
+100478,Corvane Shipmanagement AB,Germany,Ship manager
+100484,Corvane Shipmanagement Holding B.V.,Cyprus,Ship manager
+100490,Corvane Shipmanagement Europe Inc.,Germany,Distributor
+100502,Elmsund Offshore Pte. Ltd.,United Kingdom,Ship owner
+100509,Elmsund Offshore Management S.A.,Sweden,Ship manager
+100512,Elmsund Offshore Management B.V.,United Kingdom,Ship manager
+100522,Elmsund Offshore Europe B.V.,Sweden,Ship manager
+100528,Cindral Shipmanagement AS,Germany,Ship manager
+100537,Cindral Shipmanagement Management B.V.,United Arab Emirates,Ship manager
+100540,"Cindral Shipmanagement Holding Co., Ltd.",Germany,Ship owner
+100550,Cindral Shipmanagement Chartering Ltd,United Arab Emirates,Shipyard
+100557,Cindral Shipmanagement Technical Ltd,USA,Ship manager
+100564,Nordvik Maritime Inc.,Sweden,Shipyard
+100571,"Nordvik Maritime Management Co., Ltd.",Sweden,Ship owner
+100577,Nordvik Maritime Management S.A.,Sweden,Distributor
+100582,Nordvik Maritime Holding A/S,Sweden,Ship manager
+100591,Nordvik Maritime Management Ltd,Sweden,Ship owner
+100596,Nordvik Maritime Asia Inc.,Sweden,Distributor
+100607,"Iversen Maritime Co., Ltd.",USA,Ship owner
+100609,"Iversen Maritime Holding Co., Ltd.",Germany,Ship owner
+100620,Iversen Maritime Fleet Ltd,Singapore,Ship manager
+100623,Iversen Maritime Technical A/S,USA,Ship manager
+100631,Mistral Navigation AB,USA,Ship owner
+100640,Mistral Navigation Holding A/S,USA,Ship owner
+100646,Mistral Navigation Asia Pte. Ltd.,USA,Ship manager
+100654,Mistral Navigation Technical Pte. Ltd.,USA,Ship owner
+100660,Mistral Navigation Management Inc.,USA,Ship manager
+100665,"Mistral Marine Co., Ltd.",Netherlands,Ship owner
+100675,Mistral Marine Chartering GmbH,Denmark,Ship owner
+100684,Mistral Marine Holding S.A.,Sweden,Shipyard
+100687,Mistral Marine Fleet Ltd,Netherlands,Ship manager
+100695,Mistral Marine Asia Ltd,Netherlands,Distributor
+100705,Saltmarsh Shipmanagement Ltd,Singapore,Ship owner
+100710,Saltmarsh Shipmanagement Asia AS,Singapore,Ship owner
+100718,Saltmarsh Shipmanagement Holding Pte. Ltd.,Singapore,Ship owner
+100726,Pellucid Tankers Pte. Ltd.,Cyprus,Ship owner
+100733,Pellucid Tankers Chartering Pte. Ltd.,Cyprus,Ship owner
+100739,Pellucid Tankers Management S.A.,Cyprus,Ship manager
+100743,Pellucid Tankers Asia Ltd,Cyprus,Ship owner
+100751,Pellucid Tankers Chartering Inc.,Cyprus,Ship owner
+100758,Pellucid Tankers Technical Pte. Ltd.,Cyprus,Ship owner
+100764,Driftwood Maritime Ltd,Greece,Ship manager
+100772,Iversen Shipping Ltd,United Arab Emirates,Ship owner
+100778,Iversen Shipping Management GmbH,United Arab Emirates,Ship manager
+100786,Iversen Shipping Asia S.A.,United Arab Emirates,Ship owner
+100793,Iversen Shipping Europe B.V.,Germany,Ship manager
+100801,Iversen Shipping Asia B.V.,Cyprus,Ship owner
+100809,"Isola Lines Co., Ltd.",Denmark,Ship owner
+100815,Kestrel Bulk Pte. Ltd.,South Korea,Ship manager
+100821,"Kestrel Bulk Asia Co., Ltd.",South Korea,Ship manager
+100830,Kestrel Bulk Chartering AB,United Kingdom,Ship owner
+100833,Kestrel Bulk Holding S.A.,South Korea,Ship owner
+100841,Brightwater Marine AS,Germany,Ship owner
+100852,Brightwater Marine Asia Pte. Ltd.,Netherlands,Ship owner
+100855,Brightwater Marine Management GmbH,Germany,Ship manager
+100864,Brightwater Marine Holding AB,Greece,Ship manager
+100869,"Brightwater Marine Asia Co., Ltd.",Denmark,Ship owner
+100876,Elmsund Carriers B.V.,Denmark,Ship owner
+100885,Elmsund Carriers Management B.V.,Sweden,Ship manager
+100890,Elmsund Carriers Asia Inc.,Denmark,Ship manager
+100900,Brightwater Navigation A/S,Norway,Ship owner
+100903,Brightwater Navigation Fleet B.V.,Cyprus,Ship owner
+100914,Brightwater Navigation Europe Pte. Ltd.,Greece,Ship owner
+100922,Brightwater Navigation Holding GmbH,USA,Distributor
+100929,Elmsund Shipmanagement B.V.,Cyprus,Ship manager
+100936,Elmsund Shipmanagement Technical AS,Netherlands,Shipyard
+100939,Elmsund Shipmanagement Holding Ltd,Netherlands,Ship manager
+100945,Aldren Bulk AB,Japan,Ship owner
+100952,Northgale Shipmanagement B.V.,Greece,Ship owner
+100961,Northgale Shipmanagement Chartering Pte. Ltd.,Greece,Ship manager
+100970,Westerhavn Shipmanagement AB,United Kingdom,Ship manager
+100974,Westerhavn Shipmanagement Chartering AB,China,Shipyard
+100984,Westerhavn Shipmanagement Fleet Ltd,United Kingdom,Ship manager
+100992,Westerhavn Shipmanagement Management Ltd,United Kingdom,Ship manager
+100998,Westerhavn Shipmanagement Europe B.V.,Netherlands,Ship owner
+101003,Westerhavn Shipmanagement Europe Pte. Ltd.,Singapore,Ship owner
+101008,Zephyrine Shipping B.V.,Japan,Ship owner
+101018,Zephyrine Shipping Chartering AS,Japan,Ship manager
+101027,Zephyrine Shipping Holding S.A.,Japan,Ship owner
+101030,Zephyrine Shipping Holding Ltd,Singapore,Ship manager
+101041,Solberg Bulk Ltd,China,Ship owner
+101045,Vellmar Lines A/S,USA,Ship owner
+101050,"Vellmar Lines Chartering Co., Ltd.",Netherlands,Ship owner
+101058,Vellmar Lines Management B.V.,USA,Ship manager
+101065,"Glimmer Offshore Co., Ltd.",Singapore,Ship owner
+101074,Glimmer Offshore Holding Pte. Ltd.,China,Ship manager
+101083,Glimmer Offshore Europe Pte. Ltd.,Singapore,Shipyard
+101089,Lumen Navigation Inc.,United Kingdom,Shipyard
+101094,"Saltmarsh Navigation Co., Ltd.",Netherlands,Ship owner
+101099,Saltmarsh Navigation Technical Inc.,South Korea,Ship owner
+101110,Saltmarsh Navigation Asia Ltd,United Kingdom,Ship owner
+101118,"Saltmarsh Navigation Management Co., Ltd.",Netherlands,Ship owner
+101125,Saltmarsh Navigation Chartering Ltd,Netherlands,Ship owner
+101128,Lumen Marine B.V.,USA,Ship manager
+101134,Lumen Marine Chartering Pte. Ltd.,Norway,Ship owner
+101143,Lumen Marine Management Inc.,Singapore,Ship owner
+101148,Lumen Marine Management Pte. Ltd.,USA,Ship owner
+101159,Lumen Marine Europe S.A.,USA,Ship manager
+101166,Lumen Marine Fleet Inc.,USA,Ship owner
+101171,Glimmer Navigation A/S,Denmark,Ship manager
+101180,Glimmer Navigation Fleet Inc.,United Arab Emirates,Ship manager
+101186,Glimmer Navigation Holding GmbH,Denmark,Ship manager
+101190,Glimmer Navigation Management AB,Denmark,Ship manager
+101199,Tidewell Shipping AS,USA,Ship manager
+101207,Tidewell Shipping Fleet Ltd,USA,Ship owner
+101212,Tidewell Shipping Asia Pte. Ltd.,USA,Ship manager
+101220,Tidewell Shipping Chartering Ltd,USA,Ship owner
+101230,Thalassa Bulk Inc.,Netherlands,Ship manager
+101236,Thalassa Bulk Fleet A/S,Norway,Ship owner
+101242,Thalassa Bulk Holding AS,Netherlands,Ship owner
+101251,Fairhaven Tankers A/S,Cyprus,Ship manager
+101255,Fairhaven Tankers Holding Ltd,Cyprus,Ship owner
+101265,"Bluefin Marine Co., Ltd.",United Kingdom,Ship owner
+101267,Bluefin Marine Technical Ltd,United Kingdom,Ship owner
+101275,Bluefin Marine Chartering Inc.,United Kingdom,Ship manager
+101282,Bluefin Marine Asia Inc.,Singapore,Ship owner
+101291,Halvard Maritime B.V.,Singapore,Ship owner
+101296,Halvard Maritime Asia Inc.,Singapore,Ship owner
+101303,Halvard Maritime Europe Pte. Ltd.,Singapore,Shipyard
+101312,Halvard Maritime Holding AS,Singapore,Ship owner
+101317,Halvard Maritime Europe A/S,Singapore,Ship manager
+101326,Halvard Maritime Management B.V.,Singapore,Ship owner
+101332,Vantor Maritime A/S,United Kingdom,Shipyard
+101338,Ostrander Lines AB,United Arab Emirates,Ship owner
+101346,Ostrander Lines Fleet S.A.,United Arab Emirates,Ship owner
+101355,Ostrander Lines Management Ltd,United Arab Emirates,Ship owner
+101361,Ostrander Lines Europe B.V.,United Arab Emirates,Ship manager
+101369,Isola Shipmanagement B.V.,USA,Shipyard
+101372,Isola Shipmanagement Holding GmbH,Netherlands,Ship owner
+101384,Isola Shipmanagement Management AB,USA,Ship owner
+101389,Isola Shipmanagement Fleet S.A.,Netherlands,Ship owner
+101397,Isola Shipmanagement Holding AS,USA,Ship owner
+101400,"Elmsund Maritime Co., Ltd.",Cyprus,Ship manager
+101407,Bluefin Lines Inc.,USA,Ship owner
+101416,Bluefin Lines Holding AS,Sweden,Ship owner
+101423,Bluefin Lines Technical Pte. Ltd.,USA,Ship manager
+101432,Bluefin Lines Asia AS,Norway,Ship owner
+101437,Bluefin Lines Europe GmbH,USA,Ship owner
+101444,Bluefin Lines Technical A/S,United Kingdom,Ship manager
+101450,Aldren Offshore Inc.,United Kingdom,Distributor
+101459,"Aldren Offshore Fleet Co., Ltd.",United Arab Emirates,Ship owner
+101463,Aldren Offshore Technical GmbH,USA,Ship manager
+101470,Aldren Offshore Technical B.V.,United Arab Emirates,Ship owner
+101479,Aldren Offshore Technical S.A.,United Kingdom,Ship owner
+101486,Westerhavn Marine Pte. Ltd.,Denmark,Ship manager
+101495,Westerhavn Marine Management B.V.,Denmark,Ship manager
+101503,Westerhavn Marine Europe Pte. Ltd.,Netherlands,Shipyard
+101509,Westerhavn Marine Holding Ltd,Denmark,Ship owner
+101512,Westerhavn Marine Chartering AB,Denmark,Ship owner
+101519,Westerhavn Marine Holding Inc.,United Kingdom,Ship manager
+101526,Dunmore Offshore B.V.,Netherlands,Ship manager
+101533,Dunmore Offshore Management Pte. Ltd.,Denmark,Ship owner
+101543,Vantor Carriers B.V.,Norway,Ship owner
+101549,Vantor Carriers Management S.A.,South Korea,Ship owner
+101555,Vantor Carriers Chartering GmbH,United Arab Emirates,Ship owner
+101563,Vantor Carriers Chartering AS,Cyprus,Distributor
+101571,Vantor Carriers Fleet B.V.,Germany,Distributor
+101579,Seaborne Crest Marine A/S,Netherlands,Ship manager
+101582,Seaborne Crest Marine Management B.V.,Netherlands,Ship owner
+101589,Seaborne Crest Marine Management Inc.,China,Ship manager
+101601,Solberg Tankers AS,South Korea,Ship owner
+101607,Solberg Tankers Chartering S.A.,South Korea,Ship owner
+101610,Solberg Tankers Management Ltd,South Korea,Ship owner
+101618,Solberg Tankers Europe Pte. Ltd.,South Korea,Distributor
+101624,Solberg Tankers Holding AB,South Korea,Ship owner
+101634,Solberg Tankers Asia A/S,Denmark,Ship owner
+101642,"Zephyrine Lines Co., Ltd.",Germany,Ship owner
+101649,Zephyrine Lines Technical AB,Germany,Ship owner
+101654,Zephyrine Lines Fleet AS,Germany,Ship owner
+101663,Zephyrine Lines Asia AB,Germany,Ship owner
+101666,"Zephyrine Lines Europe Co., Ltd.",Norway,Ship owner
+101675,Zephyrine Lines Holding S.A.,Germany,Ship owner

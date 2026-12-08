@@ -1,0 +1,1377 @@
+imo_number,vessel_name,ship_type,ship_type_detail,build_year,deadweight_t,ship_manager
+9000000,Corvane Express 6,General Cargo,Multi-purpose,1998,188000,Corvane Lines Pte. Ltd.
+9000014,Corvane Glory 6,General Cargo,Multi-purpose,1998,175000,Corvane Lines Pte. Ltd.
+9000030,Corvane Fortune,Tanker,Product Tanker,2021,184000,Corvane Lines Pte. Ltd.
+9000044,Corvane Pioneer,Ro-Ro,Ro-Ro Cargo,2006,10000,Corvane Lines Pte. Ltd.
+9000056,Corvane Fortune 2,Passenger,Ro-Pax,2016,29000,Corvane Lines Pte. Ltd.
+9000068,Corvane Crest,Bulk Carrier,Supramax,1997,10000,Corvane Lines Pte. Ltd.
+9000083,Granholm Venture 7,Bulk Carrier,Panamax,2007,172000,Granholm Marine AS
+9000097,Granholm Express 3,Bulk Carrier,Capesize,2011,35000,Granholm Marine AS
+9000111,Granholm Wave 8,Ro-Ro,Car Carrier,2007,27000,Granholm Marine AS
+9000110,Granholm Glory,Container Ship,Post-Panamax,2014,137000,Granholm Marine AS
+9000131,Granholm Star,Tanker,Chemical Tanker,1997,167000,Granholm Marine Holding Pte. Ltd.
+9000149,Granholm Horizon,Offshore,Platform Supply,2000,133000,Granholm Marine Holding Pte. Ltd.
+9000150,Ostrander Glory,Tanker,Chemical Tanker,2004,160000,Ostrander Bulk Pte. Ltd.
+9000173,Ostrander Trader,Ro-Ro,Ro-Ro Cargo,2016,60000,Ostrander Bulk Pte. Ltd.
+9000183,Ostrander Star,Ro-Ro,Car Carrier,2022,64000,Ostrander Bulk Pte. Ltd.
+9000197,Ostrander Venture 8,Container Ship,Post-Panamax,2025,38000,Ostrander Bulk Pte. Ltd.
+9000212,Ostrander Fortune,Container Ship,Feeder,2024,118000,Ostrander Bulk Pte. Ltd.
+9000225,Ostrander Venture,Tanker,Chemical Tanker,1998,149000,Ostrander Bulk Management AB
+9000234,Ostrander Dawn 2,Bulk Carrier,Panamax,1996,165000,Ostrander Bulk Management AB
+9000254,Ostrander Express,Bulk Carrier,Panamax,2011,121000,Ostrander Bulk Management AB
+9000267,Ostrander Fortune,Bulk Carrier,Handysize,2021,204000,Ostrander Bulk Fleet Ltd
+9000279,Ostrander Horizon,Container Ship,Panamax Container,2012,172000,Ostrander Bulk Fleet Ltd
+9000293,Ostrander Voyager,Tanker,Product Tanker,2007,202000,Ostrander Bulk Fleet Ltd
+9000300,Ostrander Island 2,Container Ship,Post-Panamax,2010,143000,Ostrander Bulk Fleet Ltd
+9000320,Ostrander Island,Tanker,Chemical Tanker,2019,67000,Ostrander Bulk Fleet Ltd
+9000330,Ostrander Horizon,Offshore,Platform Supply,2023,17000,Ostrander Bulk Fleet Ltd
+9000341,Ostrander Spirit,Container Ship,Feeder,2021,168000,Ostrander Bulk Europe Inc.
+9000350,Ostrander Pioneer 6,Bulk Carrier,Supramax,2015,114000,Ostrander Bulk Europe Inc.
+9000371,Ostrander Crest 5,Tanker,Crude Tanker,2020,128000,Ostrander Bulk Europe Inc.
+9000379,Ostrander Express,Ro-Ro,Car Carrier,2021,185000,Ostrander Bulk Fleet Pte. Ltd.
+9000396,Ostrander Pioneer,Bulk Carrier,Panamax,2007,24000,Ostrander Bulk Fleet Pte. Ltd.
+9000403,Ostrander Hope,Tanker,Product Tanker,2004,206000,Ostrander Bulk Fleet Pte. Ltd.
+9000420,Ostrander Venture 6,Bulk Carrier,Handysize,1997,149000,Ostrander Bulk Fleet Pte. Ltd.
+9000421,Ostrander Fortune,Bulk Carrier,Capesize,2000,63000,Ostrander Bulk Fleet Pte. Ltd.
+9000449,Ostrander Hope,Container Ship,Panamax Container,2014,199000,Ostrander Bulk Technical S.A.
+9000456,Ostrander Star,Tanker,Crude Tanker,2013,177000,Ostrander Bulk Technical S.A.
+9000474,Ostrander Wave 8,Ro-Ro,Car Carrier,2004,171000,Ostrander Bulk Technical S.A.
+9000480,Ostrander Express 6,Container Ship,Feeder,2019,47000,Ostrander Bulk Technical S.A.
+9000494,Northgale Venture,Bulk Carrier,Handysize,1996,133000,Northgale Tankers A/S
+9000515,Northgale Voyager,Bulk Carrier,Panamax,2022,27000,Northgale Tankers A/S
+9000523,Northgale Trader,Bulk Carrier,Panamax,1998,85000,Northgale Tankers A/S
+9000530,Northgale Voyager,Tanker,Chemical Tanker,2015,182000,Northgale Tankers A/S
+9000551,Northgale Pioneer,Container Ship,Feeder,2004,198000,Northgale Tankers A/S
+9000564,Northgale Fortune 4,Bulk Carrier,Supramax,2007,18000,Northgale Tankers A/S
+9000576,Northgale Horizon,Tanker,Product Tanker,2004,87000,Northgale Tankers A/S
+9000591,Northgale Spirit,Bulk Carrier,Panamax,2001,75000,Northgale Tankers Technical Pte. Ltd.
+9000600,Northgale Spirit 4,Bulk Carrier,Panamax,2012,9000,Northgale Tankers Technical Pte. Ltd.
+9000610,Northgale Hope 6,Ro-Ro,Ro-Ro Cargo,2007,22000,Northgale Tankers Technical Pte. Ltd.
+9000620,Northgale Breeze 6,Tanker,Chemical Tanker,2003,97000,Northgale Tankers Technical Pte. Ltd.
+9000640,Northgale Glory 7,Tanker,Chemical Tanker,2019,99000,Northgale Tankers Technical Pte. Ltd.
+9000655,Northgale Fortune,Container Ship,Panamax Container,2017,70000,Northgale Tankers Fleet AS
+9000666,Northgale Glory,Passenger,Ro-Pax,2021,93000,Northgale Tankers Fleet AS
+9000683,Northgale Star,Container Ship,Panamax Container,2001,54000,Northgale Tankers Fleet AS
+9000696,Northgale Venture 4,Container Ship,Post-Panamax,1996,20000,Northgale Tankers Fleet AS
+9000703,Northgale Island 2,Passenger,Cruise,2012,162000,Northgale Tankers Management AS
+9000723,Northgale Horizon,Tanker,Product Tanker,2007,49000,Northgale Tankers Management AS
+9000731,Northgale Dawn 5,General Cargo,Multi-purpose,2009,67000,Northgale Tankers Management AS
+9000743,Northgale Star,Tanker,Chemical Tanker,2016,60000,Northgale Tankers Management AS
+9000760,Northgale Dawn 8,Passenger,Ro-Pax,2025,174000,Northgale Tankers Management AS
+9000768,Northgale Glory 5,Ro-Ro,Car Carrier,2002,107000,Northgale Tankers Europe AS
+9000784,Northgale Hope 3,General Cargo,Heavy Lift,2009,153000,Northgale Tankers Europe AS
+9000794,Northgale Glory,Bulk Carrier,Panamax,2009,77000,Northgale Tankers Europe AS
+9000813,Northgale Hope,Bulk Carrier,Supramax,1997,12000,Northgale Tankers Europe AS
+9000825,Northgale Venture 3,Ro-Ro,Car Carrier,2021,56000,Northgale Tankers Europe AS
+9000835,Northgale Horizon 4,Tanker,Product Tanker,2009,56000,Northgale Tankers Europe AS
+9000853,Northgale Fortune 4,Tanker,Crude Tanker,2011,154000,Northgale Tankers Europe AS
+9000864,Northgale Voyager 5,Bulk Carrier,Capesize,2002,62000,Northgale Tankers Europe AS
+9000875,Northgale Dawn 7,Passenger,Ro-Pax,2019,181000,Northgale Tankers Europe AS
+9000890,Northgale Express 3,Bulk Carrier,Panamax,2013,86000,Northgale Tankers Europe AS
+9000901,Halvard Island,Offshore,Anchor Handling,2023,150000,"Halvard Bulk Co., Ltd."
+9000913,Halvard Venture,General Cargo,Heavy Lift,1997,50000,"Halvard Bulk Europe Co., Ltd."
+9000926,Halvard Breeze 5,Tanker,Product Tanker,1998,178000,Halvard Bulk Fleet GmbH
+9000938,Halvard Voyager 3,Bulk Carrier,Panamax,1997,89000,Halvard Bulk Fleet S.A.
+9000951,Corvane Breeze,Bulk Carrier,Handysize,2018,165000,Corvane Bulk Ltd
+9000965,Corvane Trader,Bulk Carrier,Handysize,1997,145000,Corvane Bulk Ltd
+9000982,Corvane Breeze 3,Tanker,Product Tanker,2019,65000,"Corvane Bulk Fleet Co., Ltd."
+9000995,Corvane Spirit,Bulk Carrier,Supramax,2015,127000,"Corvane Bulk Fleet Co., Ltd."
+9001008,Corvane Voyager 5,Container Ship,Panamax Container,2012,55000,"Corvane Bulk Fleet Co., Ltd."
+9001020,Corvane Venture 4,Bulk Carrier,Capesize,2003,15000,"Corvane Bulk Fleet Co., Ltd."
+9001030,Arcturus Fortune,Bulk Carrier,Capesize,2025,63000,Arcturus Shipping Inc.
+9001040,Arcturus Hope,Container Ship,Post-Panamax,1996,196000,Arcturus Shipping Inc.
+9001054,Arcturus Spirit 7,Ro-Ro,Car Carrier,1999,29000,Arcturus Shipping Inc.
+9001073,Arcturus Fortune,Bulk Carrier,Handysize,2019,90000,Arcturus Shipping Inc.
+9001084,Arcturus Spirit,Offshore,Anchor Handling,1996,42000,Arcturus Shipping Inc.
+9001093,Arcturus Wave,Tanker,Product Tanker,2025,32000,Arcturus Shipping Inc.
+9001106,Arcturus Crest,Bulk Carrier,Supramax,2003,102000,Arcturus Shipping Inc.
+9001125,Arcturus Breeze,Offshore,Platform Supply,2012,204000,Arcturus Shipping Inc.
+9001133,Arcturus Pioneer 3,Container Ship,Post-Panamax,2003,102000,Arcturus Shipping Inc.
+9001151,Arcturus Pioneer,Offshore,Anchor Handling,2009,128000,Arcturus Shipping Inc.
+9001160,Arcturus Voyager 4,Container Ship,Feeder,2013,53000,Arcturus Shipping Inc.
+9001175,Kirkhaven Trader 6,Container Ship,Post-Panamax,2003,177000,Kirkhaven Navigation AS
+9001184,Kirkhaven Venture,Bulk Carrier,Panamax,2015,5000,Kirkhaven Navigation AS
+9001190,Kirkhaven Horizon 5,Tanker,Crude Tanker,2016,37000,Kirkhaven Navigation Technical AS
+9001211,Kirkhaven Breeze,Bulk Carrier,Supramax,2020,72000,Kirkhaven Navigation Technical AS
+9001220,Kirkhaven Glory,Container Ship,Post-Panamax,2006,135000,Kirkhaven Navigation Technical AS
+9001240,Kirkhaven Spirit,Bulk Carrier,Panamax,2011,7000,Kirkhaven Navigation Technical AS
+9001249,Kirkhaven Express,Passenger,Ro-Pax,2004,71000,Kirkhaven Navigation Technical GmbH
+9001268,Kirkhaven Horizon,Passenger,Ro-Pax,2009,123000,Kirkhaven Navigation Technical GmbH
+9001282,Kirkhaven Spirit,Ro-Ro,Car Carrier,2009,13000,Kirkhaven Navigation Technical GmbH
+9001294,Kirkhaven Express,Tanker,Product Tanker,2005,44000,Kirkhaven Navigation Technical GmbH
+9001304,Kirkhaven Fortune,General Cargo,Heavy Lift,2018,149000,Kirkhaven Navigation Technical GmbH
+9001314,Kirkhaven Glory,Tanker,Product Tanker,2015,113000,Kirkhaven Navigation Technical GmbH
+9001329,Kirkhaven Breeze,Container Ship,Feeder,2024,60000,"Kirkhaven Navigation Holding Co., Ltd."
+9001345,Kirkhaven Express,Ro-Ro,Ro-Ro Cargo,2021,45000,"Kirkhaven Navigation Holding Co., Ltd."
+9001353,Kirkhaven Pioneer,General Cargo,Multi-purpose,2024,75000,"Kirkhaven Navigation Holding Co., Ltd."
+9001360,Kirkhaven Wave,Container Ship,Feeder,2012,75000,"Kirkhaven Navigation Holding Co., Ltd."
+9001379,Kirkhaven Breeze 5,Bulk Carrier,Capesize,2013,196000,"Kirkhaven Navigation Holding Co., Ltd."
+9001390,Kirkhaven Island,Bulk Carrier,Supramax,2000,140000,"Kirkhaven Navigation Holding Co., Ltd."
+9001408,Kirkhaven Dawn,Ro-Ro,Ro-Ro Cargo,2009,202000,"Kirkhaven Navigation Holding Co., Ltd."
+9001421,Kirkhaven Dawn 3,Ro-Ro,Car Carrier,2016,46000,"Kirkhaven Navigation Holding Co., Ltd."
+9001432,Kirkhaven Star,Bulk Carrier,Handysize,2019,52000,"Kirkhaven Navigation Holding Co., Ltd."
+9001450,Kirkhaven Horizon,Bulk Carrier,Handysize,1999,149000,"Kirkhaven Navigation Holding Co., Ltd."
+9001451,Kirkhaven Spirit 7,Passenger,Cruise,1996,101000,"Kirkhaven Navigation Holding Co., Ltd."
+9001475,Kirkhaven Glory 2,Tanker,Crude Tanker,2025,127000,Kirkhaven Navigation Technical A/S
+9001489,Kirkhaven Trader,Bulk Carrier,Supramax,2013,67000,Kirkhaven Navigation Technical A/S
+9001501,Kirkhaven Voyager,Bulk Carrier,Capesize,2019,95000,Kirkhaven Navigation Fleet AB
+9001516,Kirkhaven Breeze,Bulk Carrier,Panamax,2000,142000,Kirkhaven Navigation Fleet AB
+9001520,Kirkhaven Glory,Offshore,Anchor Handling,2002,71000,Kirkhaven Navigation Fleet AB
+9001534,Isola Pioneer,Bulk Carrier,Handysize,2000,59000,Isola Shipping S.A.
+9001548,Isola Pioneer,Bulk Carrier,Supramax,2025,160000,Isola Shipping S.A.
+9001560,Isola Express,Container Ship,Feeder,2008,39000,Isola Shipping Management AB
+9001577,Isola Express,Tanker,Product Tanker,2008,30000,Isola Shipping Chartering Ltd
+9001594,Isola Glory,Bulk Carrier,Panamax,2018,92000,Isola Shipping Chartering Ltd
+9001599,Isola Hope,Ro-Ro,Ro-Ro Cargo,1996,16000,Isola Shipping Chartering Ltd
+9001610,Isola Spirit,Container Ship,Post-Panamax,2001,91000,Isola Shipping Chartering Ltd
+9001626,Isola Spirit,Ro-Ro,Car Carrier,2007,18000,Isola Shipping Management Ltd
+9001646,Isola Fortune,Tanker,Chemical Tanker,2008,192000,Isola Shipping Management Ltd
+9001656,Isola Dawn,Container Ship,Post-Panamax,2023,152000,Isola Shipping Management Ltd
+9001670,Isola Spirit,Bulk Carrier,Panamax,2019,40000,Isola Shipping Management Ltd
+9001682,Isola Wave,Ro-Ro,Car Carrier,2008,132000,Isola Shipping Management Ltd
+9001690,Quillon Star,Bulk Carrier,Handysize,2008,54000,Quillon Marine Inc.
+9001709,Quillon Wave,Ro-Ro,Car Carrier,1996,56000,Quillon Marine Inc.
+9001716,Quillon Crest,Tanker,Crude Tanker,2022,191000,Quillon Marine Inc.
+9001731,Quillon Glory,General Cargo,Multi-purpose,2007,190000,Quillon Marine Inc.
+9001742,Quillon Crest,General Cargo,Heavy Lift,1998,59000,Quillon Marine Inc.
+9001756,Quillon Hope,Container Ship,Panamax Container,2017,84000,Quillon Marine Inc.
+9001773,Quillon Crest,Bulk Carrier,Supramax,2018,154000,Quillon Marine Fleet Inc.
+9001780,Quillon Hope,Offshore,Platform Supply,2017,44000,Quillon Marine Fleet Inc.
+9001802,Quillon Pioneer,Bulk Carrier,Handysize,2014,16000,Quillon Marine Fleet Inc.
+9001810,Quillon Pioneer 4,Bulk Carrier,Supramax,2011,159000,Quillon Marine Fleet Inc.
+9001821,Quillon Wave,Passenger,Ro-Pax,2023,66000,Quillon Marine Fleet Inc.
+9001835,Quillon Breeze,Tanker,Chemical Tanker,2020,170000,Quillon Marine Fleet Inc.
+9001848,Quillon Breeze,General Cargo,Heavy Lift,2007,30000,Quillon Marine Fleet Inc.
+9001862,Kirkhaven Dawn 6,Ro-Ro,Car Carrier,2017,177000,"Kirkhaven Marine Co., Ltd."
+9001879,Kirkhaven Wave,Tanker,Chemical Tanker,2021,107000,"Kirkhaven Marine Co., Ltd."
+9001885,Kirkhaven Horizon 2,Container Ship,Post-Panamax,2007,92000,Kirkhaven Marine Holding B.V.
+9001902,Kirkhaven Venture,Tanker,Chemical Tanker,2013,180000,Kirkhaven Marine Holding B.V.
+9001913,Kirkhaven Star 8,Tanker,Crude Tanker,1998,143000,Kirkhaven Marine Holding B.V.
+9001925,Kirkhaven Venture,Container Ship,Post-Panamax,2003,115000,Kirkhaven Marine Holding B.V.
+9001943,Kirkhaven Hope 5,Container Ship,Feeder,2005,131000,Kirkhaven Marine Holding B.V.
+9001952,Kirkhaven Express 6,Container Ship,Feeder,2009,76000,Kirkhaven Marine Management Ltd
+9001960,Kirkhaven Star,Offshore,Anchor Handling,2005,177000,Kirkhaven Marine Technical AS
+9001984,Kirkhaven Trader,Bulk Carrier,Supramax,1996,144000,Kirkhaven Marine Technical AS
+9001990,Kirkhaven Horizon 4,General Cargo,Multi-purpose,2004,117000,Kirkhaven Marine Technical AS
+9002005,Kirkhaven Hope,Container Ship,Feeder,2006,39000,Kirkhaven Marine Technical AS
+9002018,Kirkhaven Hope 2,Bulk Carrier,Handysize,2000,177000,Kirkhaven Marine Technical AS
+9002028,Kirkhaven Pioneer,Tanker,Chemical Tanker,1997,131000,Kirkhaven Marine Management Pte. Ltd.
+9002043,Kirkhaven Horizon 6,Bulk Carrier,Capesize,2011,7000,Kirkhaven Marine Chartering AS
+9002060,Kirkhaven Island 4,Offshore,Anchor Handling,2018,165000,Kirkhaven Marine Chartering AS
+9002071,Kirkhaven Island,Container Ship,Panamax Container,2024,83000,Kirkhaven Marine Chartering AS
+9002082,Elmsund Horizon,Ro-Ro,Car Carrier,2023,153000,Elmsund Navigation B.V.
+9002090,Elmsund Express 5,Bulk Carrier,Handysize,2023,109000,Elmsund Navigation B.V.
+9002114,Elmsund Spirit,Bulk Carrier,Panamax,1998,90000,Elmsund Navigation B.V.
+9002119,Corvane Voyager,Bulk Carrier,Panamax,2019,18000,Corvane Marine Inc.
+9002136,Corvane Fortune,Tanker,Product Tanker,2022,144000,Corvane Marine Inc.
+9002152,Saltmarsh Fortune,Tanker,Product Tanker,2001,137000,"Saltmarsh Tankers Co., Ltd."
+9002161,Saltmarsh Fortune,Bulk Carrier,Supramax,2018,19000,"Saltmarsh Tankers Co., Ltd."
+9002179,Saltmarsh Pioneer,Container Ship,Feeder,2022,186000,"Saltmarsh Tankers Co., Ltd."
+9002188,Saltmarsh Wave 8,Container Ship,Feeder,2003,63000,"Saltmarsh Tankers Co., Ltd."
+9002202,Saltmarsh Island 3,Container Ship,Post-Panamax,2002,36000,"Saltmarsh Tankers Co., Ltd."
+9002212,Saltmarsh Hope 5,Tanker,Crude Tanker,2004,87000,"Saltmarsh Tankers Co., Ltd."
+9002228,Saltmarsh Fortune,Offshore,Platform Supply,2023,192000,"Saltmarsh Tankers Co., Ltd."
+9002238,Saltmarsh Dawn 8,Bulk Carrier,Capesize,2000,167000,"Saltmarsh Tankers Co., Ltd."
+9002250,Saltmarsh Venture,Ro-Ro,Ro-Ro Cargo,2004,192000,"Saltmarsh Tankers Co., Ltd."
+9002267,Saltmarsh Breeze 3,Tanker,Chemical Tanker,2012,175000,"Saltmarsh Tankers Co., Ltd."
+9002281,Saltmarsh Spirit,Container Ship,Post-Panamax,2008,190000,"Saltmarsh Tankers Co., Ltd."
+9002296,Umbra Crest,Container Ship,Post-Panamax,2022,44000,Umbra Bulk B.V.
+9002305,Umbra Trader,Bulk Carrier,Supramax,2005,64000,Umbra Bulk B.V.
+9002314,Umbra Crest 8,Tanker,Chemical Tanker,1997,129000,Umbra Bulk B.V.
+9002330,Umbra Island 3,Ro-Ro,Ro-Ro Cargo,2014,58000,Umbra Bulk B.V.
+9002343,Umbra Island,Container Ship,Post-Panamax,2021,208000,Umbra Bulk B.V.
+9002360,Umbra Fortune 5,Ro-Ro,Car Carrier,2025,48000,Umbra Bulk B.V.
+9002373,Umbra Trader 3,Ro-Ro,Ro-Ro Cargo,2006,98000,Umbra Bulk B.V.
+9002382,Umbra Star,Bulk Carrier,Panamax,2018,39000,Umbra Bulk B.V.
+9002390,Umbra Spirit 7,Bulk Carrier,Panamax,2014,133000,Umbra Bulk B.V.
+9002412,Umbra Hope,General Cargo,Multi-purpose,2011,170000,Umbra Bulk Holding GmbH
+9002423,Umbra Star 3,Tanker,Product Tanker,2014,43000,Umbra Bulk Holding GmbH
+9002435,Umbra Horizon 4,Bulk Carrier,Supramax,2000,154000,Umbra Bulk Holding GmbH
+9002445,Umbra Trader,Passenger,Cruise,2015,91000,Umbra Bulk Holding GmbH
+9002459,Umbra Pioneer 4,Passenger,Cruise,2014,111000,Umbra Bulk Holding GmbH
+9002470,Umbra Horizon 5,Bulk Carrier,Panamax,2003,102000,Umbra Bulk Europe S.A.
+9002490,Umbra Voyager,Bulk Carrier,Supramax,2023,136000,Umbra Bulk Europe S.A.
+9002500,Umbra Breeze 2,Offshore,Anchor Handling,1997,108000,Umbra Bulk Europe AS
+9002513,Umbra Fortune 8,Bulk Carrier,Handysize,2014,106000,Umbra Bulk Europe AS
+9002527,Umbra Fortune 5,General Cargo,Heavy Lift,2021,19000,Umbra Bulk Europe AS
+9002541,Umbra Trader,General Cargo,Heavy Lift,2004,11000,Umbra Bulk Europe AS
+9002555,Umbra Star,Tanker,Crude Tanker,1996,162000,Umbra Bulk Europe AS
+9002564,Driftwood Wave,Tanker,Crude Tanker,2006,169000,Driftwood Bulk Ltd
+9002580,Driftwood Island,Bulk Carrier,Handysize,1996,167000,Driftwood Bulk Ltd
+9002590,Driftwood Breeze,Bulk Carrier,Capesize,2010,34000,Driftwood Bulk Ltd
+9002607,Driftwood Spirit,Tanker,Chemical Tanker,2011,4000,Driftwood Bulk Ltd
+9002618,Driftwood Horizon,Tanker,Crude Tanker,2025,179000,Driftwood Bulk Ltd
+9002632,Driftwood Trader,Container Ship,Feeder,1996,155000,Driftwood Bulk Ltd
+9002642,Driftwood Pioneer,Container Ship,Panamax Container,2004,136000,Driftwood Bulk Ltd
+9002660,Driftwood Venture 5,Tanker,Crude Tanker,2016,115000,Driftwood Bulk Ltd
+9002670,Driftwood Star 5,Container Ship,Panamax Container,2006,4000,Driftwood Bulk Ltd
+9002682,Driftwood Venture,Bulk Carrier,Capesize,2008,67000,Driftwood Bulk Holding AB
+9002691,Driftwood Spirit,General Cargo,Heavy Lift,2012,120000,Driftwood Bulk Holding AB
+9002707,Driftwood Wave 6,Bulk Carrier,Panamax,2008,197000,Driftwood Bulk Holding AB
+9002719,Driftwood Hope 2,Ro-Ro,Car Carrier,2007,136000,Driftwood Bulk Holding AB
+9002737,Driftwood Spirit,Container Ship,Feeder,2009,163000,Driftwood Bulk Holding AB
+9002743,Driftwood Hope 6,Tanker,Chemical Tanker,2008,193000,Driftwood Bulk Holding AB
+9002756,Driftwood Wave,Bulk Carrier,Panamax,2008,195000,Driftwood Bulk Holding AB
+9002775,Driftwood Voyager,Bulk Carrier,Handysize,1997,145000,Driftwood Bulk Holding AB
+9002791,Driftwood Venture,Offshore,Platform Supply,2023,127000,Driftwood Bulk Holding AB
+9002795,Driftwood Horizon,Tanker,Crude Tanker,2010,35000,Driftwood Bulk Holding AB
+9002814,Driftwood Dawn 7,Offshore,Anchor Handling,2002,129000,Driftwood Bulk Holding AB
+9002824,Driftwood Crest,Bulk Carrier,Supramax,1997,143000,Driftwood Bulk Holding AB
+9002842,Driftwood Spirit,Offshore,Platform Supply,1996,15000,Driftwood Bulk Holding AB
+9002847,Driftwood Horizon 2,Tanker,Product Tanker,1998,4000,Driftwood Bulk Holding AB
+9002865,Driftwood Dawn 7,Ro-Ro,Ro-Ro Cargo,2011,109000,Driftwood Bulk Holding AB
+9002876,Driftwood Spirit,General Cargo,Heavy Lift,2015,5000,Driftwood Bulk Asia B.V.
+9002891,Driftwood Venture 6,Passenger,Ro-Pax,2000,75000,Driftwood Bulk Asia B.V.
+9002903,Driftwood Pioneer 3,General Cargo,Heavy Lift,2002,69000,Driftwood Bulk Asia B.V.
+9002918,Driftwood Pioneer,General Cargo,Heavy Lift,2015,34000,Driftwood Bulk Asia B.V.
+9002933,Driftwood Fortune,Bulk Carrier,Handysize,2016,175000,Driftwood Bulk Asia B.V.
+9002943,Driftwood Hope 2,Bulk Carrier,Supramax,1998,46000,Driftwood Bulk Asia B.V.
+9002951,Driftwood Venture,Bulk Carrier,Capesize,2024,50000,Driftwood Bulk Asia B.V.
+9002965,Driftwood Voyager,Container Ship,Panamax Container,1998,171000,Driftwood Bulk Asia B.V.
+9002983,Driftwood Voyager 8,Container Ship,Post-Panamax,2022,109000,Driftwood Bulk Asia B.V.
+9002995,Driftwood Glory 4,General Cargo,Heavy Lift,2016,135000,Driftwood Bulk Asia B.V.
+9003011,Driftwood Fortune,General Cargo,Multi-purpose,2020,77000,Driftwood Bulk Asia B.V.
+9003023,Driftwood Voyager,Container Ship,Panamax Container,2022,52000,Driftwood Bulk Asia B.V.
+9003032,Driftwood Trader,Tanker,Crude Tanker,2000,46000,Driftwood Bulk Asia B.V.
+9003044,Driftwood Island,Bulk Carrier,Supramax,2009,9000,Driftwood Bulk Asia B.V.
+9003057,Driftwood Hope 7,Bulk Carrier,Supramax,2000,203000,Driftwood Bulk Asia B.V.
+9003075,Driftwood Horizon 5,Bulk Carrier,Handysize,2012,55000,Driftwood Bulk Asia B.V.
+9003085,Driftwood Voyager,Bulk Carrier,Handysize,2003,47000,Driftwood Bulk Asia B.V.
+9003094,Driftwood Trader,Offshore,Anchor Handling,1999,89000,Driftwood Bulk Asia B.V.
+9003113,Driftwood Crest,Passenger,Ro-Pax,2025,64000,Driftwood Bulk Asia B.V.
+9003127,Driftwood Star,Bulk Carrier,Capesize,2012,17000,Driftwood Bulk Asia B.V.
+9003140,Driftwood Hope 6,Bulk Carrier,Panamax,2025,55000,Driftwood Bulk Asia B.V.
+9003148,Driftwood Horizon,Ro-Ro,Car Carrier,2023,70000,Driftwood Bulk Asia B.V.
+9003164,Driftwood Hope 2,Tanker,Crude Tanker,1997,95000,Driftwood Bulk Management B.V.
+9003176,Driftwood Wave,Tanker,Crude Tanker,2016,108000,Driftwood Bulk Management B.V.
+9003186,Driftwood Voyager,Passenger,Cruise,1998,42000,Driftwood Bulk Management B.V.
+9003205,Driftwood Crest,Bulk Carrier,Supramax,2010,86000,Driftwood Bulk Management B.V.
+9003214,Driftwood Wave,Ro-Ro,Car Carrier,2014,58000,Driftwood Bulk Management B.V.
+9003226,Driftwood Horizon,Tanker,Crude Tanker,2025,182000,Driftwood Bulk Management B.V.
+9003239,Driftwood Crest,Offshore,Platform Supply,2017,115000,Driftwood Bulk Management B.V.
+9003253,Driftwood Dawn,General Cargo,Heavy Lift,2012,6000,Driftwood Bulk Management B.V.
+9003265,Driftwood Voyager,Offshore,Anchor Handling,2009,108000,Driftwood Bulk Management B.V.
+9003282,Driftwood Star 5,Passenger,Cruise,2007,16000,Driftwood Bulk Management B.V.
+9003294,Driftwood Fortune,Bulk Carrier,Supramax,2015,137000,Driftwood Bulk Management B.V.
+9003305,Driftwood Dawn 6,General Cargo,Heavy Lift,2008,44000,Driftwood Bulk Management B.V.
+9003317,Driftwood Star,Tanker,Crude Tanker,2009,5000,Driftwood Bulk Management B.V.
+9003335,Driftwood Dawn 6,Tanker,Product Tanker,2023,10000,Driftwood Bulk Management B.V.
+9003341,Driftwood Horizon,Passenger,Cruise,2022,103000,Driftwood Bulk Management B.V.
+9003360,Driftwood Dawn 6,General Cargo,Multi-purpose,2015,188000,Driftwood Bulk Management B.V.
+9003367,Driftwood Express,General Cargo,Heavy Lift,2008,94000,Driftwood Bulk Holding GmbH
+9003382,Driftwood Horizon 7,Tanker,Crude Tanker,2000,173000,Driftwood Bulk Holding GmbH
+9003399,Driftwood Breeze,General Cargo,Heavy Lift,2023,17000,Driftwood Bulk Holding GmbH
+9003413,Driftwood Dawn 8,Bulk Carrier,Supramax,2002,43000,Driftwood Bulk Holding GmbH
+9003422,Driftwood Trader 3,Tanker,Chemical Tanker,2004,63000,Driftwood Bulk Holding GmbH
+9003440,Driftwood Horizon,Ro-Ro,Car Carrier,2016,37000,Driftwood Bulk Holding GmbH
+9003450,Driftwood Breeze,Bulk Carrier,Panamax,1997,127000,Driftwood Bulk Holding GmbH
+9003464,Driftwood Breeze 8,Container Ship,Post-Panamax,1997,85000,Driftwood Bulk Holding GmbH
+9003479,Driftwood Express,Bulk Carrier,Capesize,2004,191000,Driftwood Bulk Holding GmbH
+9003492,Driftwood Trader,Passenger,Ro-Pax,2017,66000,Driftwood Bulk Holding GmbH
+9003499,Driftwood Spirit 7,Tanker,Product Tanker,1998,46000,Driftwood Bulk Holding GmbH
+9003518,Isola Express 8,Tanker,Chemical Tanker,2024,182000,Isola Carriers AS
+9003531,Isola Venture 7,Bulk Carrier,Panamax,1997,78000,Isola Carriers AS
+9003540,Isola Island 7,Offshore,Anchor Handling,2005,91000,Isola Carriers AS
+9003551,Isola Express,Bulk Carrier,Panamax,2017,135000,Isola Carriers AS
+9003560,Isola Venture,Bulk Carrier,Supramax,2012,117000,Isola Carriers AS
+9003581,Isola Voyager,Tanker,Crude Tanker,2015,91000,Isola Carriers Chartering Pte. Ltd.
+9003592,Isola Spirit 6,Tanker,Crude Tanker,2007,133000,Isola Carriers Chartering Pte. Ltd.
+9003602,Isola Venture 8,Offshore,Platform Supply,2018,141000,Isola Carriers Chartering Pte. Ltd.
+9003614,Isola Voyager 6,Tanker,Product Tanker,2000,44000,Isola Carriers Chartering Pte. Ltd.
+9003629,Isola Fortune,Offshore,Anchor Handling,2018,73000,Isola Carriers Chartering Pte. Ltd.
+9003647,Isola Spirit 4,Bulk Carrier,Handysize,2022,208000,Isola Carriers Chartering Pte. Ltd.
+9003654,Isola Glory 5,Bulk Carrier,Panamax,1997,209000,Isola Carriers Chartering Pte. Ltd.
+9003674,Isola Hope,Bulk Carrier,Panamax,1996,30000,Isola Carriers Chartering Pte. Ltd.
+9003685,Tidewell Star,Bulk Carrier,Capesize,2015,51000,Tidewell Navigation S.A.
+9003693,Tidewell Trader,Tanker,Product Tanker,2021,130000,Tidewell Navigation S.A.
+9003700,Tidewell Wave 4,Bulk Carrier,Handysize,2009,198000,Tidewell Navigation S.A.
+9003726,Tidewell Horizon 8,Container Ship,Feeder,2025,197000,Tidewell Navigation S.A.
+9003736,Caldera Trader,Bulk Carrier,Panamax,2001,70000,Caldera Shipmanagement GmbH
+9003748,Caldera Express 2,General Cargo,Heavy Lift,2017,103000,Caldera Shipmanagement GmbH
+9003761,Caldera Spirit,General Cargo,Heavy Lift,2017,35000,Caldera Shipmanagement GmbH
+9003773,Caldera Fortune 3,Tanker,Chemical Tanker,2004,205000,Caldera Shipmanagement GmbH
+9003786,Caldera Glory,Tanker,Chemical Tanker,2016,200000,Caldera Shipmanagement GmbH
+9003797,Caldera Fortune,Bulk Carrier,Panamax,2011,158000,Caldera Shipmanagement GmbH
+9003813,Caldera Hope,Container Ship,Panamax Container,1999,48000,Caldera Shipmanagement GmbH
+9003826,Caldera Island,Bulk Carrier,Handysize,2010,141000,Caldera Shipmanagement GmbH
+9003843,Caldera Express,Ro-Ro,Car Carrier,2020,172000,Caldera Shipmanagement GmbH
+9003854,Caldera Island,Ro-Ro,Ro-Ro Cargo,1998,186000,Caldera Shipmanagement Technical B.V.
+9003864,Caldera Venture,General Cargo,Heavy Lift,2009,182000,Caldera Shipmanagement Technical B.V.
+9003882,Caldera Breeze,Bulk Carrier,Capesize,1999,190000,Caldera Shipmanagement Technical B.V.
+9003887,Caldera Spirit 7,Container Ship,Panamax Container,2025,75000,Caldera Shipmanagement Technical B.V.
+9003903,Caldera Island,Offshore,Platform Supply,2001,142000,Caldera Shipmanagement Technical B.V.
+9003910,Umbra Voyager,Ro-Ro,Ro-Ro Cargo,2022,119000,Umbra Marine AB
+9003928,Umbra Express,Ro-Ro,Car Carrier,2009,25000,Umbra Marine AB
+9003941,Umbra Horizon 5,Bulk Carrier,Handysize,2006,75000,Umbra Marine AB
+9003954,Umbra Pioneer 7,Bulk Carrier,Panamax,2004,163000,Umbra Marine AB
+9003971,Umbra Hope 4,General Cargo,Multi-purpose,1998,181000,Umbra Marine AB
+9003984,Umbra Breeze 5,Offshore,Platform Supply,2017,24000,Umbra Marine AB
+9003995,Umbra Spirit 8,Ro-Ro,Car Carrier,2004,116000,Umbra Marine AB
+9004004,Umbra Star 5,Ro-Ro,Ro-Ro Cargo,2002,55000,Umbra Marine AB
+9004020,Umbra Glory,Tanker,Product Tanker,2016,172000,Umbra Marine AB
+9004030,Umbra Island 4,Tanker,Chemical Tanker,2007,121000,Umbra Marine AB
+9004046,Umbra Hope,Passenger,Cruise,1996,164000,Umbra Marine AB
+9004057,Fjellby Horizon 6,Container Ship,Panamax Container,2022,68000,Fjellby Shipmanagement GmbH
+9004069,Fjellby Star 8,Bulk Carrier,Panamax,2013,47000,Fjellby Shipmanagement GmbH
+9004084,Fjellby Wave,Bulk Carrier,Capesize,2025,127000,Fjellby Shipmanagement GmbH
+9004099,Fjellby Island,General Cargo,Multi-purpose,2005,161000,Fjellby Shipmanagement GmbH
+9004113,Fjellby Pioneer 2,General Cargo,Multi-purpose,2001,119000,Fjellby Shipmanagement Technical Inc.
+9004123,Fjellby Island,Bulk Carrier,Handysize,2010,207000,Fjellby Shipmanagement Technical Inc.
+9004136,Fjellby Spirit,Bulk Carrier,Supramax,1998,129000,Fjellby Shipmanagement Technical Inc.
+9004148,Fjellby Pioneer,Tanker,Product Tanker,2018,131000,Fjellby Shipmanagement Technical Inc.
+9004163,Fjellby Star 8,Bulk Carrier,Panamax,1998,181000,Fjellby Shipmanagement Technical Inc.
+9004181,Fjellby Crest 8,General Cargo,Multi-purpose,1999,127000,Fjellby Shipmanagement Chartering GmbH
+9004186,Tidewell Breeze,Container Ship,Feeder,2001,101000,"Tidewell Offshore Co., Ltd."
+9004200,Tidewell Wave 5,Tanker,Crude Tanker,2018,102000,"Tidewell Offshore Co., Ltd."
+9004210,Tidewell Pioneer,Ro-Ro,Car Carrier,2020,188000,"Tidewell Offshore Co., Ltd."
+9004225,Halvard Star,Ro-Ro,Car Carrier,2018,122000,Halvard Navigation GmbH
+9004241,Halvard Wave,Offshore,Anchor Handling,2005,144000,Halvard Navigation GmbH
+9004256,Halvard Star,Tanker,Crude Tanker,2019,18000,Halvard Navigation GmbH
+9004270,Halvard Pioneer,Bulk Carrier,Handysize,1996,167000,Halvard Navigation GmbH
+9004271,Halvard Island 3,Ro-Ro,Ro-Ro Cargo,2024,44000,Halvard Navigation GmbH
+9004296,Halvard Wave,Bulk Carrier,Handysize,2024,66000,Halvard Navigation GmbH
+9004300,Zephyrine Star,Offshore,Anchor Handling,1999,177000,"Zephyrine Maritime Co., Ltd."
+9004320,Zephyrine Crest 2,Container Ship,Feeder,2004,27000,"Zephyrine Maritime Co., Ltd."
+9004330,Zephyrine Venture,General Cargo,Heavy Lift,2020,69000,"Zephyrine Maritime Co., Ltd."
+9004350,Altamar Crest,General Cargo,Heavy Lift,2007,122000,Altamar Lines B.V.
+9004361,Altamar Breeze 8,Bulk Carrier,Handysize,2014,71000,"Altamar Lines Technical Co., Ltd."
+9004369,Altamar Breeze,General Cargo,Multi-purpose,2024,173000,"Altamar Lines Technical Co., Ltd."
+9004385,Altamar Venture 4,Ro-Ro,Car Carrier,2019,50000,Altamar Lines Holding A/S
+9004395,Altamar Hope,Container Ship,Panamax Container,2012,101000,Altamar Lines Holding A/S
+9004412,Altamar Dawn,Container Ship,Post-Panamax,2014,208000,Altamar Lines Holding A/S
+9004426,Altamar Trader 8,Bulk Carrier,Handysize,2008,43000,Altamar Lines Holding A/S
+9004435,Altamar Breeze 8,Container Ship,Feeder,2025,55000,Altamar Lines Asia Ltd
+9004446,Altamar Hope 7,Offshore,Anchor Handling,2000,15000,Altamar Lines Asia Ltd
+9004462,Altamar Dawn 5,Bulk Carrier,Capesize,1999,30000,Altamar Lines Asia Ltd
+9004472,Altamar Venture,Bulk Carrier,Panamax,2025,107000,Altamar Lines Asia Ltd
+9004493,Altamar Crest 3,General Cargo,Multi-purpose,2010,126000,Altamar Lines Asia Ltd
+9004503,Altamar Glory 5,Offshore,Anchor Handling,2009,88000,Altamar Lines Management Inc.
+9004514,Altamar Hope 3,Tanker,Crude Tanker,2004,179000,Altamar Lines Management Inc.
+9004526,Altamar Pioneer 3,Bulk Carrier,Panamax,2024,183000,Altamar Lines Management Inc.
+9004538,Altamar Trader 2,Ro-Ro,Ro-Ro Cargo,2020,131000,Altamar Lines Management Inc.
+9004558,Corvane Dawn 6,Bulk Carrier,Supramax,2021,199000,Corvane Shipmanagement AB
+9004565,Corvane Wave,General Cargo,Heavy Lift,2005,81000,Corvane Shipmanagement AB
+9004570,Corvane Fortune,Tanker,Crude Tanker,2016,59000,Corvane Shipmanagement AB
+9004591,Corvane Fortune 7,Tanker,Chemical Tanker,1996,181000,Corvane Shipmanagement AB
+9004603,Corvane Hope,Bulk Carrier,Capesize,2003,145000,Corvane Shipmanagement AB
+9004623,Corvane Glory,Passenger,Cruise,2004,9000,Corvane Shipmanagement AB
+9004630,Corvane Island,Bulk Carrier,Supramax,2005,100000,Corvane Shipmanagement AB
+9004644,Corvane Fortune,Passenger,Ro-Pax,2020,73000,Corvane Shipmanagement AB
+9004661,Corvane Hope 2,Bulk Carrier,Supramax,2017,143000,Corvane Shipmanagement AB
+9004667,Corvane Express,Tanker,Crude Tanker,2015,65000,Corvane Shipmanagement AB
+9004686,Corvane Hope,Offshore,Platform Supply,1996,106000,Corvane Shipmanagement AB
+9004701,Corvane Horizon 8,Bulk Carrier,Panamax,2006,37000,Corvane Shipmanagement AB
+9004710,Corvane Glory 4,General Cargo,Multi-purpose,1998,121000,Corvane Shipmanagement AB
+9004721,Corvane Venture,General Cargo,Multi-purpose,2005,149000,Corvane Shipmanagement AB
+9004740,Corvane Dawn,Passenger,Ro-Pax,2016,207000,Corvane Shipmanagement AB
+9004751,Corvane Voyager 6,Container Ship,Feeder,2008,185000,Corvane Shipmanagement AB
+9004766,Corvane Dawn 8,Container Ship,Panamax Container,2002,68000,Corvane Shipmanagement AB
+9004772,Corvane Breeze 7,Container Ship,Feeder,2018,43000,Corvane Shipmanagement AB
+9004788,Corvane Glory,Bulk Carrier,Capesize,2015,61000,Corvane Shipmanagement AB
+9004800,Corvane Fortune,General Cargo,Multi-purpose,1999,98000,Corvane Shipmanagement AB
+9004812,Corvane Horizon,General Cargo,Multi-purpose,1998,121000,Corvane Shipmanagement AB
+9004820,Corvane Fortune,Bulk Carrier,Supramax,2001,22000,Corvane Shipmanagement AB
+9004830,Corvane Pioneer 6,Bulk Carrier,Handysize,2025,107000,Corvane Shipmanagement AB
+9004852,Corvane Breeze,Bulk Carrier,Panamax,2018,145000,Corvane Shipmanagement AB
+9004864,Corvane Island 8,Bulk Carrier,Capesize,2014,96000,Corvane Shipmanagement AB
+9004876,Corvane Crest,Bulk Carrier,Panamax,2024,91000,Corvane Shipmanagement AB
+9004893,Corvane Hope,Offshore,Anchor Handling,2005,47000,Corvane Shipmanagement AB
+9004900,Corvane Island,General Cargo,Heavy Lift,2004,11000,Corvane Shipmanagement AB
+9004915,Corvane Hope 7,Bulk Carrier,Panamax,2004,99000,Corvane Shipmanagement AB
+9004934,Corvane Trader,Ro-Ro,Ro-Ro Cargo,1997,71000,Corvane Shipmanagement AB
+9004940,Corvane Island,General Cargo,Multi-purpose,2020,73000,Corvane Shipmanagement Holding B.V.
+9004958,Corvane Hope,Tanker,Product Tanker,2023,188000,Corvane Shipmanagement Holding B.V.
+9004966,Corvane Voyager 3,Container Ship,Feeder,2005,153000,Corvane Shipmanagement Holding B.V.
+9004984,Corvane Express 2,General Cargo,Heavy Lift,2003,181000,Corvane Shipmanagement Holding B.V.
+9004997,Corvane Wave,Ro-Ro,Ro-Ro Cargo,2001,99000,Corvane Shipmanagement Holding B.V.
+9005009,Corvane Horizon 7,Ro-Ro,Ro-Ro Cargo,2013,46000,Corvane Shipmanagement Holding B.V.
+9005025,Corvane Horizon,Bulk Carrier,Handysize,1997,69000,Corvane Shipmanagement Holding B.V.
+9005031,Corvane Island 8,General Cargo,Multi-purpose,2016,154000,Corvane Shipmanagement Holding B.V.
+9005048,Corvane Horizon 8,Tanker,Product Tanker,2006,12000,Corvane Shipmanagement Holding B.V.
+9005064,Corvane Island 4,Bulk Carrier,Panamax,2024,22000,Corvane Shipmanagement Holding B.V.
+9005076,Corvane Fortune 6,Bulk Carrier,Supramax,2017,10000,Corvane Shipmanagement Holding B.V.
+9005087,Corvane Breeze,Container Ship,Feeder,2011,111000,Corvane Shipmanagement Holding B.V.
+9005099,Corvane Fortune 5,General Cargo,Heavy Lift,2023,27000,Corvane Shipmanagement Holding B.V.
+9005109,Corvane Fortune,Container Ship,Panamax Container,2022,80000,Corvane Shipmanagement Holding B.V.
+9005125,Corvane Express,Offshore,Platform Supply,2001,159000,Corvane Shipmanagement Holding B.V.
+9005138,Corvane Star 6,General Cargo,Heavy Lift,2001,121000,Corvane Shipmanagement Holding B.V.
+9005150,Corvane Island,General Cargo,Heavy Lift,2015,4000,Corvane Shipmanagement Holding B.V.
+9005167,Corvane Glory,Bulk Carrier,Capesize,2016,124000,Corvane Shipmanagement Holding B.V.
+9005180,Corvane Trader,Bulk Carrier,Supramax,2008,167000,Corvane Shipmanagement Holding B.V.
+9005189,Corvane Dawn,Bulk Carrier,Panamax,2022,178000,Corvane Shipmanagement Holding B.V.
+9005204,Corvane Trader 8,General Cargo,Heavy Lift,2013,15000,Corvane Shipmanagement Holding B.V.
+9005214,Corvane Breeze,Bulk Carrier,Handysize,2018,182000,Corvane Shipmanagement Holding B.V.
+9005229,Corvane Wave 8,Bulk Carrier,Handysize,1997,83000,Corvane Shipmanagement Holding B.V.
+9005243,Corvane Crest,General Cargo,Heavy Lift,2016,24000,Corvane Shipmanagement Holding B.V.
+9005250,Corvane Glory,Ro-Ro,Car Carrier,2013,10000,Corvane Shipmanagement Holding B.V.
+9005272,Corvane Breeze,Tanker,Product Tanker,2010,148000,Corvane Shipmanagement Holding B.V.
+9005280,Corvane Dawn,General Cargo,Multi-purpose,2011,190000,Corvane Shipmanagement Europe Inc.
+9005295,Corvane Wave,Tanker,Chemical Tanker,2019,35000,Corvane Shipmanagement Europe Inc.
+9005310,Corvane Wave 5,Tanker,Product Tanker,2025,45000,Corvane Shipmanagement Europe Inc.
+9005320,Corvane Breeze,Tanker,Product Tanker,1998,203000,Corvane Shipmanagement Europe Inc.
+9005333,Corvane Hope 7,Container Ship,Panamax Container,2000,132000,Corvane Shipmanagement Europe Inc.
+9005347,Corvane Voyager,Container Ship,Post-Panamax,2017,158000,Corvane Shipmanagement Europe Inc.
+9005359,Corvane Fortune 2,Container Ship,Panamax Container,1999,201000,Corvane Shipmanagement Europe Inc.
+9005372,Corvane Dawn,Container Ship,Post-Panamax,2019,200000,Corvane Shipmanagement Europe Inc.
+9005391,Corvane Voyager,Ro-Ro,Car Carrier,2018,193000,Corvane Shipmanagement Europe Inc.
+9005400,Corvane Pioneer 3,Tanker,Product Tanker,2011,168000,Corvane Shipmanagement Europe Inc.
+9005408,Corvane Trader,General Cargo,Multi-purpose,2004,157000,Corvane Shipmanagement Europe Inc.
+9005421,Corvane Crest,Tanker,Product Tanker,2002,22000,Corvane Shipmanagement Europe Inc.
+9005437,Corvane Spirit,Container Ship,Panamax Container,2016,128000,Corvane Shipmanagement Europe Inc.
+9005454,Corvane Horizon 3,General Cargo,Multi-purpose,2002,20000,Corvane Shipmanagement Europe Inc.
+9005465,Corvane Breeze 3,Bulk Carrier,Panamax,2011,185000,Corvane Shipmanagement Europe Inc.
+9005473,Corvane Island,Bulk Carrier,Supramax,2007,198000,Corvane Shipmanagement Europe Inc.
+9005490,Corvane Star 6,Bulk Carrier,Capesize,2014,122000,Corvane Shipmanagement Europe Inc.
+9005503,Corvane Horizon,Ro-Ro,Ro-Ro Cargo,2023,172000,Corvane Shipmanagement Europe Inc.
+9005515,Corvane Pioneer 2,Bulk Carrier,Handysize,2020,92000,Corvane Shipmanagement Europe Inc.
+9005532,Elmsund Glory,Tanker,Product Tanker,1999,188000,Elmsund Offshore Pte. Ltd.
+9005540,Elmsund Hope,Bulk Carrier,Capesize,2020,133000,Elmsund Offshore Pte. Ltd.
+9005556,Elmsund Star 5,Container Ship,Post-Panamax,2006,53000,Elmsund Offshore Pte. Ltd.
+9005570,Elmsund Breeze,Bulk Carrier,Handysize,2013,115000,Elmsund Offshore Management S.A.
+9005580,Elmsund Venture 4,Tanker,Product Tanker,2025,32000,Elmsund Offshore Management S.A.
+9005590,Elmsund Horizon,Passenger,Cruise,2022,188000,Elmsund Offshore Management S.A.
+9005607,Elmsund Glory,Bulk Carrier,Panamax,1998,21000,Elmsund Offshore Management S.A.
+9005617,Elmsund Pioneer 6,Bulk Carrier,Capesize,2006,68000,Elmsund Offshore Management B.V.
+9005630,Elmsund Voyager,Bulk Carrier,Capesize,2023,48000,Elmsund Offshore Management B.V.
+9005647,Elmsund Voyager,Tanker,Chemical Tanker,2000,186000,Elmsund Offshore Management B.V.
+9005659,Elmsund Spirit,Bulk Carrier,Handysize,2022,139000,Elmsund Offshore Management B.V.
+9005672,Elmsund Island,Container Ship,Post-Panamax,2023,30000,Elmsund Offshore Europe B.V.
+9005685,Cindral Dawn,Container Ship,Post-Panamax,2000,121000,Cindral Shipmanagement AS
+9005701,Cindral Spirit 8,Ro-Ro,Car Carrier,2003,89000,Cindral Shipmanagement AS
+9005708,Cindral Crest 7,Bulk Carrier,Panamax,2024,13000,Cindral Shipmanagement Management B.V.
+9005726,Cindral Fortune,Passenger,Cruise,2005,18000,Cindral Shipmanagement Management B.V.
+9005737,Cindral Glory 5,Ro-Ro,Car Carrier,2006,140000,Cindral Shipmanagement Management B.V.
+9005746,Cindral Crest 4,Container Ship,Post-Panamax,1996,175000,"Cindral Shipmanagement Holding Co., Ltd."
+9005762,Cindral Wave,Bulk Carrier,Capesize,1996,162000,"Cindral Shipmanagement Holding Co., Ltd."
+9005776,Cindral Crest,General Cargo,Multi-purpose,2000,60000,"Cindral Shipmanagement Holding Co., Ltd."
+9005787,Cindral Trader 6,Tanker,Crude Tanker,2010,40000,"Cindral Shipmanagement Holding Co., Ltd."
+9005803,Cindral Wave,Container Ship,Panamax Container,2018,199000,"Cindral Shipmanagement Holding Co., Ltd."
+9005817,Cindral Voyager,Bulk Carrier,Handysize,2019,96000,Cindral Shipmanagement Chartering Ltd
+9005826,Cindral Island,Bulk Carrier,Panamax,2001,102000,Cindral Shipmanagement Chartering Ltd
+9005840,Cindral Venture,Container Ship,Panamax Container,2013,194000,Cindral Shipmanagement Chartering Ltd
+9005853,Cindral Pioneer 3,Bulk Carrier,Handysize,2007,166000,Cindral Shipmanagement Chartering Ltd
+9005863,Cindral Wave 3,Ro-Ro,Car Carrier,2015,163000,Cindral Shipmanagement Technical Ltd
+9005879,Cindral Pioneer 3,General Cargo,Heavy Lift,2007,177000,Cindral Shipmanagement Technical Ltd
+9005892,Cindral Breeze,Bulk Carrier,Panamax,2025,169000,Cindral Shipmanagement Technical Ltd
+9005902,Cindral Pioneer,Tanker,Product Tanker,2018,201000,Cindral Shipmanagement Technical Ltd
+9005917,Cindral Spirit,Bulk Carrier,Supramax,1999,28000,Cindral Shipmanagement Technical Ltd
+9005930,Nordvik Express,Offshore,Platform Supply,2006,76000,Nordvik Maritime Inc.
+9005940,Nordvik Crest,Bulk Carrier,Panamax,2023,183000,Nordvik Maritime Inc.
+9005955,Nordvik Glory,Tanker,Product Tanker,2021,203000,Nordvik Maritime Inc.
+9005973,Nordvik Trader,Bulk Carrier,Panamax,2014,166000,Nordvik Maritime Inc.
+9005985,Nordvik Star,Passenger,Cruise,2008,6000,"Nordvik Maritime Management Co., Ltd."
+9005999,Nordvik Breeze 4,Bulk Carrier,Handysize,2011,209000,"Nordvik Maritime Management Co., Ltd."
+9006000,Nordvik Dawn 5,Bulk Carrier,Handysize,2008,20000,"Nordvik Maritime Management Co., Ltd."
+9006022,Nordvik Glory 8,General Cargo,Heavy Lift,1996,148000,"Nordvik Maritime Management Co., Ltd."
+9006036,Nordvik Fortune 5,Container Ship,Feeder,1996,24000,Nordvik Maritime Management S.A.
+9006051,Nordvik Crest,Bulk Carrier,Capesize,2007,140000,Nordvik Maritime Management S.A.
+9006061,Nordvik Breeze 6,General Cargo,Multi-purpose,1998,190000,Nordvik Maritime Management S.A.
+9006073,Nordvik Hope 8,Tanker,Product Tanker,1998,89000,Nordvik Maritime Management S.A.
+9006088,Nordvik Express,Offshore,Platform Supply,2013,92000,Nordvik Maritime Management S.A.
+9006103,Nordvik Star,Container Ship,Panamax Container,2024,148000,Nordvik Maritime Holding A/S
+9006116,Nordvik Express 4,Tanker,Crude Tanker,2000,117000,Nordvik Maritime Holding A/S
+9006130,Nordvik Horizon,Bulk Carrier,Panamax,2016,58000,Nordvik Maritime Management Ltd
+9006138,Nordvik Voyager 6,Offshore,Platform Supply,2006,182000,Nordvik Maritime Asia Inc.
+9006154,Iversen Dawn,Passenger,Ro-Pax,2002,63000,"Iversen Maritime Co., Ltd."
+9006166,Iversen Horizon 3,General Cargo,Heavy Lift,1998,170000,"Iversen Maritime Co., Ltd."
+9006183,Iversen Voyager,Passenger,Cruise,2018,207000,"Iversen Maritime Holding Co., Ltd."
+9006188,Iversen Express 7,Bulk Carrier,Supramax,2013,154000,Iversen Maritime Fleet Ltd
+9006202,Iversen Crest 4,Bulk Carrier,Capesize,1998,58000,Iversen Maritime Technical A/S
+9006222,Iversen Wave 3,Container Ship,Feeder,1998,47000,Iversen Maritime Technical A/S
+9006220,Mistral Fortune,Bulk Carrier,Handysize,2001,84000,Mistral Navigation AB
+9006248,Mistral Dawn,Container Ship,Post-Panamax,1997,138000,Mistral Navigation AB
+9006256,Mistral Pioneer,Tanker,Chemical Tanker,2023,173000,Mistral Navigation Holding A/S
+9006267,Mistral Wave 5,Bulk Carrier,Supramax,2009,205000,Mistral Navigation Holding A/S
+9006280,Mistral Trader,Passenger,Cruise,2014,112000,Mistral Navigation Holding A/S
+9006292,Mistral Star,Container Ship,Feeder,2006,134000,Mistral Navigation Holding A/S
+9006311,Mistral Venture,General Cargo,Multi-purpose,2018,198000,Mistral Navigation Holding A/S
+9006326,Mistral Trader 5,Bulk Carrier,Panamax,2011,6000,Mistral Navigation Asia Pte. Ltd.
+9006330,Mistral Hope 7,Tanker,Product Tanker,2005,96000,Mistral Navigation Asia Pte. Ltd.
+9006352,Mistral Crest 4,Bulk Carrier,Supramax,2003,104000,Mistral Navigation Asia Pte. Ltd.
+9006362,Mistral Voyager 7,Bulk Carrier,Supramax,1997,199000,Mistral Navigation Technical Pte. Ltd.
+9006371,Mistral Glory,Tanker,Crude Tanker,2021,101000,Mistral Navigation Management Inc.
+9006388,Mistral Dawn 2,Tanker,Product Tanker,1997,41000,Mistral Navigation Management Inc.
+9006404,Mistral Star,Container Ship,Panamax Container,2019,55000,Mistral Navigation Management Inc.
+9006413,Mistral Express,Tanker,Product Tanker,2023,111000,Mistral Navigation Management Inc.
+9006429,Mistral Pioneer 4,Tanker,Chemical Tanker,2021,19000,"Mistral Marine Co., Ltd."
+9006440,Mistral Star,Bulk Carrier,Supramax,1999,20000,Mistral Marine Chartering GmbH
+9006454,Mistral Pioneer 8,Bulk Carrier,Handysize,2016,41000,Mistral Marine Chartering GmbH
+9006464,Mistral Glory,Bulk Carrier,Handysize,2003,193000,Mistral Marine Chartering GmbH
+9006476,Mistral Express,Tanker,Crude Tanker,2018,108000,Mistral Marine Chartering GmbH
+9006495,Mistral Horizon,Offshore,Anchor Handling,2011,178000,Mistral Marine Chartering GmbH
+9006505,Mistral Glory,Offshore,Anchor Handling,2016,144000,Mistral Marine Holding S.A.
+9006515,Mistral Dawn 2,Ro-Ro,Car Carrier,2011,131000,Mistral Marine Holding S.A.
+9006534,Mistral Star 8,Container Ship,Feeder,2007,148000,Mistral Marine Fleet Ltd
+9006539,Mistral Island 7,Bulk Carrier,Supramax,2007,35000,Mistral Marine Fleet Ltd
+9006558,Mistral Fortune,Bulk Carrier,Panamax,2022,181000,Mistral Marine Fleet Ltd
+9006571,Mistral Crest 3,Bulk Carrier,Capesize,2005,67000,Mistral Marine Fleet Ltd
+9006579,Mistral Trader 7,Bulk Carrier,Handysize,2011,34000,Mistral Marine Fleet Ltd
+9006597,Mistral Island,Bulk Carrier,Panamax,2024,143000,Mistral Marine Fleet Ltd
+9006611,Mistral Dawn 5,Bulk Carrier,Supramax,2010,15000,Mistral Marine Asia Ltd
+9006624,Mistral Star,Passenger,Ro-Pax,2023,193000,Mistral Marine Asia Ltd
+9006630,Mistral Wave,Container Ship,Panamax Container,2015,70000,Mistral Marine Asia Ltd
+9006646,Mistral Spirit 4,Container Ship,Post-Panamax,2025,12000,Mistral Marine Asia Ltd
+9006662,Mistral Spirit,Container Ship,Feeder,2014,169000,Mistral Marine Asia Ltd
+9006671,Mistral Express 7,Tanker,Crude Tanker,2011,35000,Mistral Marine Asia Ltd
+9006689,Mistral Breeze,Passenger,Cruise,2019,78000,Mistral Marine Asia Ltd
+9006699,Saltmarsh Spirit,Bulk Carrier,Handysize,2010,49000,Saltmarsh Shipmanagement Ltd
+9006713,Saltmarsh Crest 6,Bulk Carrier,Supramax,2004,205000,Saltmarsh Shipmanagement Ltd
+9006726,Saltmarsh Island,Tanker,Chemical Tanker,2019,155000,Saltmarsh Shipmanagement Asia AS
+9006740,Saltmarsh Fortune 8,Tanker,Chemical Tanker,2005,27000,Saltmarsh Shipmanagement Asia AS
+9006750,Saltmarsh Venture,Bulk Carrier,Capesize,1996,18000,Saltmarsh Shipmanagement Asia AS
+9006767,Saltmarsh Star 6,Container Ship,Feeder,1997,47000,Saltmarsh Shipmanagement Holding Pte. Ltd.
+9006778,Saltmarsh Express,General Cargo,Multi-purpose,2011,17000,Saltmarsh Shipmanagement Holding Pte. Ltd.
+9006791,Saltmarsh Express,Container Ship,Panamax Container,2000,17000,Saltmarsh Shipmanagement Holding Pte. Ltd.
+9006806,Pellucid Dawn,Tanker,Crude Tanker,2024,201000,Pellucid Tankers Pte. Ltd.
+9006816,Pellucid Fortune,Bulk Carrier,Capesize,2025,76000,Pellucid Tankers Pte. Ltd.
+9006827,Pellucid Pioneer 6,Bulk Carrier,Capesize,1999,32000,Pellucid Tankers Chartering Pte. Ltd.
+9006845,Pellucid Pioneer,General Cargo,Heavy Lift,2024,206000,Pellucid Tankers Chartering Pte. Ltd.
+9006857,Pellucid Hope 8,Passenger,Cruise,2012,158000,Pellucid Tankers Management S.A.
+9006868,Pellucid Spirit 3,Ro-Ro,Car Carrier,2007,189000,Pellucid Tankers Management S.A.
+9006884,Pellucid Dawn 4,Tanker,Crude Tanker,2000,139000,Pellucid Tankers Management S.A.
+9006897,Pellucid Fortune,Offshore,Platform Supply,2017,144000,Pellucid Tankers Asia Ltd
+9006907,Pellucid Breeze 7,Bulk Carrier,Supramax,2012,179000,Pellucid Tankers Asia Ltd
+9006918,Pellucid Express 5,Bulk Carrier,Capesize,2002,68000,Pellucid Tankers Chartering Inc.
+9006932,Pellucid Trader,General Cargo,Heavy Lift,2017,156000,Pellucid Tankers Chartering Inc.
+9006940,Pellucid Breeze,General Cargo,Multi-purpose,2001,136000,Pellucid Tankers Technical Pte. Ltd.
+9006963,Pellucid Spirit,General Cargo,Heavy Lift,2019,16000,Pellucid Tankers Technical Pte. Ltd.
+9006973,Pellucid Pioneer,Container Ship,Post-Panamax,2016,122000,Pellucid Tankers Technical Pte. Ltd.
+9006982,Pellucid Island 6,General Cargo,Multi-purpose,2003,19000,Pellucid Tankers Technical Pte. Ltd.
+9006997,Driftwood Pioneer,Bulk Carrier,Capesize,2004,145000,Driftwood Maritime Ltd
+9007007,Driftwood Horizon 2,Passenger,Cruise,2001,92000,Driftwood Maritime Ltd
+9007027,Driftwood Dawn 6,General Cargo,Heavy Lift,2003,163000,Driftwood Maritime Ltd
+9007034,Driftwood Horizon,Bulk Carrier,Supramax,2019,154000,Driftwood Maritime Ltd
+9007040,Iversen Crest,Offshore,Platform Supply,2014,176000,Iversen Shipping Ltd
+9007061,Iversen Horizon 3,Bulk Carrier,Panamax,1998,134000,Iversen Shipping Ltd
+9007070,Iversen Dawn 7,Ro-Ro,Ro-Ro Cargo,1998,62000,Iversen Shipping Ltd
+9007088,Iversen Venture 4,Container Ship,Post-Panamax,1996,42000,Iversen Shipping Ltd
+9007103,Iversen Hope,Bulk Carrier,Handysize,1996,133000,Iversen Shipping Ltd
+9007110,Iversen Hope,General Cargo,Multi-purpose,1997,85000,Iversen Shipping Ltd
+9007127,Iversen Horizon 8,Container Ship,Panamax Container,2002,45000,Iversen Shipping Ltd
+9007137,Iversen Glory 6,General Cargo,Multi-purpose,1999,5000,Iversen Shipping Management GmbH
+9007151,Iversen Island,General Cargo,Multi-purpose,1996,58000,Iversen Shipping Asia S.A.
+9007169,Iversen Pioneer 7,Tanker,Crude Tanker,2019,198000,Iversen Shipping Asia S.A.
+9007184,Iversen Express 7,General Cargo,Heavy Lift,2011,100000,Iversen Shipping Asia S.A.
+9007194,Iversen Hope,Container Ship,Feeder,2020,171000,Iversen Shipping Asia S.A.
+9007203,Iversen Island 4,Bulk Carrier,Capesize,2001,84000,Iversen Shipping Asia S.A.
+9007220,Iversen Voyager,Bulk Carrier,Capesize,2014,204000,Iversen Shipping Europe B.V.
+9007231,Iversen Island 4,Bulk Carrier,Panamax,2010,190000,Iversen Shipping Europe B.V.
+9007242,Iversen Express,Ro-Ro,Car Carrier,2012,140000,Iversen Shipping Asia B.V.
+9007259,Isola Wave,Container Ship,Feeder,2010,164000,"Isola Lines Co., Ltd."
+9007268,Isola Venture,Bulk Carrier,Supramax,2012,127000,"Isola Lines Co., Ltd."
+9007284,Isola Trader,Passenger,Ro-Pax,2016,168000,"Isola Lines Co., Ltd."
+9007293,Isola Trader,Tanker,Product Tanker,2025,202000,"Isola Lines Co., Ltd."
+9007310,Isola Glory 3,General Cargo,Heavy Lift,2022,56000,"Isola Lines Co., Ltd."
+9007320,Isola Venture 3,General Cargo,Heavy Lift,2020,209000,"Isola Lines Co., Ltd."
+9007333,Isola Glory,Container Ship,Panamax Container,2010,37000,"Isola Lines Co., Ltd."
+9007351,Isola Breeze,Bulk Carrier,Capesize,2013,143000,"Isola Lines Co., Ltd."
+9007363,Isola Dawn,Bulk Carrier,Panamax,2023,38000,"Isola Lines Co., Ltd."
+9007375,Isola Star 3,Tanker,Chemical Tanker,2019,172000,"Isola Lines Co., Ltd."
+9007389,Isola Crest 4,Tanker,Crude Tanker,1998,197000,"Isola Lines Co., Ltd."
+9007399,Isola Dawn,Bulk Carrier,Panamax,2009,137000,"Isola Lines Co., Ltd."
+9007410,Isola Pioneer,General Cargo,Multi-purpose,2012,96000,"Isola Lines Co., Ltd."
+9007420,Isola Pioneer 6,General Cargo,Multi-purpose,2022,102000,"Isola Lines Co., Ltd."
+9007430,Isola Horizon 2,Container Ship,Panamax Container,2023,114000,"Isola Lines Co., Ltd."
+9007455,Isola Glory,Tanker,Product Tanker,2013,36000,"Isola Lines Co., Ltd."
+9007466,Isola Venture,Offshore,Anchor Handling,2009,45000,"Isola Lines Co., Ltd."
+9007481,Isola Spirit,Passenger,Ro-Pax,2014,53000,"Isola Lines Co., Ltd."
+9007496,Isola Star,Offshore,Anchor Handling,2021,137000,"Isola Lines Co., Ltd."
+9007509,Isola Venture 7,Bulk Carrier,Handysize,2017,147000,"Isola Lines Co., Ltd."
+9007521,Isola Express,Bulk Carrier,Handysize,2015,183000,"Isola Lines Co., Ltd."
+9007528,Isola Express,Tanker,Crude Tanker,2019,11000,"Isola Lines Co., Ltd."
+9007543,Kestrel Crest,Passenger,Ro-Pax,1997,38000,Kestrel Bulk Pte. Ltd.
+9007561,Kestrel Wave 5,Bulk Carrier,Handysize,2014,110000,Kestrel Bulk Pte. Ltd.
+9007573,Kestrel Glory 8,Container Ship,Panamax Container,2023,174000,Kestrel Bulk Pte. Ltd.
+9007583,Kestrel Star 3,Bulk Carrier,Capesize,2020,162000,Kestrel Bulk Pte. Ltd.
+9007599,Kestrel Breeze 6,General Cargo,Multi-purpose,1997,62000,Kestrel Bulk Pte. Ltd.
+9007600,Kestrel Trader,Container Ship,Post-Panamax,1996,158000,"Kestrel Bulk Asia Co., Ltd."
+9007624,Kestrel Venture 6,Bulk Carrier,Supramax,1997,84000,"Kestrel Bulk Asia Co., Ltd."
+9007639,Kestrel Horizon,Container Ship,Post-Panamax,2016,40000,"Kestrel Bulk Asia Co., Ltd."
+9007648,Kestrel Venture 5,Bulk Carrier,Panamax,2002,72000,"Kestrel Bulk Asia Co., Ltd."
+9007665,Kestrel Trader 6,Ro-Ro,Ro-Ro Cargo,2021,129000,"Kestrel Bulk Asia Co., Ltd."
+9007670,Kestrel Breeze 5,Bulk Carrier,Capesize,2005,138000,"Kestrel Bulk Asia Co., Ltd."
+9007683,Kestrel Wave,General Cargo,Heavy Lift,2011,4000,"Kestrel Bulk Asia Co., Ltd."
+9007703,Kestrel Horizon,Tanker,Product Tanker,2004,177000,"Kestrel Bulk Asia Co., Ltd."
+9007711,Kestrel Breeze,General Cargo,Multi-purpose,2002,157000,"Kestrel Bulk Asia Co., Ltd."
+9007725,Kestrel Wave 4,Tanker,Crude Tanker,2005,49000,"Kestrel Bulk Asia Co., Ltd."
+9007741,Kestrel Dawn,General Cargo,Heavy Lift,2016,140000,Kestrel Bulk Chartering AB
+9007748,Kestrel Star 8,General Cargo,Multi-purpose,2001,124000,Kestrel Bulk Chartering AB
+9007768,Kestrel Island,General Cargo,Multi-purpose,2008,83000,Kestrel Bulk Chartering AB
+9007781,Kestrel Breeze 8,Ro-Ro,Ro-Ro Cargo,2011,123000,Kestrel Bulk Chartering AB
+9007789,Kestrel Trader 3,General Cargo,Multi-purpose,2007,168000,Kestrel Bulk Chartering AB
+9007803,Kestrel Dawn 3,Container Ship,Panamax Container,2010,177000,Kestrel Bulk Holding S.A.
+9007810,Kestrel Star 3,Ro-Ro,Car Carrier,2002,141000,Kestrel Bulk Holding S.A.
+9007833,Kestrel Glory,Offshore,Anchor Handling,2018,90000,Kestrel Bulk Holding S.A.
+9007845,Brightwater Trader,General Cargo,Heavy Lift,1999,82000,Brightwater Marine AS
+9007853,Brightwater Star,Tanker,Product Tanker,2024,113000,Brightwater Marine AS
+9007868,Brightwater Crest,Offshore,Platform Supply,2021,89000,Brightwater Marine AS
+9007884,Brightwater Star,General Cargo,Multi-purpose,2009,107000,Brightwater Marine AS
+9007897,Brightwater Crest,Container Ship,Panamax Container,2025,52000,Brightwater Marine AS
+9007909,Brightwater Breeze 6,Bulk Carrier,Handysize,1997,132000,Brightwater Marine Asia Pte. Ltd.
+9007921,Brightwater Crest,Ro-Ro,Ro-Ro Cargo,2002,74000,Brightwater Marine Asia Pte. Ltd.
+9007937,Brightwater Spirit 2,Ro-Ro,Car Carrier,2011,89000,Brightwater Marine Asia Pte. Ltd.
+9007948,Brightwater Spirit 2,Ro-Ro,Ro-Ro Cargo,2012,150000,Brightwater Marine Asia Pte. Ltd.
+9007963,Brightwater Trader 2,Bulk Carrier,Supramax,2024,194000,Brightwater Marine Asia Pte. Ltd.
+9007970,Brightwater Express,General Cargo,Heavy Lift,2006,12000,Brightwater Marine Asia Pte. Ltd.
+9007982,Brightwater Spirit 6,General Cargo,Heavy Lift,2011,189000,Brightwater Marine Management GmbH
+9007995,Brightwater Breeze,Tanker,Chemical Tanker,2000,195000,Brightwater Marine Management GmbH
+9008010,Brightwater Venture,Passenger,Cruise,2020,170000,Brightwater Marine Management GmbH
+9008028,Brightwater Breeze,Tanker,Product Tanker,2021,123000,Brightwater Marine Management GmbH
+9008042,Brightwater Glory,Tanker,Crude Tanker,2006,167000,Brightwater Marine Holding AB
+9008049,Brightwater Fortune 6,Bulk Carrier,Capesize,2016,177000,Brightwater Marine Holding AB
+9008068,Brightwater Express 7,General Cargo,Multi-purpose,2011,33000,Brightwater Marine Holding AB
+9008075,Brightwater Breeze 8,Tanker,Product Tanker,1999,34000,Brightwater Marine Holding AB
+9008087,Brightwater Venture 2,Ro-Ro,Ro-Ro Cargo,2001,77000,Brightwater Marine Holding AB
+9008102,Brightwater Spirit 7,Bulk Carrier,Capesize,2025,109000,Brightwater Marine Holding AB
+9008113,Brightwater Island,Tanker,Crude Tanker,2016,163000,Brightwater Marine Holding AB
+9008128,Brightwater Island 4,Bulk Carrier,Supramax,2015,160000,Brightwater Marine Holding AB
+9008138,Brightwater Express 6,General Cargo,Multi-purpose,2017,168000,Brightwater Marine Holding AB
+9008157,Brightwater Glory,Bulk Carrier,Panamax,2021,6000,Brightwater Marine Holding AB
+9008169,Brightwater Glory,Container Ship,Post-Panamax,2011,141000,Brightwater Marine Holding AB
+9008185,Brightwater Venture,Tanker,Crude Tanker,2019,151000,Brightwater Marine Holding AB
+9008190,Brightwater Wave,General Cargo,Multi-purpose,2013,53000,Brightwater Marine Holding AB
+9008209,Brightwater Island 7,Offshore,Platform Supply,2000,155000,Brightwater Marine Holding AB
+9008220,Brightwater Breeze,Offshore,Platform Supply,2009,186000,Brightwater Marine Holding AB
+9008236,Brightwater Trader 6,General Cargo,Heavy Lift,1996,124000,Brightwater Marine Holding AB
+9008240,Brightwater Trader,Bulk Carrier,Panamax,2024,206000,Brightwater Marine Holding AB
+9008258,Brightwater Breeze,Bulk Carrier,Supramax,2014,54000,Brightwater Marine Holding AB
+9008274,Brightwater Fortune 5,Passenger,Cruise,2014,11000,"Brightwater Marine Asia Co., Ltd."
+9008280,Brightwater Hope,Bulk Carrier,Supramax,2007,121000,"Brightwater Marine Asia Co., Ltd."
+9008302,Brightwater Voyager 3,Tanker,Crude Tanker,2023,14000,"Brightwater Marine Asia Co., Ltd."
+9008310,Brightwater Hope,Container Ship,Post-Panamax,2004,81000,"Brightwater Marine Asia Co., Ltd."
+9008325,Brightwater Island,Container Ship,Feeder,2021,120000,"Brightwater Marine Asia Co., Ltd."
+9008341,Brightwater Island 3,Offshore,Anchor Handling,2000,198000,"Brightwater Marine Asia Co., Ltd."
+9008352,Brightwater Express,Bulk Carrier,Supramax,2017,117000,"Brightwater Marine Asia Co., Ltd."
+9008360,Brightwater Island,Bulk Carrier,Supramax,2018,147000,"Brightwater Marine Asia Co., Ltd."
+9008379,Brightwater Star,Bulk Carrier,Panamax,1997,34000,"Brightwater Marine Asia Co., Ltd."
+9008386,Brightwater Wave,General Cargo,Heavy Lift,2014,146000,"Brightwater Marine Asia Co., Ltd."
+9008398,Elmsund Express,Ro-Ro,Ro-Ro Cargo,1996,155000,Elmsund Carriers B.V.
+9008414,Elmsund Breeze,Ro-Ro,Car Carrier,2018,186000,Elmsund Carriers B.V.
+9008427,Elmsund Breeze,Bulk Carrier,Supramax,2000,98000,Elmsund Carriers B.V.
+9008443,Elmsund Voyager,General Cargo,Heavy Lift,2021,97000,Elmsund Carriers Management B.V.
+9008452,Elmsund Star,Container Ship,Post-Panamax,2010,123000,Elmsund Carriers Management B.V.
+9008466,Elmsund Spirit 4,Container Ship,Post-Panamax,2008,81000,Elmsund Carriers Management B.V.
+9008476,Elmsund Hope,Ro-Ro,Car Carrier,2008,204000,Elmsund Carriers Management B.V.
+9008491,Elmsund Star,Container Ship,Post-Panamax,2006,162000,Elmsund Carriers Asia Inc.
+9008509,Elmsund Trader,Offshore,Anchor Handling,2019,170000,Elmsund Carriers Asia Inc.
+9008516,Elmsund Breeze 7,General Cargo,Multi-purpose,2021,9000,Elmsund Carriers Asia Inc.
+9008531,Elmsund Dawn,Bulk Carrier,Supramax,2022,64000,Elmsund Carriers Asia Inc.
+9008544,Brightwater Wave,General Cargo,Multi-purpose,2007,52000,Brightwater Navigation A/S
+9008559,Brightwater Hope,Bulk Carrier,Panamax,2007,128000,Brightwater Navigation A/S
+9008567,Brightwater Fortune 7,Container Ship,Panamax Container,2022,107000,Brightwater Navigation Fleet B.V.
+9008581,Brightwater Horizon,Tanker,Product Tanker,2008,98000,Brightwater Navigation Europe Pte. Ltd.
+9008597,Brightwater Dawn,Ro-Ro,Car Carrier,2014,201000,Brightwater Navigation Europe Pte. Ltd.
+9008614,Brightwater Star 5,Bulk Carrier,Supramax,1997,121000,Brightwater Navigation Europe Pte. Ltd.
+9008620,Brightwater Voyager 7,Bulk Carrier,Capesize,2018,60000,Brightwater Navigation Holding GmbH
+9008633,Brightwater Glory,Bulk Carrier,Capesize,2007,113000,Brightwater Navigation Holding GmbH
+9008649,Elmsund Voyager 6,Bulk Carrier,Capesize,2018,139000,Elmsund Shipmanagement B.V.
+9008663,Elmsund Breeze,Bulk Carrier,Supramax,2000,20000,Elmsund Shipmanagement B.V.
+9008675,Elmsund Venture,Bulk Carrier,Handysize,2003,7000,Elmsund Shipmanagement B.V.
+9008687,Elmsund Wave,Container Ship,Feeder,2022,197000,Elmsund Shipmanagement B.V.
+9008697,Elmsund Island,Bulk Carrier,Capesize,1998,14000,Elmsund Shipmanagement B.V.
+9008717,Elmsund Glory 7,Tanker,Chemical Tanker,2020,164000,Elmsund Shipmanagement Technical AS
+9008725,Elmsund Star,General Cargo,Multi-purpose,2007,138000,Elmsund Shipmanagement Technical AS
+9008742,Elmsund Express 4,General Cargo,Heavy Lift,2011,42000,Elmsund Shipmanagement Technical AS
+9008750,Elmsund Express,Container Ship,Feeder,2024,134000,Elmsund Shipmanagement Technical AS
+9008760,Elmsund Hope,Bulk Carrier,Panamax,2019,66000,Elmsund Shipmanagement Technical AS
+9008779,Elmsund Venture 3,Bulk Carrier,Panamax,2013,30000,Elmsund Shipmanagement Technical AS
+9008796,Elmsund Wave,General Cargo,Heavy Lift,2002,152000,Elmsund Shipmanagement Technical AS
+9008805,Elmsund Star,Container Ship,Post-Panamax,2010,45000,Elmsund Shipmanagement Holding Ltd
+9008815,Elmsund Horizon,Bulk Carrier,Handysize,1997,86000,Elmsund Shipmanagement Holding Ltd
+9008832,Elmsund Wave 6,General Cargo,Multi-purpose,2020,25000,Elmsund Shipmanagement Holding Ltd
+9008844,Elmsund Pioneer,Bulk Carrier,Supramax,2015,19000,Elmsund Shipmanagement Holding Ltd
+9008856,Elmsund Star,Bulk Carrier,Capesize,2020,86000,Elmsund Shipmanagement Holding Ltd
+9008874,Elmsund Pioneer,Container Ship,Feeder,2004,119000,Elmsund Shipmanagement Holding Ltd
+9008883,Elmsund Dawn 6,Container Ship,Post-Panamax,2023,158000,Elmsund Shipmanagement Holding Ltd
+9008900,Elmsund Express,Bulk Carrier,Panamax,1999,130000,Elmsund Shipmanagement Holding Ltd
+9008906,Elmsund Island 8,Bulk Carrier,Panamax,2011,162000,Elmsund Shipmanagement Holding Ltd
+9008919,Aldren Star,Tanker,Crude Tanker,2023,100000,Aldren Bulk AB
+9008937,Aldren Breeze,General Cargo,Multi-purpose,2021,184000,Aldren Bulk AB
+9008950,Aldren Hope,Container Ship,Feeder,2004,158000,Aldren Bulk AB
+9008959,Aldren Crest,Bulk Carrier,Supramax,2003,193000,Aldren Bulk AB
+9008972,Aldren Fortune,Bulk Carrier,Panamax,2016,160000,Aldren Bulk AB
+9008980,Aldren Hope,General Cargo,Multi-purpose,2017,201000,Aldren Bulk AB
+9009001,Aldren Wave 3,Bulk Carrier,Supramax,2000,128000,Aldren Bulk AB
+9009016,Aldren Breeze,Tanker,Crude Tanker,2019,76000,Aldren Bulk AB
+9009020,Aldren Hope,General Cargo,Multi-purpose,2022,154000,Aldren Bulk AB
+9009030,Aldren Glory,Bulk Carrier,Supramax,1997,157000,Aldren Bulk AB
+9009049,Aldren Venture 8,Ro-Ro,Car Carrier,1999,93000,Aldren Bulk AB
+9009063,Aldren Crest,Bulk Carrier,Handysize,1997,83000,Aldren Bulk AB
+9009080,Aldren Island 8,Bulk Carrier,Capesize,2022,67000,Aldren Bulk AB
+9009090,Aldren Spirit,Offshore,Platform Supply,2005,65000,Aldren Bulk AB
+9009101,Aldren Venture 6,Tanker,Product Tanker,2001,114000,Aldren Bulk AB
+9009120,Aldren Star,Bulk Carrier,Capesize,2009,47000,Aldren Bulk AB
+9009134,Aldren Star 7,Ro-Ro,Car Carrier,2025,17000,Aldren Bulk AB
+9009141,Aldren Trader,Bulk Carrier,Handysize,2016,144000,Aldren Bulk AB
+9009156,Aldren Horizon 8,Offshore,Platform Supply,2007,110000,Aldren Bulk AB
+9009172,Aldren Express 4,Bulk Carrier,Handysize,2024,8000,Aldren Bulk AB
+9009180,Aldren Island 6,Container Ship,Post-Panamax,2024,107000,Aldren Bulk AB
+9009196,Aldren Breeze,Bulk Carrier,Handysize,2014,90000,Aldren Bulk AB
+9009200,Aldren Island 2,Bulk Carrier,Panamax,2005,59000,Aldren Bulk AB
+9009220,Aldren Voyager,Container Ship,Post-Panamax,2019,156000,Aldren Bulk AB
+9009230,Aldren Trader 8,Bulk Carrier,Supramax,2002,25000,Aldren Bulk AB
+9009244,Aldren Breeze 5,Bulk Carrier,Capesize,2005,200000,Aldren Bulk AB
+9009261,Aldren Pioneer,Bulk Carrier,Handysize,2007,172000,Aldren Bulk AB
+9009276,Aldren Express,Passenger,Cruise,2014,73000,Aldren Bulk AB
+9009282,Aldren Trader 4,Bulk Carrier,Capesize,1996,70000,Aldren Bulk AB
+9009301,Aldren Venture,Offshore,Anchor Handling,2003,28000,Aldren Bulk AB
+9009311,Aldren Express,General Cargo,Heavy Lift,2007,68000,Aldren Bulk AB
+9009329,Aldren Fortune 4,General Cargo,Multi-purpose,2025,123000,Aldren Bulk AB
+9009342,Aldren Crest 5,Offshore,Platform Supply,2009,43000,Aldren Bulk AB
+9009354,Aldren Wave 7,General Cargo,Multi-purpose,1996,43000,Aldren Bulk AB
+9009368,Aldren Dawn 3,Container Ship,Feeder,2021,62000,Aldren Bulk AB
+9009374,Aldren Express,Tanker,Crude Tanker,2018,55000,Aldren Bulk AB
+9009393,Aldren Crest 2,Bulk Carrier,Panamax,2023,181000,Aldren Bulk AB
+9009399,Aldren Glory 4,Bulk Carrier,Capesize,2016,22000,Aldren Bulk AB
+9009415,Aldren Star 6,Offshore,Anchor Handling,2006,208000,Aldren Bulk AB
+9009430,Aldren Express,Tanker,Product Tanker,2019,53000,Aldren Bulk AB
+9009444,Aldren Voyager,Passenger,Cruise,2011,147000,Aldren Bulk AB
+9009457,Aldren Fortune,Passenger,Cruise,2009,92000,Aldren Bulk AB
+9009464,Aldren Hope 2,General Cargo,Multi-purpose,2010,202000,Aldren Bulk AB
+9009478,Aldren Glory,Tanker,Product Tanker,2010,173000,Aldren Bulk AB
+9009495,Aldren Island,General Cargo,Heavy Lift,1996,35000,Aldren Bulk AB
+9009506,Aldren Fortune,Container Ship,Feeder,2016,68000,Aldren Bulk AB
+9009520,Aldren Island 8,Container Ship,Feeder,2013,170000,Aldren Bulk AB
+9009533,Aldren Express,General Cargo,Multi-purpose,2019,30000,Aldren Bulk AB
+9009540,Aldren Horizon,Bulk Carrier,Handysize,2025,65000,Aldren Bulk AB
+9009555,Aldren Voyager,Bulk Carrier,Handysize,2001,112000,Aldren Bulk AB
+9009573,Aldren Trader,Offshore,Platform Supply,1997,205000,Aldren Bulk AB
+9009586,Aldren Breeze 4,Tanker,Crude Tanker,2015,17000,Aldren Bulk AB
+9009597,Aldren Pioneer,Tanker,Product Tanker,2002,5000,Aldren Bulk AB
+9009614,Aldren Spirit,Bulk Carrier,Panamax,2003,91000,Aldren Bulk AB
+9009623,Aldren Wave 7,Passenger,Ro-Pax,2024,118000,Aldren Bulk AB
+9009638,Northgale Star,Offshore,Anchor Handling,2003,101000,Northgale Shipmanagement B.V.
+9009653,Northgale Voyager,Tanker,Crude Tanker,2010,34000,Northgale Shipmanagement B.V.
+9009667,Northgale Trader,Bulk Carrier,Capesize,2009,182000,Northgale Shipmanagement B.V.
+9009676,Northgale Trader,Ro-Ro,Car Carrier,2000,78000,Northgale Shipmanagement B.V.
+9009693,Northgale Pioneer,Ro-Ro,Ro-Ro Cargo,2013,108000,Northgale Shipmanagement B.V.
+9009701,Northgale Island,Tanker,Crude Tanker,2012,10000,Northgale Shipmanagement Chartering Pte. Ltd.
+9009718,Northgale Hope,Container Ship,Post-Panamax,2022,139000,Northgale Shipmanagement Chartering Pte. Ltd.
+9009727,Westerhavn Pioneer 8,Tanker,Chemical Tanker,2004,152000,Westerhavn Shipmanagement AB
+9009744,Westerhavn Horizon 2,Bulk Carrier,Panamax,2008,73000,Westerhavn Shipmanagement AB
+9009757,Westerhavn Express,Container Ship,Post-Panamax,2025,27000,Westerhavn Shipmanagement AB
+9009766,Westerhavn Glory,Container Ship,Feeder,2021,53000,Westerhavn Shipmanagement Chartering AB
+9009781,Westerhavn Express,Container Ship,Panamax Container,2019,124000,Westerhavn Shipmanagement Chartering AB
+9009794,Westerhavn Hope 4,Bulk Carrier,Handysize,1998,40000,Westerhavn Shipmanagement Chartering AB
+9009802,Westerhavn Express,Bulk Carrier,Panamax,2001,118000,Westerhavn Shipmanagement Fleet Ltd
+9009819,Westerhavn Trader,Bulk Carrier,Capesize,2013,187000,Westerhavn Shipmanagement Fleet Ltd
+9009829,Westerhavn Voyager 7,Tanker,Crude Tanker,2023,11000,Westerhavn Shipmanagement Management Ltd
+9009842,Westerhavn Express,Ro-Ro,Car Carrier,2008,193000,Westerhavn Shipmanagement Management Ltd
+9009858,Westerhavn Horizon,Bulk Carrier,Supramax,2003,98000,Westerhavn Shipmanagement Management Ltd
+9009871,Westerhavn Breeze 6,Ro-Ro,Ro-Ro Cargo,2025,121000,Westerhavn Shipmanagement Europe B.V.
+9009883,Westerhavn Star 3,General Cargo,Multi-purpose,2024,178000,Westerhavn Shipmanagement Europe B.V.
+9009893,Westerhavn Wave 5,Bulk Carrier,Panamax,2010,91000,Westerhavn Shipmanagement Europe B.V.
+9009910,Westerhavn Island,Bulk Carrier,Capesize,2021,77000,Westerhavn Shipmanagement Europe B.V.
+9009925,Westerhavn Crest,Bulk Carrier,Panamax,1996,132000,Westerhavn Shipmanagement Europe B.V.
+9009937,Westerhavn Trader,Tanker,Product Tanker,2021,193000,Westerhavn Shipmanagement Europe Pte. Ltd.
+9009952,Westerhavn Spirit,Passenger,Cruise,2021,69000,Westerhavn Shipmanagement Europe Pte. Ltd.
+9009963,Westerhavn Breeze 8,Bulk Carrier,Capesize,2009,161000,Westerhavn Shipmanagement Europe Pte. Ltd.
+9009972,Westerhavn Voyager 8,Ro-Ro,Ro-Ro Cargo,2014,172000,Westerhavn Shipmanagement Europe Pte. Ltd.
+9009986,Westerhavn Pioneer,Container Ship,Feeder,2006,6000,Westerhavn Shipmanagement Europe Pte. Ltd.
+9009999,Zephyrine Fortune 8,General Cargo,Heavy Lift,2020,36000,Zephyrine Shipping B.V.
+9010016,Zephyrine Spirit 4,Tanker,Product Tanker,2004,150000,Zephyrine Shipping B.V.
+9010027,Zephyrine Breeze,Container Ship,Feeder,2011,68000,Zephyrine Shipping B.V.
+9010036,Zephyrine Dawn,Ro-Ro,Car Carrier,2011,112000,Zephyrine Shipping B.V.
+9010052,Zephyrine Horizon 8,Offshore,Anchor Handling,2007,149000,Zephyrine Shipping B.V.
+9010065,Zephyrine Trader,Tanker,Product Tanker,2024,70000,Zephyrine Shipping Chartering AS
+9010077,Zephyrine Glory 8,Container Ship,Post-Panamax,2015,179000,Zephyrine Shipping Chartering AS
+9010091,Zephyrine Hope,Ro-Ro,Car Carrier,2018,161000,Zephyrine Shipping Chartering AS
+9010108,Zephyrine Crest 5,Bulk Carrier,Handysize,2023,199000,Zephyrine Shipping Chartering AS
+9010120,Zephyrine Pioneer,Offshore,Anchor Handling,2020,194000,Zephyrine Shipping Holding S.A.
+9010135,Zephyrine Pioneer,Offshore,Anchor Handling,1996,197000,Zephyrine Shipping Holding S.A.
+9010148,Zephyrine Star,Bulk Carrier,Handysize,2013,63000,Zephyrine Shipping Holding S.A.
+9010158,Zephyrine Island 8,Tanker,Crude Tanker,2004,77000,Zephyrine Shipping Holding S.A.
+9010171,Zephyrine Venture,Bulk Carrier,Panamax,2000,83000,Zephyrine Shipping Holding S.A.
+9010180,Zephyrine Trader,Ro-Ro,Ro-Ro Cargo,2020,82000,Zephyrine Shipping Holding Ltd
+9010198,Zephyrine Pioneer,Ro-Ro,Ro-Ro Cargo,2025,84000,Zephyrine Shipping Holding Ltd
+9010207,Zephyrine Spirit 5,Container Ship,Panamax Container,2020,77000,Zephyrine Shipping Holding Ltd
+9010226,Zephyrine Spirit 5,General Cargo,Heavy Lift,2012,84000,Zephyrine Shipping Holding Ltd
+9010237,Zephyrine Pioneer 5,Bulk Carrier,Panamax,2006,197000,Zephyrine Shipping Holding Ltd
+9010252,Zephyrine Hope 5,Bulk Carrier,Handysize,2024,62000,Zephyrine Shipping Holding Ltd
+9010261,Zephyrine Horizon 4,Container Ship,Panamax Container,2011,136000,Zephyrine Shipping Holding Ltd
+9010274,Solberg Crest 5,Tanker,Chemical Tanker,1996,119000,Solberg Bulk Ltd
+9010289,Solberg Breeze,Offshore,Anchor Handling,2003,187000,Solberg Bulk Ltd
+9010296,Vellmar Voyager 7,Ro-Ro,Car Carrier,2010,130000,Vellmar Lines A/S
+9010317,Vellmar Pioneer,Offshore,Anchor Handling,2018,111000,Vellmar Lines A/S
+9010330,Vellmar Glory,Container Ship,Post-Panamax,2015,193000,Vellmar Lines A/S
+9010337,Vellmar Breeze 3,Container Ship,Feeder,2011,167000,Vellmar Lines A/S
+9010348,Vellmar Voyager 2,Ro-Ro,Car Carrier,1996,5000,"Vellmar Lines Chartering Co., Ltd."
+9010364,Vellmar Spirit 8,Passenger,Cruise,1998,40000,"Vellmar Lines Chartering Co., Ltd."
+9010375,Vellmar Venture,Tanker,Product Tanker,2018,206000,"Vellmar Lines Chartering Co., Ltd."
+9010391,Vellmar Express,Passenger,Cruise,2006,12000,"Vellmar Lines Chartering Co., Ltd."
+9010407,Vellmar Trader 8,General Cargo,Heavy Lift,1999,68000,"Vellmar Lines Chartering Co., Ltd."
+9010417,Vellmar Island 8,General Cargo,Heavy Lift,2024,203000,"Vellmar Lines Chartering Co., Ltd."
+9010434,Vellmar Crest,Tanker,Chemical Tanker,1996,102000,"Vellmar Lines Chartering Co., Ltd."
+9010439,Vellmar Wave 5,Bulk Carrier,Panamax,2009,8000,Vellmar Lines Management B.V.
+9010456,Vellmar Pioneer,Container Ship,Panamax Container,2018,196000,Vellmar Lines Management B.V.
+9010471,Vellmar Island 2,Tanker,Crude Tanker,2001,188000,Vellmar Lines Management B.V.
+9010478,Vellmar Voyager,General Cargo,Heavy Lift,2019,78000,Vellmar Lines Management B.V.
+9010494,Vellmar Venture,Passenger,Cruise,2017,105000,Vellmar Lines Management B.V.
+9010510,Vellmar Glory,Tanker,Product Tanker,2016,59000,Vellmar Lines Management B.V.
+9010517,Glimmer Trader 8,Passenger,Cruise,2014,132000,"Glimmer Offshore Co., Ltd."
+9010535,Glimmer Express 7,Bulk Carrier,Supramax,2023,85000,"Glimmer Offshore Co., Ltd."
+9010548,Glimmer Star,Container Ship,Panamax Container,1997,169000,Glimmer Offshore Holding Pte. Ltd.
+9010556,Glimmer Dawn,Ro-Ro,Car Carrier,2025,122000,Glimmer Offshore Holding Pte. Ltd.
+9010574,Glimmer Spirit 6,Bulk Carrier,Supramax,2003,130000,Glimmer Offshore Holding Pte. Ltd.
+9010583,Glimmer Fortune,Bulk Carrier,Supramax,1998,111000,Glimmer Offshore Europe Pte. Ltd.
+9010601,Glimmer Dawn,Tanker,Crude Tanker,2019,101000,Glimmer Offshore Europe Pte. Ltd.
+9010608,Glimmer Dawn,Bulk Carrier,Capesize,2022,167000,Glimmer Offshore Europe Pte. Ltd.
+9010628,Glimmer Star,Passenger,Ro-Pax,1999,112000,Glimmer Offshore Europe Pte. Ltd.
+9010642,Glimmer Horizon,Passenger,Ro-Pax,1998,20000,Glimmer Offshore Europe Pte. Ltd.
+9010653,Glimmer Express,General Cargo,Heavy Lift,1999,187000,Glimmer Offshore Europe Pte. Ltd.
+9010666,Glimmer Hope,Container Ship,Panamax Container,2010,12000,Glimmer Offshore Europe Pte. Ltd.
+9010675,Glimmer Spirit 8,Bulk Carrier,Capesize,2018,208000,Glimmer Offshore Europe Pte. Ltd.
+9010691,Lumen Venture,Ro-Ro,Ro-Ro Cargo,2014,65000,Lumen Navigation Inc.
+9010700,Lumen Voyager,Bulk Carrier,Capesize,1996,149000,Lumen Navigation Inc.
+9010715,Lumen Breeze 7,Container Ship,Post-Panamax,2015,134000,Lumen Navigation Inc.
+9010733,Lumen Trader,Tanker,Product Tanker,2023,12000,Lumen Navigation Inc.
+9010740,Lumen Crest 7,Bulk Carrier,Handysize,2004,187000,Lumen Navigation Inc.
+9010754,Lumen Venture,Container Ship,Post-Panamax,2016,24000,Lumen Navigation Inc.
+9010767,Lumen Island,Ro-Ro,Ro-Ro Cargo,2001,191000,Lumen Navigation Inc.
+9010778,Saltmarsh Voyager,Container Ship,Panamax Container,2014,163000,"Saltmarsh Navigation Co., Ltd."
+9010795,Saltmarsh Pioneer 8,General Cargo,Multi-purpose,2019,5000,"Saltmarsh Navigation Co., Ltd."
+9010811,Saltmarsh Star,Passenger,Ro-Pax,1997,33000,"Saltmarsh Navigation Co., Ltd."
+9010817,Saltmarsh Dawn,Container Ship,Post-Panamax,2002,149000,"Saltmarsh Navigation Co., Ltd."
+9010830,Saltmarsh Spirit 3,Tanker,Chemical Tanker,2003,47000,"Saltmarsh Navigation Co., Ltd."
+9010843,Saltmarsh Venture 5,Container Ship,Post-Panamax,2022,33000,"Saltmarsh Navigation Co., Ltd."
+9010856,Saltmarsh Horizon,Bulk Carrier,Capesize,2020,199000,"Saltmarsh Navigation Co., Ltd."
+9010871,Saltmarsh Wave,Passenger,Cruise,1999,123000,"Saltmarsh Navigation Co., Ltd."
+9010884,Saltmarsh Island,Bulk Carrier,Panamax,2008,135000,"Saltmarsh Navigation Co., Ltd."
+9010898,Saltmarsh Horizon 2,Container Ship,Panamax Container,2010,19000,"Saltmarsh Navigation Co., Ltd."
+9010907,Saltmarsh Express 2,Tanker,Crude Tanker,2018,75000,"Saltmarsh Navigation Co., Ltd."
+9010925,Saltmarsh Star 3,Tanker,Chemical Tanker,1996,176000,"Saltmarsh Navigation Co., Ltd."
+9010940,Saltmarsh Breeze,Container Ship,Panamax Container,2015,133000,Saltmarsh Navigation Technical Inc.
+9010949,Saltmarsh Express,Ro-Ro,Ro-Ro Cargo,1998,158000,Saltmarsh Navigation Technical Inc.
+9010965,Saltmarsh Trader,Passenger,Ro-Pax,2009,64000,Saltmarsh Navigation Technical Inc.
+9010972,Saltmarsh Trader 7,Bulk Carrier,Handysize,2006,174000,Saltmarsh Navigation Technical Inc.
+9010991,Saltmarsh Wave 8,Passenger,Ro-Pax,2002,137000,Saltmarsh Navigation Technical Inc.
+9011000,Saltmarsh Breeze 2,Container Ship,Post-Panamax,2025,54000,Saltmarsh Navigation Technical Inc.
+9011012,Saltmarsh Glory,Container Ship,Panamax Container,2004,26000,Saltmarsh Navigation Technical Inc.
+9011030,Saltmarsh Trader,Tanker,Product Tanker,2005,15000,Saltmarsh Navigation Technical Inc.
+9011041,Saltmarsh Hope 3,Bulk Carrier,Supramax,2007,136000,Saltmarsh Navigation Technical Inc.
+9011053,Saltmarsh Wave,Bulk Carrier,Handysize,2011,98000,Saltmarsh Navigation Technical Inc.
+9011066,Saltmarsh Wave,Ro-Ro,Ro-Ro Cargo,2016,93000,Saltmarsh Navigation Technical Inc.
+9011081,Saltmarsh Breeze,Bulk Carrier,Capesize,1996,68000,Saltmarsh Navigation Technical Inc.
+9011091,Saltmarsh Glory 2,Bulk Carrier,Panamax,2015,34000,Saltmarsh Navigation Technical Inc.
+9011104,Saltmarsh Express 5,Container Ship,Feeder,2016,115000,Saltmarsh Navigation Technical Inc.
+9011115,Saltmarsh Glory 7,Ro-Ro,Ro-Ro Cargo,2018,178000,Saltmarsh Navigation Technical Inc.
+9011130,Saltmarsh Hope 7,Bulk Carrier,Capesize,2019,13000,Saltmarsh Navigation Asia Ltd
+9011141,Saltmarsh Voyager 8,Tanker,Crude Tanker,2025,60000,Saltmarsh Navigation Asia Ltd
+9011154,Saltmarsh Hope 2,General Cargo,Heavy Lift,1998,86000,Saltmarsh Navigation Asia Ltd
+9011160,Saltmarsh Star,Bulk Carrier,Supramax,2004,111000,Saltmarsh Navigation Asia Ltd
+9011180,Saltmarsh Trader,Bulk Carrier,Panamax,2004,190000,Saltmarsh Navigation Asia Ltd
+9011195,Saltmarsh Crest,General Cargo,Heavy Lift,2012,60000,Saltmarsh Navigation Asia Ltd
+9011211,Saltmarsh Crest,General Cargo,Multi-purpose,2000,132000,Saltmarsh Navigation Asia Ltd
+9011221,Saltmarsh Voyager 5,Tanker,Crude Tanker,2004,80000,Saltmarsh Navigation Asia Ltd
+9011236,Saltmarsh Island 2,General Cargo,Heavy Lift,2025,198000,Saltmarsh Navigation Asia Ltd
+9011247,Saltmarsh Star,Bulk Carrier,Handysize,2011,128000,Saltmarsh Navigation Asia Ltd
+9011264,Saltmarsh Wave,Bulk Carrier,Supramax,2021,171000,Saltmarsh Navigation Asia Ltd
+9011270,Saltmarsh Spirit,Passenger,Ro-Pax,2005,74000,Saltmarsh Navigation Asia Ltd
+9011287,Saltmarsh Crest,Bulk Carrier,Supramax,2008,18000,"Saltmarsh Navigation Management Co., Ltd."
+9011303,Saltmarsh Star 7,General Cargo,Heavy Lift,2025,150000,"Saltmarsh Navigation Management Co., Ltd."
+9011317,Saltmarsh Crest,Tanker,Crude Tanker,1997,69000,"Saltmarsh Navigation Management Co., Ltd."
+9011326,Saltmarsh Trader 7,Bulk Carrier,Capesize,2022,152000,"Saltmarsh Navigation Management Co., Ltd."
+9011341,Saltmarsh Express 3,Tanker,Crude Tanker,2010,18000,"Saltmarsh Navigation Management Co., Ltd."
+9011350,Saltmarsh Hope 6,Ro-Ro,Car Carrier,2019,187000,"Saltmarsh Navigation Management Co., Ltd."
+9011365,Saltmarsh Pioneer,Container Ship,Post-Panamax,2017,28000,"Saltmarsh Navigation Management Co., Ltd."
+9011381,Saltmarsh Horizon,Offshore,Anchor Handling,2013,41000,"Saltmarsh Navigation Management Co., Ltd."
+9011392,Saltmarsh Spirit,Bulk Carrier,Supramax,2004,134000,"Saltmarsh Navigation Management Co., Ltd."
+9011408,Saltmarsh Crest 6,Ro-Ro,Car Carrier,2004,200000,"Saltmarsh Navigation Management Co., Ltd."
+9011414,Saltmarsh Glory 3,General Cargo,Multi-purpose,1996,168000,"Saltmarsh Navigation Management Co., Ltd."
+9011431,Saltmarsh Wave,Bulk Carrier,Supramax,2001,130000,"Saltmarsh Navigation Management Co., Ltd."
+9011440,Saltmarsh Venture 4,Passenger,Cruise,2013,192000,"Saltmarsh Navigation Management Co., Ltd."
+9011453,Saltmarsh Crest,General Cargo,Heavy Lift,2005,64000,"Saltmarsh Navigation Management Co., Ltd."
+9011467,Saltmarsh Fortune 4,General Cargo,Multi-purpose,2020,173000,"Saltmarsh Navigation Management Co., Ltd."
+9011481,Saltmarsh Wave 7,General Cargo,Multi-purpose,2008,11000,"Saltmarsh Navigation Management Co., Ltd."
+9011493,Saltmarsh Glory 3,Tanker,Chemical Tanker,2020,90000,"Saltmarsh Navigation Management Co., Ltd."
+9011500,Saltmarsh Fortune,General Cargo,Heavy Lift,2000,206000,"Saltmarsh Navigation Management Co., Ltd."
+9011525,Saltmarsh Dawn,Container Ship,Feeder,2022,10000,"Saltmarsh Navigation Management Co., Ltd."
+9011537,Saltmarsh Spirit,Tanker,Product Tanker,2005,155000,Saltmarsh Navigation Chartering Ltd
+9011552,Saltmarsh Voyager,Passenger,Ro-Pax,2021,68000,Saltmarsh Navigation Chartering Ltd
+9011558,Saltmarsh Voyager 2,Ro-Ro,Ro-Ro Cargo,2010,143000,Saltmarsh Navigation Chartering Ltd
+9011575,Saltmarsh Glory,Bulk Carrier,Capesize,2016,95000,Saltmarsh Navigation Chartering Ltd
+9011584,Saltmarsh Dawn,Bulk Carrier,Capesize,2011,114000,Saltmarsh Navigation Chartering Ltd
+9011601,Saltmarsh Voyager,Container Ship,Feeder,2004,191000,Saltmarsh Navigation Chartering Ltd
+9011613,Saltmarsh Breeze 2,Bulk Carrier,Supramax,2015,124000,Saltmarsh Navigation Chartering Ltd
+9011625,Saltmarsh Venture 8,Bulk Carrier,Handysize,2015,68000,Saltmarsh Navigation Chartering Ltd
+9011637,Saltmarsh Trader,Bulk Carrier,Panamax,2014,46000,Saltmarsh Navigation Chartering Ltd
+9011656,Saltmarsh Breeze 5,Bulk Carrier,Handysize,2007,194000,Saltmarsh Navigation Chartering Ltd
+9011663,Lumen Venture,Container Ship,Feeder,2008,189000,Lumen Marine B.V.
+9011678,Lumen Hope 2,Container Ship,Feeder,2012,106000,Lumen Marine B.V.
+9011695,Lumen Horizon,Bulk Carrier,Capesize,2001,98000,Lumen Marine B.V.
+9011705,Lumen Spirit,Tanker,Chemical Tanker,2021,165000,Lumen Marine Chartering Pte. Ltd.
+9011718,Lumen Hope,Ro-Ro,Ro-Ro Cargo,2009,202000,Lumen Marine Chartering Pte. Ltd.
+9011730,Lumen Horizon,Container Ship,Feeder,2022,17000,Lumen Marine Chartering Pte. Ltd.
+9011740,Lumen Express,General Cargo,Multi-purpose,2014,10000,Lumen Marine Chartering Pte. Ltd.
+9011759,Lumen Star 7,Bulk Carrier,Supramax,2010,42000,Lumen Marine Chartering Pte. Ltd.
+9011771,Lumen Venture,Container Ship,Panamax Container,2007,79000,Lumen Marine Chartering Pte. Ltd.
+9011784,Lumen Star,Tanker,Chemical Tanker,2013,48000,Lumen Marine Chartering Pte. Ltd.
+9011795,Lumen Trader,Tanker,Product Tanker,1998,131000,Lumen Marine Management Inc.
+9011810,Lumen Wave,General Cargo,Multi-purpose,1996,20000,Lumen Marine Management Inc.
+9011822,Lumen Spirit,Bulk Carrier,Handysize,2016,83000,Lumen Marine Management Inc.
+9011834,Lumen Express 7,Bulk Carrier,Panamax,2004,40000,Lumen Marine Management Inc.
+9011840,Lumen Horizon,Bulk Carrier,Handysize,2019,207000,Lumen Marine Management Pte. Ltd.
+9011864,Lumen Fortune,Passenger,Cruise,2004,16000,Lumen Marine Management Pte. Ltd.
+9011871,Lumen Dawn,Ro-Ro,Ro-Ro Cargo,2001,69000,Lumen Marine Europe S.A.
+9011884,Lumen Breeze,Offshore,Anchor Handling,2013,161000,Lumen Marine Europe S.A.
+9011897,Lumen Fortune 7,Tanker,Product Tanker,2013,52000,Lumen Marine Europe S.A.
+9011915,Lumen Glory,Ro-Ro,Ro-Ro Cargo,2021,51000,Lumen Marine Europe S.A.
+9011925,Lumen Wave,Container Ship,Feeder,2003,52000,Lumen Marine Europe S.A.
+9011942,Lumen Venture 8,General Cargo,Multi-purpose,2001,81000,Lumen Marine Fleet Inc.
+9011950,Lumen Venture,Container Ship,Post-Panamax,2008,74000,Lumen Marine Fleet Inc.
+9011968,Glimmer Crest 5,General Cargo,Multi-purpose,1996,34000,Glimmer Navigation A/S
+9011970,Glimmer Fortune 5,Ro-Ro,Ro-Ro Cargo,2016,164000,Glimmer Navigation Fleet Inc.
+9011986,Glimmer Trader,Bulk Carrier,Handysize,2024,159000,Glimmer Navigation Fleet Inc.
+9012001,Glimmer Island,Container Ship,Feeder,2002,197000,Glimmer Navigation Fleet Inc.
+9012012,Glimmer Venture 2,Ro-Ro,Ro-Ro Cargo,2023,104000,Glimmer Navigation Holding GmbH
+9012029,Glimmer Horizon,General Cargo,Multi-purpose,1996,72000,Glimmer Navigation Holding GmbH
+9012041,Glimmer Dawn 4,Passenger,Cruise,2002,58000,Glimmer Navigation Management AB
+9012058,Glimmer Venture,Offshore,Anchor Handling,2004,83000,Glimmer Navigation Management AB
+9012072,Glimmer Glory 6,General Cargo,Multi-purpose,2016,96000,Glimmer Navigation Management AB
+9012077,Glimmer Breeze 2,General Cargo,Heavy Lift,2024,152000,Glimmer Navigation Management AB
+9012096,Glimmer Trader,Container Ship,Post-Panamax,2015,161000,Glimmer Navigation Management AB
+9012110,Tidewell Island,Container Ship,Post-Panamax,2012,47000,Tidewell Shipping AS
+9012120,Tidewell Breeze 4,Ro-Ro,Ro-Ro Cargo,2000,140000,Tidewell Shipping AS
+9012130,Tidewell Trader,Tanker,Chemical Tanker,2025,85000,Tidewell Shipping AS
+9012143,Tidewell Island,Ro-Ro,Car Carrier,2006,165000,Tidewell Shipping AS
+9012162,Tidewell Pioneer,Tanker,Crude Tanker,2024,121000,Tidewell Shipping AS
+9012171,Tidewell Trader,General Cargo,Multi-purpose,2023,117000,Tidewell Shipping AS
+9012180,Tidewell Spirit 6,Container Ship,Panamax Container,2013,170000,Tidewell Shipping Fleet Ltd
+9012200,Tidewell Island 4,Ro-Ro,Ro-Ro Cargo,2007,20000,Tidewell Shipping Fleet Ltd
+9012213,Tidewell Island,Tanker,Chemical Tanker,2013,123000,Tidewell Shipping Fleet Ltd
+9012225,Tidewell Trader 4,Container Ship,Panamax Container,2011,4000,Tidewell Shipping Fleet Ltd
+9012236,Tidewell Express,Bulk Carrier,Panamax,2002,84000,Tidewell Shipping Fleet Ltd
+9012247,Tidewell Glory,General Cargo,Multi-purpose,2009,165000,Tidewell Shipping Fleet Ltd
+9012260,Tidewell Dawn 7,Ro-Ro,Ro-Ro Cargo,1998,29000,Tidewell Shipping Fleet Ltd
+9012277,Tidewell Breeze,Tanker,Chemical Tanker,2004,135000,Tidewell Shipping Fleet Ltd
+9012291,Tidewell Trader 8,Ro-Ro,Ro-Ro Cargo,2018,12000,Tidewell Shipping Fleet Ltd
+9012301,Tidewell Crest,Bulk Carrier,Supramax,2009,52000,Tidewell Shipping Fleet Ltd
+9012310,Tidewell Island 7,Bulk Carrier,Handysize,2023,96000,Tidewell Shipping Fleet Ltd
+9012320,Tidewell Express,Bulk Carrier,Panamax,2013,146000,Tidewell Shipping Fleet Ltd
+9012340,Tidewell Venture,General Cargo,Heavy Lift,2009,206000,Tidewell Shipping Fleet Ltd
+9012353,Tidewell Fortune 7,General Cargo,Heavy Lift,2007,187000,Tidewell Shipping Fleet Ltd
+9012365,Tidewell Trader,Container Ship,Panamax Container,1999,112000,Tidewell Shipping Fleet Ltd
+9012377,Tidewell Hope,Bulk Carrier,Handysize,2001,14000,Tidewell Shipping Asia Pte. Ltd.
+9012390,Tidewell Voyager 8,Offshore,Anchor Handling,1999,108000,Tidewell Shipping Asia Pte. Ltd.
+9012400,Tidewell Express,General Cargo,Multi-purpose,2015,24000,Tidewell Shipping Asia Pte. Ltd.
+9012418,Tidewell Trader,Tanker,Product Tanker,2012,108000,Tidewell Shipping Asia Pte. Ltd.
+9012431,Tidewell Star 4,General Cargo,Multi-purpose,2016,51000,Tidewell Shipping Asia Pte. Ltd.
+9012442,Tidewell Horizon 4,Bulk Carrier,Supramax,2004,16000,Tidewell Shipping Asia Pte. Ltd.
+9012454,Tidewell Hope,Bulk Carrier,Handysize,1999,165000,Tidewell Shipping Asia Pte. Ltd.
+9012467,Tidewell Venture 6,Offshore,Platform Supply,2019,152000,Tidewell Shipping Asia Pte. Ltd.
+9012486,Tidewell Glory 4,Ro-Ro,Car Carrier,2024,36000,Tidewell Shipping Asia Pte. Ltd.
+9012490,Tidewell Crest 4,Bulk Carrier,Supramax,2013,136000,Tidewell Shipping Asia Pte. Ltd.
+9012506,Tidewell Crest 4,Tanker,Crude Tanker,1997,31000,Tidewell Shipping Asia Pte. Ltd.
+9012520,Tidewell Crest,Offshore,Platform Supply,2008,171000,Tidewell Shipping Asia Pte. Ltd.
+9012536,Tidewell Venture 2,Bulk Carrier,Supramax,2002,183000,Tidewell Shipping Asia Pte. Ltd.
+9012546,Tidewell Dawn,Tanker,Crude Tanker,2010,166000,Tidewell Shipping Asia Pte. Ltd.
+9012558,Tidewell Express 7,Container Ship,Feeder,2022,26000,Tidewell Shipping Chartering Ltd
+9012578,Tidewell Spirit 4,Tanker,Crude Tanker,2020,185000,Tidewell Shipping Chartering Ltd
+9012586,Tidewell Voyager 7,Ro-Ro,Car Carrier,2008,198000,Tidewell Shipping Chartering Ltd
+9012600,Tidewell Venture,Bulk Carrier,Panamax,2001,119000,Tidewell Shipping Chartering Ltd
+9012610,Tidewell Horizon 2,Bulk Carrier,Supramax,1996,11000,Tidewell Shipping Chartering Ltd
+9012625,Tidewell Island,Bulk Carrier,Handysize,2025,19000,Tidewell Shipping Chartering Ltd
+9012639,Tidewell Horizon 2,Ro-Ro,Car Carrier,2003,8000,Tidewell Shipping Chartering Ltd
+9012650,Tidewell Venture 5,Bulk Carrier,Panamax,2006,108000,Tidewell Shipping Chartering Ltd
+9012670,Tidewell Hope,Bulk Carrier,Handysize,2019,143000,Tidewell Shipping Chartering Ltd
+9012682,Tidewell Venture 4,Ro-Ro,Car Carrier,2022,38000,Tidewell Shipping Chartering Ltd
+9012694,Tidewell Horizon,Passenger,Cruise,2018,201000,Tidewell Shipping Chartering Ltd
+9012702,Tidewell Island 3,Bulk Carrier,Panamax,2006,181000,Tidewell Shipping Chartering Ltd
+9012717,Tidewell Wave 6,Bulk Carrier,Handysize,1999,185000,Tidewell Shipping Chartering Ltd
+9012729,Tidewell Express 8,Passenger,Ro-Pax,2000,29000,Tidewell Shipping Chartering Ltd
+9012742,Thalassa Trader,General Cargo,Multi-purpose,2022,184000,Thalassa Bulk Inc.
+9012755,Thalassa Breeze,Container Ship,Post-Panamax,2020,173000,Thalassa Bulk Inc.
+9012773,Thalassa Venture 5,Container Ship,Post-Panamax,2019,33000,Thalassa Bulk Inc.
+9012782,Thalassa Spirit,Bulk Carrier,Handysize,1997,130000,Thalassa Bulk Inc.
+9012799,Thalassa Venture 3,Tanker,Crude Tanker,2010,187000,Thalassa Bulk Inc.
+9012808,Thalassa Horizon 6,General Cargo,Heavy Lift,2018,6000,Thalassa Bulk Inc.
+9012825,Thalassa Spirit 3,Ro-Ro,Ro-Ro Cargo,2021,196000,Thalassa Bulk Inc.
+9012839,Thalassa Spirit,Container Ship,Post-Panamax,1997,109000,Thalassa Bulk Inc.
+9012840,Thalassa Voyager,General Cargo,Heavy Lift,2003,19000,Thalassa Bulk Inc.
+9012865,Thalassa Horizon,General Cargo,Heavy Lift,2017,13000,Thalassa Bulk Inc.
+9012872,Thalassa Spirit 8,Bulk Carrier,Handysize,2000,97000,Thalassa Bulk Inc.
+9012888,Thalassa Star,Bulk Carrier,Capesize,1999,170000,Thalassa Bulk Inc.
+9012900,Thalassa Star,Container Ship,Post-Panamax,1997,197000,Thalassa Bulk Inc.
+9012916,Thalassa Crest,Container Ship,Panamax Container,2010,54000,Thalassa Bulk Inc.
+9012925,Thalassa Pioneer,Bulk Carrier,Capesize,2000,82000,Thalassa Bulk Inc.
+9012940,Thalassa Spirit,Bulk Carrier,Supramax,2000,87000,Thalassa Bulk Inc.
+9012956,Thalassa Trader,General Cargo,Heavy Lift,2012,44000,Thalassa Bulk Inc.
+9012969,Thalassa Hope,Bulk Carrier,Supramax,2005,145000,Thalassa Bulk Inc.
+9012975,Thalassa Star,Offshore,Anchor Handling,1997,55000,Thalassa Bulk Inc.
+9012987,Thalassa Horizon,Tanker,Product Tanker,2015,175000,Thalassa Bulk Inc.
+9013006,Thalassa Crest,Tanker,Product Tanker,2011,15000,Thalassa Bulk Inc.
+9013018,Thalassa Breeze,Tanker,Crude Tanker,2011,88000,Thalassa Bulk Inc.
+9013031,Thalassa Hope,Tanker,Chemical Tanker,2013,4000,Thalassa Bulk Inc.
+9013039,Thalassa Horizon,Container Ship,Panamax Container,2014,130000,Thalassa Bulk Inc.
+9013054,Thalassa Pioneer 6,Offshore,Anchor Handling,2021,5000,Thalassa Bulk Inc.
+9013066,Thalassa Glory,Bulk Carrier,Supramax,2024,54000,Thalassa Bulk Inc.
+9013080,Thalassa Venture 7,Bulk Carrier,Handysize,2012,44000,Thalassa Bulk Inc.
+9013094,Thalassa Fortune 4,Bulk Carrier,Supramax,2000,138000,Thalassa Bulk Inc.
+9013110,Thalassa Breeze,Bulk Carrier,Handysize,2007,79000,Thalassa Bulk Inc.
+9013123,Thalassa Trader 4,Offshore,Anchor Handling,1997,148000,Thalassa Bulk Inc.
+9013131,Thalassa Spirit 2,Tanker,Product Tanker,2023,167000,Thalassa Bulk Inc.
+9013144,Thalassa Express 2,Tanker,Crude Tanker,2013,152000,Thalassa Bulk Inc.
+9013160,Thalassa Crest,Tanker,Product Tanker,2016,7000,Thalassa Bulk Inc.
+9013176,Thalassa Breeze 3,Container Ship,Post-Panamax,2008,110000,Thalassa Bulk Inc.
+9013187,Thalassa Island 8,Bulk Carrier,Panamax,2016,178000,Thalassa Bulk Inc.
+9013198,Thalassa Express,Bulk Carrier,Panamax,2002,169000,Thalassa Bulk Inc.
+9013211,Thalassa Horizon 2,Bulk Carrier,Supramax,2023,127000,Thalassa Bulk Inc.
+9013229,Thalassa Island,Tanker,Crude Tanker,2020,71000,Thalassa Bulk Inc.
+9013240,Thalassa Voyager,Bulk Carrier,Panamax,1998,77000,Thalassa Bulk Inc.
+9013255,Thalassa Fortune 8,General Cargo,Multi-purpose,2015,164000,Thalassa Bulk Inc.
+9013265,Thalassa Hope 4,Container Ship,Post-Panamax,2020,145000,Thalassa Bulk Inc.
+9013276,Thalassa Pioneer,Ro-Ro,Ro-Ro Cargo,2017,119000,Thalassa Bulk Inc.
+9013293,Thalassa Spirit,General Cargo,Heavy Lift,2011,71000,Thalassa Bulk Inc.
+9013303,Thalassa Pioneer 4,Tanker,Crude Tanker,2012,121000,Thalassa Bulk Inc.
+9013320,Thalassa Horizon,Container Ship,Feeder,2018,114000,Thalassa Bulk Inc.
+9013331,Thalassa Voyager,Bulk Carrier,Panamax,2003,55000,Thalassa Bulk Inc.
+9013338,Thalassa Star,Passenger,Cruise,2014,117000,Thalassa Bulk Inc.
+9013357,Thalassa Glory,Tanker,Crude Tanker,2004,176000,Thalassa Bulk Inc.
+9013370,Thalassa Express,General Cargo,Multi-purpose,2011,35000,Thalassa Bulk Inc.
+9013377,Thalassa Pioneer 2,Bulk Carrier,Supramax,2021,27000,Thalassa Bulk Inc.
+9013390,Thalassa Hope,Tanker,Crude Tanker,2001,85000,Thalassa Bulk Inc.
+9013410,Thalassa Venture,Passenger,Ro-Pax,2010,6000,Thalassa Bulk Inc.
+9013418,Thalassa Dawn,Bulk Carrier,Handysize,2002,121000,Thalassa Bulk Inc.
+9013430,Thalassa Crest,Offshore,Platform Supply,2014,155000,Thalassa Bulk Inc.
+9013442,Thalassa Crest,Bulk Carrier,Supramax,2018,152000,Thalassa Bulk Inc.
+9013463,Thalassa Dawn 2,Passenger,Cruise,2024,58000,Thalassa Bulk Inc.
+9013473,Thalassa Hope 4,Ro-Ro,Ro-Ro Cargo,2018,203000,Thalassa Bulk Inc.
+9013486,Thalassa Glory,Tanker,Crude Tanker,2000,173000,Thalassa Bulk Inc.
+9013494,Thalassa Island 7,Bulk Carrier,Panamax,2013,47000,Thalassa Bulk Inc.
+9013514,Thalassa Wave 2,Container Ship,Feeder,2014,148000,Thalassa Bulk Inc.
+9013523,Thalassa Dawn,Bulk Carrier,Capesize,2003,196000,Thalassa Bulk Inc.
+9013537,Thalassa Wave 3,Tanker,Product Tanker,2016,86000,Thalassa Bulk Inc.
+9013547,Thalassa Star 7,Bulk Carrier,Capesize,2013,69000,Thalassa Bulk Fleet A/S
+9013560,Thalassa Island 6,General Cargo,Heavy Lift,1997,195000,Thalassa Bulk Fleet A/S
+9013577,Thalassa Breeze,General Cargo,Multi-purpose,2007,179000,Thalassa Bulk Fleet A/S
+9013591,Thalassa Star,Passenger,Ro-Pax,2005,18000,Thalassa Bulk Fleet A/S
+9013599,Thalassa Dawn 6,Ro-Ro,Car Carrier,2019,63000,Thalassa Bulk Fleet A/S
+9013615,Thalassa Pioneer 2,Ro-Ro,Car Carrier,2001,60000,Thalassa Bulk Fleet A/S
+9013628,Thalassa Horizon 3,Bulk Carrier,Capesize,1997,11000,Thalassa Bulk Fleet A/S
+9013638,Thalassa Wave,Tanker,Crude Tanker,2021,130000,Thalassa Bulk Fleet A/S
+9013654,Thalassa Island,Tanker,Chemical Tanker,2024,13000,Thalassa Bulk Fleet A/S
+9013668,Thalassa Voyager,Bulk Carrier,Supramax,2024,156000,Thalassa Bulk Fleet A/S
+9013679,Thalassa Fortune 4,Bulk Carrier,Handysize,1998,132000,Thalassa Bulk Fleet A/S
+9013695,Thalassa Pioneer,General Cargo,Heavy Lift,2004,84000,Thalassa Bulk Fleet A/S
+9013702,Thalassa Horizon 8,Container Ship,Post-Panamax,2006,86000,Thalassa Bulk Fleet A/S
+9013716,Thalassa Voyager 4,Offshore,Anchor Handling,1998,66000,Thalassa Bulk Fleet A/S
+9013734,Thalassa Spirit,Ro-Ro,Ro-Ro Cargo,1999,14000,Thalassa Bulk Fleet A/S
+9013743,Thalassa Pioneer,Bulk Carrier,Panamax,2012,36000,Thalassa Bulk Fleet A/S
+9013755,Thalassa Pioneer,Tanker,Crude Tanker,2011,190000,Thalassa Bulk Fleet A/S
+9013774,Thalassa Dawn,Tanker,Chemical Tanker,2014,25000,Thalassa Bulk Fleet A/S
+9013786,Thalassa Trader,Container Ship,Panamax Container,2015,114000,Thalassa Bulk Fleet A/S
+9013800,Thalassa Star,Bulk Carrier,Handysize,2023,7000,Thalassa Bulk Fleet A/S
+9013809,Thalassa Express,Tanker,Crude Tanker,2022,23000,Thalassa Bulk Fleet A/S
+9013822,Thalassa Venture 2,Ro-Ro,Car Carrier,2014,132000,Thalassa Bulk Fleet A/S
+9013836,Thalassa Wave,Bulk Carrier,Capesize,2000,106000,Thalassa Bulk Fleet A/S
+9013851,Thalassa Island,Bulk Carrier,Handysize,2020,43000,Thalassa Bulk Fleet A/S
+9013865,Thalassa Glory,Ro-Ro,Car Carrier,2009,131000,Thalassa Bulk Fleet A/S
+9013877,Thalassa Horizon,Bulk Carrier,Capesize,2008,134000,Thalassa Bulk Fleet A/S
+9013884,Thalassa Wave 3,Bulk Carrier,Capesize,2006,193000,Thalassa Bulk Fleet A/S
+9013899,Thalassa Pioneer 7,General Cargo,Multi-purpose,2004,95000,Thalassa Bulk Fleet A/S
+9013918,Thalassa Pioneer,Bulk Carrier,Handysize,2001,198000,Thalassa Bulk Fleet A/S
+9013925,Thalassa Glory,Bulk Carrier,Supramax,2018,136000,Thalassa Bulk Fleet A/S
+9013936,Thalassa Crest,Tanker,Crude Tanker,2020,194000,Thalassa Bulk Fleet A/S
+9013949,Thalassa Trader,Bulk Carrier,Panamax,2013,138000,Thalassa Bulk Fleet A/S
+9013960,Thalassa Voyager 6,Bulk Carrier,Handysize,2002,47000,Thalassa Bulk Fleet A/S
+9013982,Thalassa Voyager 7,Container Ship,Post-Panamax,2019,176000,Thalassa Bulk Fleet A/S
+9013996,Thalassa Island 8,Container Ship,Feeder,1996,200000,Thalassa Bulk Fleet A/S
+9014003,Thalassa Spirit,Bulk Carrier,Handysize,2023,44000,Thalassa Bulk Fleet A/S
+9014019,Thalassa Island 6,Bulk Carrier,Supramax,2002,173000,Thalassa Bulk Fleet A/S
+9014032,Thalassa Spirit,Ro-Ro,Car Carrier,2005,70000,Thalassa Bulk Fleet A/S
+9014044,Thalassa Glory 7,Passenger,Cruise,2018,151000,Thalassa Bulk Fleet A/S
+9014060,Thalassa Breeze,Ro-Ro,Car Carrier,2011,44000,Thalassa Bulk Fleet A/S
+9014070,Thalassa Trader 4,Ro-Ro,Car Carrier,2007,119000,Thalassa Bulk Fleet A/S
+9014079,Thalassa Fortune,Offshore,Anchor Handling,2001,96000,Thalassa Bulk Fleet A/S
+9014090,Thalassa Star 4,Container Ship,Panamax Container,2008,174000,Thalassa Bulk Fleet A/S
+9014100,Thalassa Trader 8,Bulk Carrier,Panamax,2001,147000,Thalassa Bulk Fleet A/S
+9014118,Thalassa Trader 8,Ro-Ro,Car Carrier,2008,112000,Thalassa Bulk Fleet A/S
+9014134,Thalassa Fortune,Bulk Carrier,Panamax,2018,86000,Thalassa Bulk Fleet A/S
+9014150,Thalassa Breeze 2,Bulk Carrier,Panamax,2000,10000,Thalassa Bulk Fleet A/S
+9014151,Thalassa Star,Bulk Carrier,Handysize,1998,142000,Thalassa Bulk Fleet A/S
+9014176,Thalassa Wave 5,Bulk Carrier,Panamax,2006,102000,Thalassa Bulk Fleet A/S
+9014191,Thalassa Express 8,General Cargo,Heavy Lift,2009,120000,Thalassa Bulk Fleet A/S
+9014197,Thalassa Trader,Offshore,Platform Supply,2012,68000,Thalassa Bulk Fleet A/S
+9014210,Thalassa Express,Ro-Ro,Car Carrier,2001,185000,Thalassa Bulk Fleet A/S
+9014230,Thalassa Breeze,Bulk Carrier,Capesize,2023,70000,Thalassa Bulk Holding AS
+9014242,Thalassa Crest 2,Bulk Carrier,Supramax,2015,9000,Thalassa Bulk Holding AS
+9014249,Thalassa Venture,Bulk Carrier,Panamax,2003,108000,Thalassa Bulk Holding AS
+9014265,Thalassa Fortune 5,Bulk Carrier,Handysize,2013,167000,Thalassa Bulk Holding AS
+9014279,Thalassa Hope,General Cargo,Heavy Lift,2013,9000,Thalassa Bulk Holding AS
+9014291,Thalassa Dawn,Bulk Carrier,Capesize,2007,108000,Thalassa Bulk Holding AS
+9014302,Thalassa Glory,Bulk Carrier,Panamax,2009,131000,Thalassa Bulk Holding AS
+9014321,Thalassa Trader 6,Tanker,Product Tanker,2010,33000,Thalassa Bulk Holding AS
+9014333,Thalassa Dawn,Bulk Carrier,Panamax,2019,141000,Thalassa Bulk Holding AS
+9014342,Thalassa Spirit,Bulk Carrier,Panamax,2008,144000,Thalassa Bulk Holding AS
+9014359,Thalassa Voyager 7,General Cargo,Multi-purpose,2017,206000,Thalassa Bulk Holding AS
+9014368,Thalassa Island,Tanker,Product Tanker,2020,90000,Thalassa Bulk Holding AS
+9014380,Thalassa Fortune,Tanker,Product Tanker,2009,163000,Thalassa Bulk Holding AS
+9014396,Thalassa Crest,Container Ship,Panamax Container,2001,21000,Thalassa Bulk Holding AS
+9014409,Thalassa Fortune 7,General Cargo,Multi-purpose,2004,79000,Thalassa Bulk Holding AS
+9014425,Thalassa Wave,Tanker,Product Tanker,2010,162000,Thalassa Bulk Holding AS
+9014438,Thalassa Spirit 8,Container Ship,Panamax Container,2001,21000,Thalassa Bulk Holding AS
+9014447,Thalassa Trader,Container Ship,Feeder,1997,56000,Thalassa Bulk Holding AS
+9014463,Thalassa Express,Tanker,Crude Tanker,2024,185000,Thalassa Bulk Holding AS
+9014471,Thalassa Crest,General Cargo,Multi-purpose,2002,104000,Thalassa Bulk Holding AS
+9014487,Thalassa Hope,General Cargo,Multi-purpose,1999,94000,Thalassa Bulk Holding AS
+9014496,Thalassa Pioneer 4,Offshore,Platform Supply,2009,143000,Thalassa Bulk Holding AS
+9014513,Thalassa Fortune,Tanker,Crude Tanker,1999,48000,Thalassa Bulk Holding AS
+9014526,Thalassa Dawn,Tanker,Crude Tanker,2012,24000,Thalassa Bulk Holding AS
+9014534,Thalassa Star,Bulk Carrier,Handysize,2018,49000,Thalassa Bulk Holding AS
+9014555,Thalassa Breeze 2,General Cargo,Heavy Lift,2002,31000,Thalassa Bulk Holding AS
+9014563,Thalassa Fortune,Ro-Ro,Ro-Ro Cargo,2015,26000,Thalassa Bulk Holding AS
+9014570,Thalassa Spirit,Bulk Carrier,Capesize,1999,70000,Thalassa Bulk Holding AS
+9014593,Thalassa Express,Bulk Carrier,Panamax,2025,155000,Thalassa Bulk Holding AS
+9014604,Thalassa Breeze,Bulk Carrier,Panamax,2024,131000,Thalassa Bulk Holding AS
+9014610,Thalassa Pioneer,Bulk Carrier,Supramax,2007,192000,Thalassa Bulk Holding AS
+9014620,Thalassa Star,Ro-Ro,Ro-Ro Cargo,2019,110000,Thalassa Bulk Holding AS
+9014641,Thalassa Dawn,General Cargo,Heavy Lift,2005,51000,Thalassa Bulk Holding AS
+9014656,Thalassa Star,General Cargo,Multi-purpose,1998,9000,Thalassa Bulk Holding AS
+9014660,Thalassa Fortune 2,Offshore,Platform Supply,2001,79000,Thalassa Bulk Holding AS
+9014681,Thalassa Wave,General Cargo,Heavy Lift,2015,88000,Thalassa Bulk Holding AS
+9014691,Thalassa Wave,Bulk Carrier,Handysize,2009,200000,Thalassa Bulk Holding AS
+9014704,Thalassa Hope 7,Ro-Ro,Ro-Ro Cargo,2014,110000,Thalassa Bulk Holding AS
+9014710,Thalassa Wave 2,Offshore,Platform Supply,1999,139000,Thalassa Bulk Holding AS
+9014730,Thalassa Trader,General Cargo,Heavy Lift,2021,52000,Thalassa Bulk Holding AS
+9014744,Thalassa Hope,Tanker,Chemical Tanker,2011,91000,Thalassa Bulk Holding AS
+9014762,Thalassa Pioneer 4,Ro-Ro,Car Carrier,2008,141000,Thalassa Bulk Holding AS
+9014770,Thalassa Hope,Tanker,Crude Tanker,2025,36000,Thalassa Bulk Holding AS
+9014784,Thalassa Glory 5,Tanker,Crude Tanker,2013,152000,Thalassa Bulk Holding AS
+9014800,Thalassa Hope,General Cargo,Heavy Lift,2016,108000,Thalassa Bulk Holding AS
+9014801,Thalassa Dawn 8,Tanker,Crude Tanker,2001,32000,Thalassa Bulk Holding AS
+9014827,Thalassa Pioneer,Bulk Carrier,Capesize,2011,51000,Thalassa Bulk Holding AS
+9014838,Thalassa Express,Bulk Carrier,Capesize,2001,48000,Thalassa Bulk Holding AS
+9014850,Thalassa Horizon 5,Ro-Ro,Car Carrier,2025,13000,Thalassa Bulk Holding AS
+9014866,Fairhaven Horizon,Ro-Ro,Car Carrier,2015,84000,Fairhaven Tankers A/S
+9014876,Fairhaven Trader,Passenger,Cruise,2003,29000,Fairhaven Tankers A/S
+9014887,Fairhaven Trader 8,Bulk Carrier,Panamax,2003,169000,Fairhaven Tankers A/S
+9014900,Fairhaven Breeze 2,Bulk Carrier,Supramax,2012,52000,Fairhaven Tankers A/S
+9014914,Fairhaven Express,Ro-Ro,Ro-Ro Cargo,2006,5000,Fairhaven Tankers A/S
+9014926,Fairhaven Wave,Bulk Carrier,Capesize,2010,14000,Fairhaven Tankers A/S
+9014944,Fairhaven Fortune,Tanker,Chemical Tanker,2011,116000,Fairhaven Tankers Holding Ltd
+9014953,Bluefin Hope,Bulk Carrier,Supramax,2003,163000,"Bluefin Marine Co., Ltd."
+9014967,Bluefin Wave 5,Passenger,Ro-Pax,2002,88000,Bluefin Marine Technical Ltd
+9014979,Bluefin Glory 2,Bulk Carrier,Supramax,2020,189000,Bluefin Marine Chartering Inc.
+9014996,Bluefin Spirit,Offshore,Platform Supply,2006,113000,Bluefin Marine Asia Inc.
+9015007,Bluefin Glory,Bulk Carrier,Handysize,2000,167000,Bluefin Marine Asia Inc.
+9015016,Bluefin Hope 3,General Cargo,Multi-purpose,2000,179000,Bluefin Marine Asia Inc.
+9015036,Halvard Horizon,Bulk Carrier,Handysize,1997,148000,Halvard Maritime B.V.
+9015048,Halvard Trader,General Cargo,Heavy Lift,2021,187000,Halvard Maritime B.V.
+9015054,Halvard Pioneer,Bulk Carrier,Panamax,2006,199000,Halvard Maritime B.V.
+9015069,Halvard Horizon,Offshore,Platform Supply,1996,204000,Halvard Maritime B.V.
+9015088,Halvard Express 4,Bulk Carrier,Supramax,2022,129000,Halvard Maritime B.V.
+9015100,Halvard Glory,Container Ship,Panamax Container,2023,196000,Halvard Maritime B.V.
+9015106,Halvard Horizon 5,Bulk Carrier,Capesize,1998,73000,Halvard Maritime Asia Inc.
+9015122,Halvard Express,Container Ship,Feeder,1998,77000,Halvard Maritime Asia Inc.
+9015140,Halvard Fortune,Container Ship,Post-Panamax,2010,154000,Halvard Maritime Asia Inc.
+9015150,Halvard Crest,Passenger,Ro-Pax,2019,60000,Halvard Maritime Asia Inc.
+9015158,Halvard Dawn 5,General Cargo,Heavy Lift,2025,66000,Halvard Maritime Europe Pte. Ltd.
+9015171,Halvard Spirit,General Cargo,Multi-purpose,2001,151000,Halvard Maritime Holding AS
+9015192,Halvard Express,Passenger,Cruise,2024,22000,Halvard Maritime Holding AS
+9015190,Halvard Glory 2,Container Ship,Panamax Container,2019,122000,Halvard Maritime Europe A/S
+9015213,Halvard Express 4,Tanker,Crude Tanker,2019,90000,Halvard Maritime Management B.V.
+9015227,Halvard Glory,Container Ship,Panamax Container,2000,16000,Halvard Maritime Management B.V.
+9015240,Halvard Pioneer,Tanker,Product Tanker,2025,169000,Halvard Maritime Management B.V.
+9015250,Vantor Dawn,Bulk Carrier,Handysize,2021,204000,Vantor Maritime A/S
+9015262,Vantor Voyager,Offshore,Platform Supply,2013,104000,Vantor Maritime A/S
+9015281,Ostrander Fortune,Bulk Carrier,Supramax,1999,195000,Ostrander Lines AB
+9015290,Ostrander Spirit 7,Ro-Ro,Car Carrier,2010,140000,Ostrander Lines Fleet S.A.
+9015306,Ostrander Venture 4,Offshore,Platform Supply,1997,153000,Ostrander Lines Management Ltd
+9015320,Ostrander Star,General Cargo,Multi-purpose,2018,24000,Ostrander Lines Management Ltd
+9015331,Ostrander Star,Container Ship,Panamax Container,2024,166000,Ostrander Lines Europe B.V.
+9015347,Ostrander Glory 6,Ro-Ro,Car Carrier,2003,140000,Ostrander Lines Europe B.V.
+9015355,Isola Pioneer,Tanker,Chemical Tanker,2015,87000,Isola Shipmanagement B.V.
+9015374,Isola Venture 7,Ro-Ro,Ro-Ro Cargo,2003,104000,Isola Shipmanagement B.V.
+9015380,Isola Pioneer,General Cargo,Heavy Lift,2011,200000,Isola Shipmanagement B.V.
+9015396,Isola Breeze,Bulk Carrier,Supramax,2013,45000,Isola Shipmanagement B.V.
+9015411,Isola Dawn 4,Bulk Carrier,Capesize,2017,186000,Isola Shipmanagement B.V.
+9015420,Isola Pioneer,Bulk Carrier,Panamax,1998,175000,Isola Shipmanagement B.V.
+9015439,Isola Pioneer,Container Ship,Feeder,2023,19000,Isola Shipmanagement Holding GmbH
+9015452,Isola Horizon 2,Bulk Carrier,Panamax,1998,47000,Isola Shipmanagement Holding GmbH
+9015461,Isola Star,Offshore,Anchor Handling,2022,179000,Isola Shipmanagement Holding GmbH
+9015478,Isola Voyager 6,Ro-Ro,Car Carrier,2000,76000,Isola Shipmanagement Holding GmbH
+9015484,Isola Breeze,Bulk Carrier,Capesize,1996,209000,Isola Shipmanagement Holding GmbH
+9015502,Isola Wave,General Cargo,Heavy Lift,2024,16000,Isola Shipmanagement Holding GmbH
+9015514,Isola Trader,Container Ship,Panamax Container,2023,65000,Isola Shipmanagement Holding GmbH
+9015523,Isola Hope,Ro-Ro,Ro-Ro Cargo,2004,22000,Isola Shipmanagement Holding GmbH
+9015542,Isola Trader 7,Bulk Carrier,Panamax,1998,28000,Isola Shipmanagement Holding GmbH
+9015556,Isola Trader,Ro-Ro,Car Carrier,2005,127000,Isola Shipmanagement Holding GmbH
+9015564,Isola Hope,Container Ship,Feeder,2002,92000,Isola Shipmanagement Holding GmbH
+9015582,Isola Express,Tanker,Crude Tanker,2008,167000,Isola Shipmanagement Holding GmbH
+9015594,Isola Glory 5,Offshore,Anchor Handling,2012,151000,Isola Shipmanagement Holding GmbH
+9015604,Isola Wave 2,Bulk Carrier,Handysize,2012,43000,Isola Shipmanagement Holding GmbH
+9015610,Isola Glory 8,Ro-Ro,Ro-Ro Cargo,2015,32000,Isola Shipmanagement Holding GmbH
+9015633,Isola Wave 4,Container Ship,Post-Panamax,2007,95000,Isola Shipmanagement Management AB
+9015641,Isola Fortune,General Cargo,Multi-purpose,1997,119000,Isola Shipmanagement Management AB
+9015653,Isola Hope,Bulk Carrier,Supramax,1999,39000,Isola Shipmanagement Management AB
+9015671,Isola Express 2,Bulk Carrier,Panamax,2021,91000,Isola Shipmanagement Management AB
+9015679,Isola Pioneer,Container Ship,Feeder,2024,21000,Isola Shipmanagement Management AB
+9015692,Isola Horizon,Bulk Carrier,Handysize,2010,196000,Isola Shipmanagement Management AB
+9015705,Isola Dawn 3,General Cargo,Multi-purpose,1996,13000,Isola Shipmanagement Management AB
+9015725,Isola Fortune 4,Bulk Carrier,Handysize,2017,62000,Isola Shipmanagement Management AB
+9015734,Isola Glory,Bulk Carrier,Capesize,2009,104000,Isola Shipmanagement Management AB
+9015743,Isola Fortune,Bulk Carrier,Panamax,1998,141000,Isola Shipmanagement Management AB
+9015764,Isola Breeze 8,General Cargo,Heavy Lift,1997,103000,Isola Shipmanagement Fleet S.A.
+9015772,Isola Horizon,General Cargo,Heavy Lift,2001,35000,Isola Shipmanagement Fleet S.A.
+9015783,Isola Horizon 5,Tanker,Crude Tanker,2023,113000,Isola Shipmanagement Fleet S.A.
+9015798,Isola Spirit 7,Tanker,Crude Tanker,1997,75000,Isola Shipmanagement Fleet S.A.
+9015816,Isola Dawn,Bulk Carrier,Supramax,2004,117000,Isola Shipmanagement Fleet S.A.
+9015828,Isola Breeze,General Cargo,Multi-purpose,2008,100000,Isola Shipmanagement Fleet S.A.
+9015837,Isola Trader 2,Tanker,Product Tanker,2022,31000,Isola Shipmanagement Holding AS
+9015851,Isola Horizon,Offshore,Platform Supply,2004,159000,Isola Shipmanagement Holding AS
+9015861,Isola Wave,Tanker,Chemical Tanker,2000,93000,Isola Shipmanagement Holding AS
+9015880,Isola Wave 3,Tanker,Crude Tanker,2009,7000,Isola Shipmanagement Holding AS
+9015886,Isola Crest 2,Passenger,Ro-Pax,2011,18000,Isola Shipmanagement Holding AS
+9015900,Isola Venture,General Cargo,Heavy Lift,1999,143000,Isola Shipmanagement Holding AS
+9015910,Isola Horizon,Bulk Carrier,Supramax,2017,71000,Isola Shipmanagement Holding AS
+9015925,Elmsund Fortune,Tanker,Chemical Tanker,2023,178000,"Elmsund Maritime Co., Ltd."
+9015942,Elmsund Venture 7,Bulk Carrier,Capesize,2024,21000,"Elmsund Maritime Co., Ltd."
+9015952,Elmsund Island,General Cargo,Heavy Lift,2020,27000,"Elmsund Maritime Co., Ltd."
+9015960,Elmsund Wave,General Cargo,Multi-purpose,2010,99000,"Elmsund Maritime Co., Ltd."
+9015978,Elmsund Voyager,Ro-Ro,Car Carrier,2021,92000,"Elmsund Maritime Co., Ltd."
+9015997,Elmsund Crest,Ro-Ro,Ro-Ro Cargo,2005,42000,"Elmsund Maritime Co., Ltd."
+9016011,Elmsund Fortune,Container Ship,Feeder,2013,96000,"Elmsund Maritime Co., Ltd."
+9016023,Elmsund Trader,Tanker,Chemical Tanker,2019,82000,"Elmsund Maritime Co., Ltd."
+9016037,Bluefin Island,Container Ship,Panamax Container,2001,169000,Bluefin Lines Inc.
+9016042,Bluefin Wave,Offshore,Anchor Handling,2021,34000,Bluefin Lines Holding AS
+9016059,Bluefin Crest 5,Container Ship,Feeder,2010,82000,Bluefin Lines Holding AS
+9016069,Bluefin Pioneer,Passenger,Ro-Pax,2019,95000,Bluefin Lines Technical Pte. Ltd.
+9016087,Bluefin Crest 3,Offshore,Anchor Handling,2011,114000,Bluefin Lines Technical Pte. Ltd.
+9016094,Bluefin Trader 7,General Cargo,Heavy Lift,2017,60000,Bluefin Lines Asia AS
+9016109,Bluefin Venture,Tanker,Product Tanker,2013,15000,Bluefin Lines Asia AS
+9016123,Bluefin Venture,Tanker,Crude Tanker,2018,183000,Bluefin Lines Asia AS
+9016136,Bluefin Venture,Ro-Ro,Car Carrier,2015,160000,Bluefin Lines Asia AS
+9016152,Bluefin Dawn 8,General Cargo,Heavy Lift,2016,105000,Bluefin Lines Europe GmbH
+9016165,Bluefin Trader 7,Tanker,Crude Tanker,2004,29000,Bluefin Lines Technical A/S
+9016175,Bluefin Glory,General Cargo,Multi-purpose,2000,197000,Bluefin Lines Technical A/S
+9016190,Bluefin Trader,Passenger,Cruise,2006,37000,Bluefin Lines Technical A/S
+9016205,Bluefin Glory 6,Tanker,Crude Tanker,2023,143000,Bluefin Lines Technical A/S
+9016212,Aldren Star,Passenger,Ro-Pax,2024,59000,Aldren Offshore Inc.
+9016232,Aldren Express 8,General Cargo,Heavy Lift,2017,80000,Aldren Offshore Inc.
+9016243,Aldren Star,Bulk Carrier,Capesize,2024,125000,Aldren Offshore Inc.
+9016250,Aldren Pioneer,Tanker,Chemical Tanker,2025,138000,"Aldren Offshore Fleet Co., Ltd."
+9016265,Aldren Star 8,Ro-Ro,Ro-Ro Cargo,2023,187000,Aldren Offshore Technical GmbH
+9016279,Aldren Star,Passenger,Cruise,2009,8000,Aldren Offshore Technical B.V.
+9016294,Aldren Glory,Container Ship,Post-Panamax,1997,86000,Aldren Offshore Technical B.V.
+9016304,Aldren Horizon,General Cargo,Heavy Lift,2001,32000,Aldren Offshore Technical B.V.
+9016318,Aldren Breeze,General Cargo,Heavy Lift,2011,208000,Aldren Offshore Technical S.A.
+9016332,Aldren Dawn 2,Bulk Carrier,Panamax,2016,183000,Aldren Offshore Technical S.A.
+9016343,Aldren Hope 5,Offshore,Anchor Handling,2011,39000,Aldren Offshore Technical S.A.
+9016354,Aldren Voyager 2,Container Ship,Panamax Container,2001,25000,Aldren Offshore Technical S.A.
+9016374,Aldren Venture 4,Ro-Ro,Ro-Ro Cargo,2007,201000,Aldren Offshore Technical S.A.
+9016384,Westerhavn Dawn,General Cargo,Heavy Lift,2017,83000,Westerhavn Marine Pte. Ltd.
+9016393,Westerhavn Trader,Ro-Ro,Ro-Ro Cargo,1996,46000,Westerhavn Marine Pte. Ltd.
+9016410,Westerhavn Venture 5,Passenger,Cruise,2018,181000,Westerhavn Marine Pte. Ltd.
+9016424,Westerhavn Island,Container Ship,Post-Panamax,1998,116000,Westerhavn Marine Pte. Ltd.
+9016435,Westerhavn Venture 8,General Cargo,Multi-purpose,2010,43000,Westerhavn Marine Management B.V.
+9016446,Westerhavn Spirit 8,Bulk Carrier,Handysize,2021,166000,Westerhavn Marine Management B.V.
+9016464,Westerhavn Glory 2,Tanker,Product Tanker,2004,154000,Westerhavn Marine Management B.V.
+9016470,Westerhavn Horizon 2,Tanker,Chemical Tanker,2013,207000,Westerhavn Marine Europe Pte. Ltd.
+9016488,Westerhavn Fortune,General Cargo,Heavy Lift,2018,93000,Westerhavn Marine Europe Pte. Ltd.
+9016499,Westerhavn Spirit,General Cargo,Multi-purpose,1997,168000,Westerhavn Marine Europe Pte. Ltd.
+9016513,Westerhavn Express,Tanker,Crude Tanker,2020,132000,Westerhavn Marine Holding Ltd
+9016523,Westerhavn Voyager,General Cargo,Multi-purpose,2008,182000,Westerhavn Marine Holding Ltd
+9016539,Westerhavn Star 8,Container Ship,Feeder,2005,179000,Westerhavn Marine Chartering AB
+9016552,Westerhavn Spirit,Bulk Carrier,Capesize,2025,34000,Westerhavn Marine Chartering AB
+9016567,Westerhavn Island 4,Bulk Carrier,Capesize,2021,9000,Westerhavn Marine Holding Inc.
+9016575,Westerhavn Venture 7,Passenger,Cruise,2009,128000,Westerhavn Marine Holding Inc.
+9016590,Westerhavn Island 8,Tanker,Product Tanker,2005,77000,Westerhavn Marine Holding Inc.
+9016601,Dunmore Pioneer,General Cargo,Multi-purpose,1996,163000,Dunmore Offshore B.V.
+9016615,Dunmore Glory,Bulk Carrier,Handysize,2011,194000,Dunmore Offshore B.V.
+9016628,Dunmore Island,Tanker,Product Tanker,2002,35000,Dunmore Offshore Management Pte. Ltd.
+9016641,Dunmore Venture,Container Ship,Feeder,2010,139000,Dunmore Offshore Management Pte. Ltd.
+9016661,Dunmore Spirit,Ro-Ro,Ro-Ro Cargo,2002,149000,Dunmore Offshore Management Pte. Ltd.
+9016666,Dunmore Star 2,Bulk Carrier,Panamax,2005,171000,Dunmore Offshore Management Pte. Ltd.
+9016684,Vantor Wave 5,Tanker,Crude Tanker,2012,87000,Vantor Carriers B.V.
+9016699,Vantor Venture,Container Ship,Panamax Container,2009,168000,Vantor Carriers B.V.
+9016709,Vantor Dawn,Bulk Carrier,Handysize,2021,161000,Vantor Carriers B.V.
+9016722,Vantor Venture 2,General Cargo,Heavy Lift,2014,138000,Vantor Carriers B.V.
+9016734,Vantor Hope,General Cargo,Multi-purpose,2017,207000,Vantor Carriers B.V.
+9016746,Vantor Crest,Tanker,Crude Tanker,1996,89000,Vantor Carriers B.V.
+9016763,Vantor Spirit 4,Bulk Carrier,Capesize,1996,42000,Vantor Carriers Management S.A.
+9016778,Vantor Trader,Bulk Carrier,Handysize,2008,11000,Vantor Carriers Management S.A.
+9016786,Vantor Express 5,Offshore,Anchor Handling,2006,106000,Vantor Carriers Chartering GmbH
+9016800,Vantor Horizon,Container Ship,Panamax Container,2010,31000,Vantor Carriers Chartering GmbH
+9016817,Vantor Crest,Bulk Carrier,Handysize,1998,35000,Vantor Carriers Chartering AS
+9016825,Vantor Dawn,Passenger,Cruise,2008,8000,Vantor Carriers Chartering AS
+9016839,Vantor Voyager,Tanker,Crude Tanker,2009,193000,Vantor Carriers Chartering AS
+9016853,Vantor Hope 5,Container Ship,Feeder,2012,138000,Vantor Carriers Chartering AS
+9016866,Vantor Star 5,Bulk Carrier,Supramax,2014,139000,Vantor Carriers Chartering AS
+9016877,Vantor Star,Tanker,Chemical Tanker,2004,130000,Vantor Carriers Chartering AS
+9016895,Vantor Wave,Bulk Carrier,Supramax,2016,104000,Vantor Carriers Fleet B.V.
+9016905,Vantor Pioneer,Bulk Carrier,Capesize,1997,103000,Vantor Carriers Fleet B.V.
+9016918,Vantor Glory,Container Ship,Feeder,2013,13000,Vantor Carriers Fleet B.V.
+9016928,Seaborne Horizon 4,Ro-Ro,Car Carrier,2006,61000,Seaborne Crest Marine A/S
+9016946,Seaborne Pioneer,Tanker,Product Tanker,1997,101000,Seaborne Crest Marine A/S
+9016953,Seaborne Fortune,Tanker,Crude Tanker,2001,103000,Seaborne Crest Marine Management B.V.
+9016971,Seaborne Horizon,Bulk Carrier,Panamax,2021,4000,Seaborne Crest Marine Management Inc.
+9016986,Seaborne Fortune,General Cargo,Heavy Lift,2004,84000,Seaborne Crest Marine Management Inc.
+9016998,Seaborne Glory,General Cargo,Multi-purpose,2010,187000,Seaborne Crest Marine Management Inc.
+9017012,Solberg Star,Bulk Carrier,Panamax,1998,116000,Solberg Tankers AS
+9017021,Solberg Breeze,Bulk Carrier,Handysize,2022,59000,Solberg Tankers Chartering S.A.
+9017037,Solberg Trader,Container Ship,Feeder,2019,64000,Solberg Tankers Chartering S.A.
+9017043,Solberg Spirit,General Cargo,Multi-purpose,2001,166000,Solberg Tankers Chartering S.A.
+9017060,Solberg Horizon,Bulk Carrier,Supramax,2009,82000,Solberg Tankers Chartering S.A.
+9017072,Solberg Hope 5,Tanker,Chemical Tanker,2008,166000,Solberg Tankers Management Ltd
+9017086,Solberg Voyager,Tanker,Chemical Tanker,2017,38000,Solberg Tankers Management Ltd
+9017099,Solberg Voyager,Bulk Carrier,Capesize,2019,120000,Solberg Tankers Management Ltd
+9017100,Solberg Glory 4,General Cargo,Multi-purpose,2018,43000,Solberg Tankers Europe Pte. Ltd.
+9017126,Solberg Trader,Ro-Ro,Car Carrier,2012,31000,Solberg Tankers Holding AB
+9017130,Solberg Express 8,Tanker,Product Tanker,2014,97000,Solberg Tankers Holding AB
+9017150,Solberg Island,Bulk Carrier,Handysize,2000,140000,Solberg Tankers Holding AB
+9017166,Solberg Breeze,Ro-Ro,Ro-Ro Cargo,2004,60000,Solberg Tankers Holding AB
+9017174,Solberg Wave,Tanker,Product Tanker,2013,49000,Solberg Tankers Holding AB
+9017186,Solberg Wave,Tanker,Crude Tanker,1996,136000,Solberg Tankers Asia A/S
+9017204,Solberg Horizon 8,General Cargo,Heavy Lift,2021,13000,Solberg Tankers Asia A/S
+9017219,Solberg Spirit,General Cargo,Multi-purpose,2018,185000,Solberg Tankers Asia A/S
+9017231,Zephyrine Wave 8,Tanker,Chemical Tanker,2014,5000,"Zephyrine Lines Co., Ltd."
+9017245,Zephyrine Trader,Passenger,Cruise,2002,6000,"Zephyrine Lines Co., Ltd."
+9017250,Zephyrine Breeze 2,Passenger,Ro-Pax,2000,83000,"Zephyrine Lines Co., Ltd."
+9017266,Zephyrine Glory 6,Ro-Ro,Car Carrier,1996,180000,"Zephyrine Lines Co., Ltd."
+9017277,Zephyrine Wave,Ro-Ro,Car Carrier,2007,174000,"Zephyrine Lines Co., Ltd."
+9017293,Zephyrine Dawn,Tanker,Product Tanker,2006,163000,"Zephyrine Lines Co., Ltd."
+9017310,Zephyrine Island,Passenger,Cruise,2017,46000,"Zephyrine Lines Co., Ltd."
+9017322,Zephyrine Trader,Bulk Carrier,Supramax,2012,202000,"Zephyrine Lines Co., Ltd."
+9017334,Zephyrine Glory 6,Tanker,Product Tanker,2020,82000,"Zephyrine Lines Co., Ltd."
+9017342,Zephyrine Wave,Container Ship,Post-Panamax,2010,175000,Zephyrine Lines Technical AB
+9017356,Zephyrine Venture 3,Tanker,Chemical Tanker,2014,100000,Zephyrine Lines Technical AB
+9017375,Zephyrine Trader,Tanker,Chemical Tanker,2008,91000,Zephyrine Lines Technical AB
+9017383,Zephyrine Horizon,Tanker,Crude Tanker,2013,20000,Zephyrine Lines Technical AB
+9017397,Zephyrine Spirit 6,Offshore,Anchor Handling,2025,51000,Zephyrine Lines Technical AB
+9017412,Zephyrine Pioneer 2,Bulk Carrier,Capesize,2003,9000,Zephyrine Lines Technical AB
+9017423,Zephyrine Venture,Tanker,Crude Tanker,2012,197000,Zephyrine Lines Fleet AS
+9017436,Zephyrine Hope 2,Ro-Ro,Ro-Ro Cargo,2008,142000,Zephyrine Lines Fleet AS
+9017453,Zephyrine Fortune,Bulk Carrier,Handysize,2001,202000,Zephyrine Lines Fleet AS
+9017465,Zephyrine Pioneer 3,Ro-Ro,Car Carrier,1997,179000,Zephyrine Lines Fleet AS
+9017480,Zephyrine Wave 6,Bulk Carrier,Handysize,2016,118000,Zephyrine Lines Fleet AS
+9017493,Zephyrine Wave,Tanker,Product Tanker,2022,164000,Zephyrine Lines Fleet AS
+9017505,Zephyrine Fortune,General Cargo,Heavy Lift,2022,138000,Zephyrine Lines Fleet AS
+9017517,Zephyrine Voyager,Ro-Ro,Car Carrier,2018,122000,Zephyrine Lines Asia AB
+9017524,Zephyrine Breeze 8,Bulk Carrier,Capesize,2015,158000,Zephyrine Lines Asia AB
+9017545,Zephyrine Venture 7,Ro-Ro,Ro-Ro Cargo,2008,27000,Zephyrine Lines Asia AB
+9017552,Zephyrine Voyager 6,Ro-Ro,Car Carrier,2019,46000,Zephyrine Lines Asia AB
+9017564,Zephyrine Venture,Ro-Ro,Car Carrier,2016,206000,Zephyrine Lines Asia AB
+9017576,Zephyrine Express,Tanker,Chemical Tanker,2020,70000,Zephyrine Lines Asia AB
+9017594,Zephyrine Horizon,Bulk Carrier,Handysize,2000,133000,Zephyrine Lines Asia AB
+9017600,Zephyrine Star,Passenger,Cruise,2007,162000,Zephyrine Lines Asia AB
+9017620,Zephyrine Breeze,Bulk Carrier,Handysize,2017,85000,Zephyrine Lines Asia AB
+9017621,Zephyrine Trader,Ro-Ro,Ro-Ro Cargo,2024,97000,Zephyrine Lines Asia AB
+9017643,Zephyrine Spirit,Container Ship,Panamax Container,2004,206000,Zephyrine Lines Asia AB
+9017655,Zephyrine Island,Bulk Carrier,Panamax,2011,123000,Zephyrine Lines Asia AB
+9017675,Zephyrine Horizon 3,Ro-Ro,Ro-Ro Cargo,2013,58000,Zephyrine Lines Asia AB
+9017686,Zephyrine Dawn,Bulk Carrier,Capesize,2001,141000,"Zephyrine Lines Europe Co., Ltd."
+9017697,Zephyrine Crest 2,Bulk Carrier,Supramax,2009,101000,"Zephyrine Lines Europe Co., Ltd."
+9017706,Zephyrine Trader 2,Container Ship,Post-Panamax,2004,113000,"Zephyrine Lines Europe Co., Ltd."
+9017720,Zephyrine Dawn 7,Offshore,Anchor Handling,2008,81000,Zephyrine Lines Holding S.A.
+9017739,Zephyrine Glory,Bulk Carrier,Handysize,2014,66000,Zephyrine Lines Holding S.A.
+9017750,Zephyrine Crest,Bulk Carrier,Panamax,2001,169000,Zephyrine Lines Holding S.A.
+9017761,Zephyrine Spirit,Container Ship,Panamax Container,2015,23000,Zephyrine Lines Holding S.A.
+9017772,Zephyrine Fortune,General Cargo,Heavy Lift,2004,92000,Zephyrine Lines Holding S.A.
+9017789,Zephyrine Horizon 8,Bulk Carrier,Panamax,2012,118000,Zephyrine Lines Holding S.A.
+9017804,Zephyrine Wave 8,Tanker,Crude Tanker,1997,121000,Zephyrine Lines Holding S.A.
+9017813,Zephyrine Star 7,Offshore,Platform Supply,2005,120000,Zephyrine Lines Holding S.A.
+9017831,Zephyrine Dawn,Offshore,Anchor Handling,2016,138000,Zephyrine Lines Holding S.A.
+9017840,Zephyrine Trader,Tanker,Crude Tanker,2018,165000,Zephyrine Lines Holding S.A.
+9017849,Zephyrine Hope,Bulk Carrier,Supramax,2014,53000,Zephyrine Lines Holding S.A.
+9017860,Zephyrine Express 6,Offshore,Platform Supply,1998,26000,Zephyrine Lines Holding S.A.
+9017876,Zephyrine Glory,Ro-Ro,Car Carrier,2017,31000,Zephyrine Lines Holding S.A.
