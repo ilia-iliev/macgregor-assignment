@@ -31,9 +31,7 @@ def to_date(column):
 
 
 def sap_lines():
-    lines = load("sap_quote_lines").replace(
-        {"sap_customer_id": {"": None}, "imo_number": {"": None}}
-    )
+    lines = load("sap_quote_lines").replace({"sap_customer_id": {"": None}})
     for col in ["quantity", "net_price_eur", "net_value_eur", "list_price_eur"]:
         lines[col] = to_number(lines[col])
     for col in [
@@ -59,29 +57,17 @@ def drop_recent(lines):
     return lines[~recent]
 
 
-def stock_at_plant():
-    stock = load("stock")
-    return stock.assign(in_stock=to_number(stock.unrestricted_qty) > 0)[
-        ["material_number", "plant", "in_stock"]
-    ]
-
-
 def line_table(lines):
     parts = lines[~lines.charge]
-    plm = load("plm_parts")[
-        ["part_number", "part_family", "product_line", "lifecycle_status"]
-    ]
+    plm = load("plm_parts")[["part_number", "part_family", "product_line"]]
     parts = parts.merge(
         plm, left_on="material_number", right_on="part_number", how="left"
     )
-    parts = parts.merge(stock_at_plant(), on=["material_number", "plant"], how="left")
     typical_price = parts.groupby("material_number").net_price_eur.transform("median")
     result = np.select(
         [parts.won, parts.rejection_reason != ""], ["ordered", "rejected"], "no answer"
     )
     parts = parts.assign(
-        in_stock=parts.in_stock.fillna(False).astype(bool),
-        superseded=parts.lifecycle_status == "Superseded",
         relative_price=(parts.net_price_eur / typical_price).round(3),
         result=result,
     )
@@ -93,7 +79,6 @@ def line_table(lines):
             "material_number",
             "part_family",
             "product_line",
-            "superseded",
             "plant",
             "sales_group",
             "quantity",
@@ -101,7 +86,6 @@ def line_table(lines):
             "net_value_eur",
             "list_price_eur",
             "relative_price",
-            "in_stock",
             "result",
             "rejection_reason",
             "won",
@@ -121,7 +105,6 @@ def sap_quotes(lines, parts):
             plant=("plant", "first"),
             sales_group=("sales_group", lambda s: s.mode().iloc[0]),
             service_package=("service_package", "first"),
-            imo_number=("imo_number", "first"),
             value_eur=("net_value_eur", "sum"),
             won_value_eur=("won_value", "sum"),
             won=("won", "any"),
@@ -131,7 +114,6 @@ def sap_quotes(lines, parts):
     part_stats = parts.groupby("quotation_number").agg(
         product_line=("product_line", "first"),
         part_lines=("line_item", "size"),
-        part_families=("part_family", "nunique"),
     )
     quotes = quotes.join(part_stats)
     response_days = (quotes.creation_date - quotes.customer_request_date).dt.days
@@ -148,14 +130,9 @@ def add_customer_details(quotes):
         ["customer_name", "account_group"]
     ]
     classification = load("account_classification").set_index("sap_customer_id")
-    vessels = load("vessels").set_index("imo_number")[["ship_type"]]
-    return (
-        quotes.join(customers, on="sap_customer_id")
-        .join(
-            classification[["customer_classification", "key_account_manager"]],
-            on="sap_customer_id",
-        )
-        .join(vessels, on="imo_number")
+    return quotes.join(customers, on="sap_customer_id").join(
+        classification[["customer_classification", "key_account_manager"]],
+        on="sap_customer_id",
     )
 
 

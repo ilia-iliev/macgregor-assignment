@@ -192,7 +192,6 @@ def result(hid, title, table, checks=None, note=""):
 
 def h1_price(quotes, lines, model):
     lines = lines.assign(price=price_band(lines.relative_price))
-    rejected = lines[lines.result == "rejected"]
     return result(
         "H1",
         "Our prices are too high",
@@ -201,9 +200,6 @@ def h1_price(quotes, lines, model):
             "by part family": breakdown(lines, "price", "part_family"),
             "by office": breakdown(lines, "price", "plant"),
             "all else equal (quote level)": all_else_equal(model, "price"),
-            "stated reason of rejected lines": rejected.rejection_reason.value_counts(
-                normalize=True
-            ).round(3),
         },
         "Line net price vs the median net price of the same part over all quotes.",
     )
@@ -471,12 +467,8 @@ def h14_stock(quotes, lines, model):
     return result(
         "H14",
         "Parts we must buy in lose more than parts on the shelf",
-        rates(lines, "in_stock"),
-        {
-            "by part family": breakdown(lines, "in_stock", "part_family"),
-            "by office": breakdown(lines, "in_stock", "plant"),
-        },
-        "Stock from the 15 Nov 2026 snapshot, after the quotes were sent.",
+        pd.DataFrame(),
+        note="Not testable: stock from the 15 Nov 2026 snapshot, after the quotes were sent.",
     )
 
 
