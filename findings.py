@@ -15,7 +15,6 @@ VERDICTS = [TRUE, FALSE, POSSIBLE]
 SUMMARY = "Analysis supports faster quotes. Chasing more discounts could also increase revenue, though more data and tests are necessary."
 
 ESTIMATE = "Won share, model estimate"
-LINES_ORDERED = "Share of part lines ordered"
 
 FINDINGS = [
     {
@@ -91,7 +90,7 @@ FINDINGS = [
         "chart": {
             "source": "table",
             "values": ["customers"],
-            "unit": "count",
+            "units": ["count"],
             "y": "Customers with 20+ quotes",
             "x": "Customer's won share, model estimate",
         },
@@ -107,7 +106,7 @@ FINDINGS = [
         "chart": {
             "source": "table",
             "values": ["rate"],
-            "y": LINES_ORDERED,
+            "y": "Share of part lines ordered",
             "x": "Part family",
             "highlight": ["Compressor parts"],
         },

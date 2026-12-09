@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from findings import FINDINGS, SUMMARY, VERDICTS
+from findings import FINDINGS, SUMMARY, TRUE, VERDICTS
 
 ROOT = Path(__file__).resolve().parent
 EVIDENCE_FILE = ROOT / "data" / "evidence.json"
@@ -84,7 +84,7 @@ def render_legend(chart):
 
 
 def render_group(label, values, chart, scale):
-    units = chart.get("units", [chart.get("unit", "share")] * len(values))
+    units = chart.get("units", ["share"] * len(values))
     names = chart.get("legend", [""])
     dim = "dim" if label not in chart.get("highlight", [label]) else ""
     bars = "".join(
@@ -150,7 +150,7 @@ def facts():
         "last": quotes.creation_date.max(),
         "recent": all_quotes - len(quotes),
         "undated": quotes.creation_date.isna().sum(),
-        "true": sum(finding["verdict"] == VERDICTS[0] for finding in FINDINGS),
+        "true": sum(finding["verdict"] == TRUE for finding in FINDINGS),
     }
 
 
