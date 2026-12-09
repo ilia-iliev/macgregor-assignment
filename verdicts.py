@@ -12,7 +12,7 @@ one needs a "legend", the last is the main series), "x" names the groups, "y" th
 TRUE, FALSE, POSSIBLE = "True", "False", "Possible"
 VERDICTS = [TRUE, FALSE, POSSIBLE]
 
-SUMMARY = "Analysis supports faster quotes. Chasing more discounts could also increase revenue, though more data and tests are necessary."
+SUMMARY = "Analysis supports faster quotes. Chasing more discounts could also increase revenue. More investigation and integrating data sources is necessary for more fidelity and more precise actionable insights."
 
 ESTIMATE = "Won share, model estimate"
 
