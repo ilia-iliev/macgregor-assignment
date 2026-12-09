@@ -30,13 +30,6 @@ FINDINGS = [
             "values": ["all else equal"],
             "y": ESTIMATE,
             "x": "Our price vs our median price for the part",
-            "labels": {
-                "≥10% below median": "≤ −10%",
-                "3-10% below": "−10 to −3%",
-                "within 3%": "±3%",
-                "3-10% above": "+3 to +10%",
-                "≥10% above": "> +10%",
-            },
         },
     },
     {
@@ -55,13 +48,6 @@ FINDINGS = [
             "units": ["share", "eur100"],
             "y": "Per part line quoted",
             "x": "Discount from list price",
-            "labels": {
-                "above list": "Above list",
-                "0-5% below list": "0–5%",
-                "5-10% below": "5–10%",
-                "10-15% below": "10–15%",
-                "≥15% below": "> 15%",
-            },
         },
     },
     {
@@ -76,7 +62,6 @@ FINDINGS = [
             "y": ESTIMATE,
             "x": "Days from customer request to quote",
             "drop": ["not logged"],
-            "labels": {"0-1 days": "0–1"},
         },
     },
     {
@@ -147,13 +132,6 @@ FINDINGS = [
             "legend": ["Actual", "Model estimate"],
             "y": "Won share",
             "x": "Quote value, 5 equal groups",
-            "labels": {
-                "lowest 20%": "Lowest 20%",
-                "20-40%": "20–40%",
-                "40-60%": "40–60%",
-                "60-80%": "60–80%",
-                "top 20%": "Top 20%",
-            },
         },
     },
     {
@@ -168,7 +146,6 @@ FINDINGS = [
             "y": ESTIMATE,
             "x": "Customer's orders before the quote",
             "drop": ["unknown"],
-            "labels": {"no orders": "0"},
         },
     },
     {

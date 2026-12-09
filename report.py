@@ -3,16 +3,13 @@
 import json
 import re
 from html import escape
-from pathlib import Path
 
 import pandas as pd
 
+import hypotheses
 from findings import FINDINGS, SUMMARY, TRUE, VERDICTS
+from paths import CLEAN_DIR, EVIDENCE_FILE, ROOT
 
-ROOT = Path(__file__).resolve().parent
-EVIDENCE_FILE = ROOT / "data" / "evidence.json"
-TABLE_DIR = ROOT / "data" / "analysis"
-CLEAN_QUOTES = ROOT / "data" / "clean" / "sap_quote_lines.csv"
 PAGE = ROOT / "site" / "index.html"
 NUMBER = re.compile(r"(?<![\w.])\d+(?:\.\d+)?")  # skips ids like H11
 
@@ -137,10 +134,9 @@ def render_board():
 
 
 def facts():
-    quotes = pd.read_csv(TABLE_DIR / "quotes.csv", parse_dates=["creation_date"])
-    lines = pd.read_csv(TABLE_DIR / "lines.csv")
+    quotes, lines = hypotheses.load()
     all_quotes = pd.read_csv(
-        CLEAN_QUOTES, usecols=["quotation_number"]
+        CLEAN_DIR / "sap_quote_lines.csv", usecols=["quotation_number"]
     ).quotation_number.nunique()
     return {
         "quotes": len(quotes),

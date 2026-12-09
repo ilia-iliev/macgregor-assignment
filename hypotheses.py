@@ -5,15 +5,14 @@ ordered or not for a part line.
 """
 
 import json
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
 
-ROOT = Path(__file__).resolve().parent
-TABLE_DIR = ROOT / "data" / "analysis"
-EVIDENCE_FILE = ROOT / "data" / "evidence.json"
+from paths import EVIDENCE_FILE, HYPOTHESES_FILE, ROOT, TABLE_DIR
+
+TITLES = pd.read_csv(HYPOTHESES_FILE, index_col="id").hypothesis
 MIN_GROUP = 30  # smaller groups are left out of breakdowns
 Z = 1.96  # 95% interval
 MIN_CUSTOMER_QUOTES = 20
@@ -63,21 +62,19 @@ def price_band(relative_price):
     return bins(
         relative_price,
         [0, 0.9, 0.97, 1.03, 1.1, np.inf],
-        ["≥10% below median", "3-10% below", "within 3%", "3-10% above", "≥10% above"],
+        ["≤ −10%", "−10 to −3%", "±3%", "+3 to +10%", "> +10%"],
     )
 
 
 def response_band(days):
-    return bins(
-        days, [-1, 1, 3, 5, 10, np.inf], ["0-1 days", "2-3", "4-5", "6-10", "11+"]
-    )
+    return bins(days, [-1, 1, 3, 5, 10, np.inf], ["0-1", "2-3", "4-5", "6-10", "11+"])
 
 
 def history_band(prior_orders):
     return bins(
         prior_orders,
         [-1, 0, 5, 20, 50, np.inf],
-        ["no orders", "1-5", "6-20", "21-50", "51+"],
+        ["0", "1-5", "6-20", "21-50", "51+"],
     )
 
 
@@ -180,10 +177,10 @@ def all_else_equal(model, factor):
     ).round(3)
 
 
-def result(hid, title, table, checks=None, note=""):
+def result(hid, table, checks=None, note=""):
     return {
         "id": hid,
-        "title": title,
+        "title": TITLES[hid],
         "table": table,
         "checks": checks or {},
         "note": note,
@@ -194,7 +191,6 @@ def h1_price(quotes, lines, model):
     lines = lines.assign(price=price_band(lines.relative_price))
     return result(
         "H1",
-        "Our prices are too high",
         rates(lines, "price"),
         {
             "by part family": breakdown(lines, "price", "part_family"),
@@ -212,13 +208,7 @@ def h2_discount(quotes, lines, model):
         discount=bins(
             1 - paid,
             [-np.inf, 0, 0.05, 0.1, 0.15, np.inf],
-            [
-                "above list",
-                "0-5% below list",
-                "5-10% below",
-                "10-15% below",
-                "≥15% below",
-            ],
+            ["Above list", "0-5%", "5-10%", "10-15%", "> 15%"],
         ),
         revenue=listed.outcome * paid,
     )
@@ -227,7 +217,6 @@ def h2_discount(quotes, lines, model):
     list_vs_median = listed.relative_price / paid
     return result(
         "H2",
-        "We don't give enough discount",
         table.assign(
             share=(table.n / table.n.sum()).round(3),
             **{"revenue per list euro": revenue},
@@ -257,7 +246,6 @@ def h3_response(quotes, lines, model):
     timed = timed.assign(response=response_band(timed.response_days))
     return result(
         "H3",
-        "Our quotes go out too late",
         rates(timed, "response").assign(share=lambda t: (t.n / t.n.sum()).round(3)),
         {
             "by office": breakdown(timed, "response", "plant"),
@@ -279,7 +267,6 @@ def h4_customers(quotes, lines, model):
     won_share, test = customer_beyond_factors(model)
     return result(
         "H4",
-        "Some customers simply favour other suppliers",
         customer_bands(won_share),
         {
             "customer adds to the other factors": test,
@@ -295,7 +282,6 @@ def h4_customers(quotes, lines, model):
 def h5_part_types(quotes, lines, model):
     return result(
         "H5",
-        "Some types of parts are easier for others to supply",
         rates(lines, "part_family"),
         {"by office": breakdown(lines, "part_family", "plant")},
     )
@@ -311,7 +297,7 @@ def value_band(quotes):
     return pd.qcut(
         quotes.value_eur,
         5,
-        labels=["lowest 20%", "20-40%", "40-60%", "60-80%", "top 20%"],
+        labels=["Lowest 20%", "20-40%", "40-60%", "60-80%", "Top 20%"],
     )
 
 
@@ -319,7 +305,6 @@ def h6_lines(quotes, lines, model):
     quotes = quotes.assign(lines=line_count(quotes), value=value_band(quotes))
     return result(
         "H6",
-        "Quotes with many lines are harder to win",
         rates(quotes, "lines"),
         {
             "within value band": breakdown(quotes, "lines", "value"),
@@ -332,7 +317,6 @@ def h6_lines(quotes, lines, model):
 def h7_coverage(quotes, lines, model):
     return result(
         "H7",
-        "Customers want more of the ship covered than we offer",
         pd.DataFrame(),
         note="Not testable: the data holds what we quoted, not what the customer asked for.",
     )
@@ -345,7 +329,6 @@ def h8_value(quotes, lines, model):
     )
     return result(
         "H8",
-        "Big quotes are won less often",
         rates(quotes, "value").join(edges),
         {
             "within line count": breakdown(quotes, "value", "lines"),
@@ -362,7 +345,6 @@ def h9_relationship(quotes, lines, model):
     )
     return result(
         "H9",
-        "Customers who know us well buy more often",
         rates(dated, "history"),
         {
             "by year": breakdown(dated, "history", "year"),
@@ -381,7 +363,6 @@ def h10_handler(quotes, lines, model):
     quotes = quotes.assign(team=quotes.sales_group.str[-1])
     return result(
         "H10",
-        "It depends on who handles the quote",
         breakdown(quotes, "team", "plant"),
         {
             "by key account manager": rates(quotes, "key_account_manager"),
@@ -395,7 +376,6 @@ def h10_handler(quotes, lines, model):
 def h11_product_line(quotes, lines, model):
     return result(
         "H11",
-        "Some product lines are harder to win than others",
         rates(quotes, "product_line"),
         {
             "by office": breakdown(quotes, "product_line", "plant"),
@@ -436,7 +416,6 @@ def h12_combined(quotes, lines, model):
     )
     return result(
         "H12",
-        "Losses come from several things at once",
         rates(timed, "factors"),
         {
             "by combination": rates(timed, "combination"),
@@ -453,7 +432,6 @@ def h12_combined(quotes, lines, model):
 def h13_package(quotes, lines, model):
     return result(
         "H13",
-        "How the offer is packaged changes the result",
         rates(quotes, "service_package"),
         {
             "by product line": breakdown(quotes, "service_package", "product_line"),
@@ -466,7 +444,6 @@ def h13_package(quotes, lines, model):
 def h14_stock(quotes, lines, model):
     return result(
         "H14",
-        "Parts we must buy in lose more than parts on the shelf",
         pd.DataFrame(),
         note="Not testable: stock from the 15 Nov 2026 snapshot, after the quotes were sent.",
     )
@@ -477,7 +454,6 @@ def h15_lead_time(quotes, lines, model):
     sf_lost = quotes[quotes.sf_stage == "Lost"].fillna({"sf_loss_reason": "empty"})
     return result(
         "H15",
-        "Long lead times lose orders",
         rejected.rejection_reason.value_counts(normalize=True)
         .round(3)
         .to_frame("share of rejected lines"),
@@ -521,7 +497,6 @@ def h16_real_deals(quotes, lines, model):
     counts = sf_reason(lost).value_counts().reindex(SF_REASONS, fill_value=0)
     return result(
         "H16",
-        "Many lost quotes were never real deals",
         counts.to_frame("lost quotes").assign(
             share=lambda t: (t["lost quotes"] / len(lost)).round(3)
         ),

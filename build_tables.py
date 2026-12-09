@@ -1,15 +1,11 @@
 """Build the analysis tables from data/clean/: one row per quote, one row per part line."""
 
-from pathlib import Path
-
 import numpy as np
 import pandas as pd
 
-from clean import log
+from clean import log, read_strings
+from paths import CLEAN_DIR, ROOT, TABLE_DIR
 
-ROOT = Path(__file__).resolve().parent
-CLEAN_DIR = ROOT / "data" / "clean"
-TABLE_DIR = ROOT / "data" / "analysis"
 # stock snapshot; last SF opportunity 2026-11-10
 EXTRACT_DATE = pd.Timestamp("2026-11-15")
 ORDER_DAYS = 66  # 99% of orders arrive within 66 days of the quote
@@ -19,7 +15,7 @@ CLOSED_STAGES = ["Won", "Order received", "Billed", "Lost", "Withdrawn", "Dorman
 
 
 def load(name):
-    return pd.read_csv(CLEAN_DIR / f"{name}.csv", dtype=str, keep_default_na=False)
+    return read_strings(CLEAN_DIR / f"{name}.csv")
 
 
 def to_number(column):

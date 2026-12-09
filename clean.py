@@ -1,17 +1,18 @@
 """Read the raw extracts from csv/, apply the agreed fixes, write every table to data/clean/."""
 
-from pathlib import Path
-
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parent
-RAW_DIR = ROOT / "csv"
-CLEAN_DIR = ROOT / "data" / "clean"
+from paths import CLEAN_DIR, RAW_DIR, ROOT
+
 VALIDITY_DAYS = [30, 60, 90]
 
 
+def read_strings(path):
+    return pd.read_csv(path, dtype=str, keep_default_na=False)
+
+
 def load(name):
-    return pd.read_csv(RAW_DIR / f"{name}.csv", dtype=str, keep_default_na=False)
+    return read_strings(RAW_DIR / f"{name}.csv")
 
 
 def log(table, message, count):
