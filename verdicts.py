@@ -6,7 +6,7 @@ if a number in the text or check can't be found in that hypothesis's evidence.
 chart: which evidence table to draw as columns. "values" are the columns per group (more than
 one needs a "legend", the last is the main series), "x" names the groups, "y" the measure,
 "units" sets the format per column (share, count, eur100), "labels" renames groups, "drop" removes them, "pivot" splits "M01-A" into group M01, series A,
-"highlight" mutes every other group.
+"highlight" mutes every other group, "counts" adds "ordered of n" to each group label.
 """
 
 TRUE, FALSE, POSSIBLE = "True", "False", "Possible"
@@ -225,9 +225,16 @@ FINDINGS = [
         "short": "Bought-in parts",
         "verdict": POSSIBLE,
         "text": [
-            "We only have stock on 15 Nov 2026, after all the quotes, so we can't tell whether a part was in stock when it was quoted. The data also doesn't say which parts are bought in.",
+            "We only have stock on 15 Nov 2026.",
             "Saving a stock snapshot every month would answer it.",
         ],
+        "chart": {
+            "source": "table",
+            "values": ["rate"],
+            "counts": True,
+            "y": "Won share",
+            "x": "Oct 2026 quotes, by stock on 15 Nov 2026",
+        },
     },
     {
         "id": "H15",

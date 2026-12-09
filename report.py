@@ -59,6 +59,8 @@ def chart_groups(chart, item):
         if chart.get("pivot"):
             label = label.split("-")[0]
         label = chart.get("labels", {}).get(label, label).replace("-", "–")
+        if chart.get("counts"):
+            label += f" · {record['ordered']} of {record['n']} ordered"
         groups.setdefault(label, []).extend(record[key] for key in chart["values"])
     return groups
 

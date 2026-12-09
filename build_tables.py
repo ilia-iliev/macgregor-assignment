@@ -89,6 +89,18 @@ def line_table(lines):
     ]
 
 
+def stock_table(lines):
+    """Answered part lines from the last month of quotes, assuming the stock snapshot held then."""
+    last_month = lines.creation_date.dt.to_period("M") == lines.creation_date.max().to_period("M")
+    parts = line_table(lines[last_month])
+    parts = parts[parts.result != "no answer"]
+    stock = load("stock")[["material_number", "plant", "unrestricted_qty"]]
+    parts = parts.merge(stock, on=["material_number", "plant"], how="left")
+    covered = to_number(parts.unrestricted_qty.fillna("0")) >= parts.quantity
+    log("stock lines", "answered part lines, last month of quotes", len(parts))
+    return parts.assign(stock=np.where(covered, "Covered", "Not covered"))
+
+
 def sap_quotes(lines, parts):
     won_value = lines.net_value_eur.where(lines.won, 0)
     quotes = (
@@ -178,12 +190,14 @@ def quote_table(lines, parts):
 
 def main():
     TABLE_DIR.mkdir(parents=True, exist_ok=True)
-    lines = drop_recent(sap_lines())
+    all_lines = sap_lines()
+    stock_table(all_lines).to_csv(TABLE_DIR / "stock_lines.csv", index=False)
+    lines = drop_recent(all_lines)
     parts = line_table(lines)
     quotes = quote_table(lines, parts)
     parts.to_csv(TABLE_DIR / "lines.csv", index=False)
     quotes.to_csv(TABLE_DIR / "quotes.csv")
-    print(f"\nwrote lines.csv and quotes.csv to {TABLE_DIR.relative_to(ROOT)}/")
+    print(f"\nwrote lines.csv, quotes.csv and stock_lines.csv to {TABLE_DIR.relative_to(ROOT)}/")
 
 
 if __name__ == "__main__":

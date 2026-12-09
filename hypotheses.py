@@ -291,10 +291,13 @@ def h13_package(quotes, lines, model):
 
 
 def h14_stock(quotes, lines, model):
+    stock_lines = pd.read_csv(TABLE_DIR / "stock_lines.csv")
+    table = rates(stock_lines.assign(outcome=stock_lines.won.astype(float)), "stock")
+    table["ordered"] = stock_lines.groupby("stock").won.sum()
     return result(
         "H14",
-        pd.DataFrame(),
-        note="Not testable: stock from the 15 Nov 2026 snapshot, after the quotes were sent.",
+        table,
+        note="Part lines quoted in the last month, ordered or rejected, against stock on 15 Nov 2026. Covered = stock at the plant >= quantity.",
     )
 
 
