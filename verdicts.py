@@ -24,7 +24,7 @@ FINDINGS = [
         "text": [
             "Won share falls from 44% to 25% as our price goes from 10% below our median for the part to 10% above."
         ],
-        "check": "Same in every office, part family and account class.",
+        "check": "Same in every office and part family.",
         "chart": {
             "source": "all else equal (quote level)",
             "values": ["all else equal"],
