@@ -1,4 +1,4 @@
-"""Build site/index.html from data/evidence.json and findings.py. Refuses to build if the text quotes a number the evidence doesn't hold."""
+"""Build site/index.html from data/evidence.json and verdicts.py. Refuses to build if the text quotes a number the evidence doesn't hold."""
 
 import json
 import re
@@ -7,8 +7,8 @@ from html import escape
 import pandas as pd
 
 import hypotheses
-from findings import FINDINGS, SUMMARY, TRUE, VERDICTS
 from paths import CLEAN_DIR, EVIDENCE_FILE, ROOT
+from verdicts import FINDINGS, SUMMARY, TRUE, VERDICTS
 
 PAGE = ROOT / "site" / "index.html"
 NUMBER = re.compile(r"(?<![\w.])\d+(?:\.\d+)?")  # skips ids like H11

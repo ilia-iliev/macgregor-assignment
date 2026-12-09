@@ -2,7 +2,7 @@
 
 Tests the 16 sales beliefs in `hypotheses.csv` against the data in `csv/`. The result is `site/index.html`.
 
-Part 2 note: `PART2_NOTE.md`.
+Part 2 note: `PART2.md`.
 
 ## Run
 
