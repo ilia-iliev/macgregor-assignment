@@ -19,7 +19,7 @@ It runs four steps, each writing files you can inspect:
 3. `hypotheses.py`: → data/evidence.json
 4. `report.py`: → site/index.html
 
-`eda/` holds the first look at the raw data (`eda/FINDINGS.md`).
+`eda/` holds the first look at the raw data (`eda/FINDINGS.md`). It was the starting point, so some of its findings may conflict with the final analysis.
 
 ## Choices
 
