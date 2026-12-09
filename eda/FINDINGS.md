@@ -2,6 +2,8 @@
 
 Reproduce with `uv run eda/profile_tables.py` and `uv run eda/data_quality.py`.
 
+Numbers are on the raw files. The report drops recent quotes, charge lines and the 2025-09-12 bulk dates, so a few shares differ there: request date on 43% of quotes, list price on 25% of part lines.
+
 ## Shape
 
 | Table | Rows | Grain / notes |
@@ -22,7 +24,7 @@ Quotes by service package: spare parts 38%, compressors 23%, express spares 20%,
 
 | Join | Coverage | Fix |
 |---|---|---|
-| quote `customer_name` → customers | 92.3% exact, 96.9% after lowercase/trim | rest are suffix variants (`AS` vs `A/S`, `LIMITED.`): fuzzy match |
+| quote `customer_name` → customers | 92.3% exact, 96.9% after lowercase/trim | rest are suffix variants (`AS` vs `A/S`, `LIMITED.`): normalised name, then the ship's manager. 1 quote left unmatched |
 | SF `sap_quote_reference` → quote | 73.5% raw, 79.9% after extracting the 8-digit number | refs like `Q-21117974`, `SAP 21100504`, `21114733 rev 2` |
 | quotes with ≥1 opportunity | 81.5% (12,228) | 144 quotes have two opportunities (duplicates, often Lost/Won pairs) |
 | crm_accounts → customers | 72.6% linked | 4 SAP ids on two CRM accounts each |
@@ -64,11 +66,11 @@ SF stage vs SAP, for quotes with one opportunity:
 - Lost (6,302) → no SAP order on 99.1%. 56 have an order.
 - 20% of opportunities have no SAP reference (incl. Lead/Qualifying that never became quotes).
 
-**Proposal:** outcome from SAP (order present = won, at line and quote level). SF stage and loss reason only as context. SF amount matches SAP value (median ratio 1.00), so it adds nothing.
+**Decision:** outcome from SAP (order present = won, at line and quote level). SF stage and loss reason only as context. SF amount matches SAP value (median ratio 1.00), so it adds nothing.
 
 ## What this means for the hypotheses (first read)
 
 - Measurable directly from SAP: H6 lines, H8 value, H11/H13 package, H4/H9 customer history, H5 part family (PLM), H12 interactions.
-- Measurable with caveats: H3 (45% of quotes have a request date), H10 (team/KAM, not person), H7 (IMO + vessel, needs a definition of coverage).
-- Weak: H1/H2 (no usable list price, only stated reasons), H14 (stock snapshot is from after the quotes), H15 (stated reasons only).
+- Measurable with caveats: H1 (price vs our median for the part), H2 (list price on 25% of part lines), H3 (45% of quotes have a request date), H10 (team/KAM, not person).
+- Weak: H7 (we have what we quoted, not what the customer asked for), H14 (stock snapshot is from after the quotes), H15 (stated reasons only).
 - H16: 35% of lines end with no order and no code, plus SF `Budget enquiry only`, `No quote requested`, `Duplicate`, `Withdrawn`, `Dormant`.
